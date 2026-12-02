@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T07:52:13+05:30",
+ "updated": "2026-12-02T08:47:12+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -2328,6 +2328,31 @@
    "title": "Research Assistant & Field Investigator, ICSSR folklore research project",
    "type": "State Govt",
    "id": "gu-ra-fi-folklore-2026"
+  },
+  {
+   "added": "2026-12-02T08:55:00+05:30",
+   "apply": "https://gauhatint.samarth.edu.in/",
+   "field": "Engineering & Technical",
+   "lastDate": "2026-12-08",
+   "lastIST": "23:59",
+   "lastTime": "Midnight IST",
+   "notes": "Rs 50,000 per month consolidated, 11-month contract. Bachelor's in CS/IT/Electronics/Engineering or any degree with a web development certificate, plus 2 years' experience; age 21-45; fee Rs 500 online. Skill test tentatively on 12 Dec 2026. From news reports; confirm on the official notice.",
+   "notice": "https://gauhati.ac.in/",
+   "noticePdf": false,
+   "org": "Gauhati University",
+   "posts": 1,
+   "quals": [
+    "grad",
+    "eng"
+   ],
+   "ref": "",
+   "state": "Assam",
+   "subjects": [
+    "Computer Science"
+   ],
+   "title": "Web Developer (contractual)",
+   "type": "State Govt",
+   "id": "gu-web-developer-2026"
   },
   {
    "added": "2026-11-22T06:10:06Z",
@@ -5300,6 +5325,32 @@
    "title": "Trainee Engineer (Electronics) for PowerTEL through GATE 2026",
    "type": "PSU",
    "id": "powergrid-te-powertel-gate2026"
+  },
+  {
+   "added": "2026-12-02T08:55:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lastDate": "2026-12-11",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Offline application to the Principal, Pragjyotish College, Shantipur, Bharalumukh, Guwahati-781009; fee Rs 1,500 (Assistant Professor) or Rs 500 (Library/Junior Assistant) by RTGS/NEFT. Assistant Professor needs Master's with 55% and NET/SLET/SET or PhD; other posts need graduation and a computer certificate. From news reports; confirm on the official notice.",
+   "notice": "https://webbackend.pragjyotishcollege.ac.in/src/uploads/COLLEGE_ADMIN_NOTICE/1_2_3_4_5_merged_sfy1KkhqaJ.pdf",
+   "noticePdf": true,
+   "org": "Pragjyotish College, Bharalumukh, Guwahati",
+   "posts": 4,
+   "quals": [
+    "grad",
+    "pg"
+   ],
+   "ref": "",
+   "state": "Assam",
+   "subjects": [
+    "Social Sciences",
+    "Any"
+   ],
+   "title": "Assistant Professor (Political Science 1, Anthropology 1), Library Assistant (1) & Junior Assistant (1)",
+   "type": "State Govt",
+   "id": "pragjyotish-college-ap-la-ja-2026"
   },
   {
    "added": "2026-11-23T14:55:00+05:30",
