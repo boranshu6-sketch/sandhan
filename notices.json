@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T03:54:07+05:30",
+ "updated": "2026-12-03T04:48:04+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -4372,6 +4372,30 @@
    "id": "marangi-mahavidyalaya-ap-2026"
   },
   {
+   "added": "2026-12-03T04:58:00+05:30",
+   "apply": "https://rpa.meghalaya.gov.in/rpaonline/",
+   "field": "Admin & Clerical",
+   "lastDate": "2026-12-31",
+   "lastIST": "17:00",
+   "lastTime": "5:00 PM IST",
+   "notes": "Class III / Lower Primary pass; age 18-32 as on 1 Jan 2026; fee Rs 100 per post (Meghalaya SC/ST Rs 50); online only, pay Level 1. From news reports; confirm on the official notice.",
+   "notice": "https://meghalaya.gov.in/sites/default/files/announcement/MATI_7_2015_Vol_II_241_A.pdf",
+   "noticePdf": true,
+   "org": "Meghalaya Administrative Training Institute (MATI), Shillong",
+   "posts": 16,
+   "quals": [
+    "8"
+   ],
+   "ref": "MATI.7/2015/Vol.II/241-A",
+   "state": "Meghalaya",
+   "subjects": [
+    "Any"
+   ],
+   "title": "Peon (5), Cleaner (5), Sweeper (5) & Chowkidar (1)",
+   "type": "State Govt",
+   "id": "mati-meghalaya-peon-sweeper-16-2026"
+  },
+  {
    "added": "2026-11-22T04:01:10Z",
    "apply": "https://mbspsu.ac.in",
    "field": "Teaching & Research",
@@ -4911,6 +4935,30 @@
    "title": "Trainee Officer (HR 27, PR 2, Law 15) through UGC NET / CLAT PG",
    "type": "PSU",
    "id": "nhpc-trainee-officer-hr-pr-law-2026"
+  },
+  {
+   "added": "2026-12-03T04:58:00+05:30",
+   "apply": "https://www.nhsrcl.in",
+   "field": "Engineering & Technical",
+   "lastDate": "2026-12-31",
+   "lastIST": "23:59",
+   "lastTime": "11:59 PM IST",
+   "notes": "B.E./B.Tech Civil with bridge/viaduct structural design experience, maximum age 45; online registration from 2 Dec 2026, fee Rs 400 (SC/ST/women exempt), posting New Delhi. From news reports; confirm on the official notice.",
+   "notice": "https://www.nhsrcl.in/Uploads/CurrentOpening/EN/Pdf1/Vacancy%20Notice%2052-2026%20&%2053-2026.pdf",
+   "noticePdf": true,
+   "org": "National High Speed Rail Corporation Limited (NHSRCL)",
+   "posts": 4,
+   "quals": [
+    "eng"
+   ],
+   "ref": "Vacancy No. 52/2026 & 53/2026",
+   "state": "Delhi",
+   "subjects": [
+    "Civil Engineering"
+   ],
+   "title": "Senior Manager (2) & Assistant Manager (2), Design-Structure",
+   "type": "PSU",
+   "id": "nhsrcl-design-structure-52-53-2026"
   },
   {
    "added": "2026-11-22T07:45:00Z",
@@ -7998,6 +8046,35 @@
    "type": "International",
    "verified": true,
    "id": "warwick-centa-phd-n2o-2027"
+  },
+  {
+   "added": "2026-12-03T04:58:00+05:30",
+   "apply": "",
+   "country": "United Kingdom",
+   "field": "Teaching & Research",
+   "kind": [
+    "phd"
+   ],
+   "lab": true,
+   "lastDate": "2027-01-15",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Open call: applicants choose a supervisor and propose a project; funding not specified in the advert. Enquiries chem-postgraduate@warwick.ac.uk. From news reports; confirm on the official notice.",
+   "notice": "https://www.jobs.ac.uk/job/DTF912/chemistry-phd",
+   "noticePdf": false,
+   "org": "University of Warwick, Department of Chemistry",
+   "posts": null,
+   "quals": [
+    "pg"
+   ],
+   "ref": "P-F1P0",
+   "state": "International",
+   "subjects": [
+    "Chemistry"
+   ],
+   "title": "Chemistry PhD (general call, 2027 entry)",
+   "type": "International",
+   "id": "warwick-chem-phd-2027"
   },
   {
    "added": "2026-11-26T02:40:00Z",
