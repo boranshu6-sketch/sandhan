@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T15:48:57+05:30",
+ "updated": "2026-12-02T07:52:13+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -2027,6 +2027,30 @@
    "id": "fremaa-2026"
   },
   {
+   "added": "2026-12-02T07:55:00+05:30",
+   "apply": "",
+   "field": "Admin & Clerical",
+   "lastDate": "2026-12-15",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "M.Com (Accountancy/Finance) or CA/ICWA intermediate with at least 7 years' experience in a government body or PSU; Tally ERP 9 required; Rs 50,000-60,000 per month; apply by email as per the advertisement. From news reports; confirm on the official notice.",
+   "notice": "https://fremaa.assam.gov.in/sites/default/files/public_utility/Detailed%20advertisement%20with%20ToR%20of%20DFO%20August%202026.pdf",
+   "noticePdf": true,
+   "org": "Flood and River Erosion Management Agency of Assam (FREMAA)",
+   "posts": 1,
+   "quals": [
+    "pg"
+   ],
+   "ref": "",
+   "state": "Assam",
+   "subjects": [
+    "Commerce & Accounts"
+   ],
+   "title": "Deputy Finance Officer (contract)",
+   "type": "State Govt",
+   "id": "fremaa-dfo-2026"
+  },
+  {
    "added": "2026-11-23T16:20:00Z",
    "apply": "https://www.gailonline.com/",
    "field": "Other",
@@ -2820,6 +2844,33 @@
    "title": "Mukhya Mantri Fellow (14) & Assistant Fellow (27), Arunachal fellowship programme",
    "type": "State Govt",
    "id": "iim-shillong-mmvafp-2026"
+  },
+  {
+   "added": "2026-12-02T07:55:00+05:30",
+   "apply": "https://www.iimg.ac.in/work-with-us/non-teaching-staff/",
+   "field": "Admin & Clerical",
+   "lastDate": "2026-12-09",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "One post each; Finance & Accounts Officer needs CA with 10 years' experience, Assistant Librarian needs MLISc with NET/SET; apply online. From news reports; confirm on the official notice.",
+   "notice": "https://www.iimg.ac.in/work-with-us/non-teaching-staff/",
+   "noticePdf": false,
+   "org": "Indian Institute of Management (IIM) Guwahati",
+   "posts": 4,
+   "quals": [
+    "grad",
+    "pg"
+   ],
+   "ref": "",
+   "state": "Assam",
+   "subjects": [
+    "Commerce & Accounts",
+    "Management",
+    "Computer Science"
+   ],
+   "title": "Finance & Accounts Officer, Placement Officer, System Manager & Assistant Librarian",
+   "type": "Central Govt",
+   "id": "iimg-nonteaching-dec-2026"
   },
   {
    "added": "2026-11-25T03:45:00Z",
@@ -4095,6 +4146,31 @@
    "id": "nfsu-ghy-site-civil-2026"
   },
   {
+   "added": "2026-12-02T07:55:00+05:30",
+   "apply": "https://nhm.assam.gov.in",
+   "field": "Health",
+   "lastDate": "2026-12-15",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "MBBS with PG degree or diploma in the relevant speciality and Assam Medical Council/MCI registration; age up to 56 as on 1 Jan 2026; remuneration Rs 75,000 per month; apply online. From news reports; confirm on the official notice.",
+   "notice": "https://nhmssd.assam.gov.in/eHRMIS_latest/uploadAdmin/uploads/job225-doc-1.pdf",
+   "noticePdf": true,
+   "org": "National Health Mission (NHM), Assam",
+   "posts": 106,
+   "quals": [
+    "med",
+    "pg"
+   ],
+   "ref": "",
+   "state": "Assam",
+   "subjects": [
+    "Nursing & Medicine"
+   ],
+   "title": "Specialist Doctor (106 posts, contractual)",
+   "type": "State Govt",
+   "id": "nhm-assam-specialist-doctor-106-2026"
+  },
+  {
    "added": "2026-11-26T01:45:00+05:30",
    "apply": "",
    "field": "Health",
@@ -4275,6 +4351,35 @@
    "title": "Incubation Manager (Bio-NEST)",
    "type": "Central Govt",
    "id": "niperg-incubation-2026"
+  },
+  {
+   "added": "2026-12-02T07:55:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-15",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "First-class PG in a life-science or related area with one year's experience, or second-class PG with PhD; at least one SCI-indexed publication; Rs 56,000 plus 20% HRA; apply through the Google Form linked in the advertisement. From news reports; confirm on the official notice.",
+   "notice": "https://niperguwahati.ac.in/DOC/RECRUITMENT/PROJECT-POSITONS/PS-I-Eng-Advt_301126.pdf",
+   "noticePdf": true,
+   "org": "NIPER Guwahati",
+   "posts": 1,
+   "quals": [
+    "pg",
+    "phd",
+    "res"
+   ],
+   "ref": "",
+   "state": "Assam",
+   "subjects": [
+    "Biotechnology",
+    "Life Sciences",
+    "Pharmacy"
+   ],
+   "title": "Project Scientist-I (Non-Medical), ICMR project on microbial production of Tocilizumab",
+   "type": "Central Govt",
+   "id": "niperg-ps1-tocilizumab-2026"
   },
   {
    "added": "2026-11-22T04:00:01Z",
@@ -6043,6 +6148,34 @@
    "type": "International",
    "verified": true,
    "id": "stuttgart-phd-fluid-2026"
+  },
+  {
+   "added": "2026-12-02T07:55:00+05:30",
+   "apply": "https://recruitment.svnirtar.in",
+   "field": "Health",
+   "lastDate": "2026-12-30",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Contract posts at CDEICs including CRCSRE Guwahati; apply online from 1 Dec 2026, then send the hard copy to reach SVNIRTAR, Cuttack by 14 Jan 2027. From news reports; confirm on the official notice.",
+   "notice": "https://cdnbbsr.s3waas.gov.in/s3ee8fe9093fbbb687bef15a38facc44d2/uploads/2026/11/202611301356947385.pdf",
+   "noticePdf": true,
+   "org": "Swami Vivekanand National Institute of Rehabilitation Training and Research (SVNIRTAR)",
+   "posts": 75,
+   "quals": [
+    "10",
+    "grad",
+    "pg"
+   ],
+   "ref": "",
+   "state": "All India",
+   "subjects": [
+    "Nursing & Medicine",
+    "Education",
+    "Social Sciences"
+   ],
+   "title": "Psychologist, Therapists, Special Educator, Nurse, Data Entry Operator & other posts at Cross Disability Early Intervention Centres (Cuttack, Guwahati, Balangir, Ranchi, Imphal)",
+   "type": "Central Govt",
+   "id": "svnirtar-cdeic-75-2026"
   },
   {
    "added": "2026-11-27T18:05:00+05:30",
