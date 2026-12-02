@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T10:47:08+05:30",
+ "updated": "2026-12-02T11:53:23+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -528,6 +528,28 @@
    "title": "Warrant Officer, Havildar & Rifleman (Technical and Tradesman)",
    "type": "Central Govt",
    "id": "assam-rifles-tt-2026"
+  },
+  {
+   "added": "2026-12-02T12:05:00+05:30",
+   "apply": "https://site.sebaonline.org/",
+   "field": "Admin & Clerical",
+   "lastDate": "2026-12-24",
+   "notes": "Contractual, Rs 18,000 per month; graduate in Computer Science or related subject with at least 50% in 10th, 12th and graduation; age 21 to 38 as on 01.01.2026. Online application open 3 to 24 Dec 2026. From news reports; confirm on the official notice.",
+   "notice": "https://site.sebaonline.org/photo/upload/2026/1796039194_7425.pdf",
+   "noticePdf": true,
+   "org": "Assam State School Education Board (ASSEB), Guwahati",
+   "posts": 5,
+   "quals": [
+    "grad"
+   ],
+   "ref": "",
+   "state": "Assam",
+   "subjects": [
+    "Computer Science"
+   ],
+   "title": "Junior Administrative Assistant cum Program Assistant",
+   "type": "State Govt",
+   "id": "asseb-jaa-pa-2026"
   },
   {
    "added": "2026-11-25T10:05:00+05:30",
@@ -5566,6 +5588,30 @@
    "id": "radboud-pd-relativity-2027"
   },
   {
+   "added": "2026-12-02T12:05:00+05:30",
+   "apply": "https://www.rbi.org.in",
+   "field": "Banking",
+   "lastDate": "2026-12-24",
+   "lastIST": "18:00",
+   "lastTime": "6:00 PM IST",
+   "notes": "Short notice released 1 Dec 2026; detailed advertisement and online application from 4 Dec 2026. Online exam tentatively 18 Jan 2027, followed by interview. From news reports; confirm on the official notice.",
+   "notice": "https://www.rbi.org.in",
+   "noticePdf": false,
+   "org": "Reserve Bank of India (RBI Services Board)",
+   "posts": 40,
+   "quals": [
+    "grad"
+   ],
+   "ref": "RBISB/BA/03/2026-27",
+   "state": "All India",
+   "subjects": [
+    "Any"
+   ],
+   "title": "Officers in Grade A (DR) (General), Panel Year 2026",
+   "type": "Central Govt",
+   "id": "rbi-grade-a-general-2026"
+  },
+  {
    "added": "2026-12-02T10:30:00+05:30",
    "apply": "",
    "field": "Teaching & Research",
@@ -6618,6 +6664,28 @@
    "title": "Combined State (Civil) Lower Subordinate Services Exam 2026: Nayab Tehsildar, Excise Inspector, Marketing Inspector & others",
    "type": "State Govt",
    "id": "ukpsc-lower-pcs-2026"
+  },
+  {
+   "added": "2026-12-02T12:05:00+05:30",
+   "apply": "https://sssc.uk.gov.in",
+   "field": "Admin & Clerical",
+   "lastDate": "2027-01-10",
+   "notes": "Online application 11 Dec 2026 to 10 Jan 2027; fee Rs 300 (UR/OBC), Rs 150 (SC/ST/EWS/PwD of Uttarakhand). Age 21 to 42 for most posts (Patwari 21 to 28) as on 1 Jul 2026; written exam tentatively 23 May 2027. From news reports; confirm on the official notice.",
+   "notice": "https://sssc.uk.gov.in",
+   "noticePdf": false,
+   "org": "Uttarakhand Subordinate Service Selection Commission (UKSSSC)",
+   "posts": 293,
+   "quals": [
+    "grad"
+   ],
+   "ref": "Advt. No. 87/UKSSSC/2026",
+   "state": "Uttarakhand",
+   "subjects": [
+    "Any"
+   ],
+   "title": "Graduate Level posts: Patwari, Lekhpal, VDO, Supervisor and others",
+   "type": "State Govt",
+   "id": "uksssc-graduate-level-87-2026"
   },
   {
    "added": "2026-11-26T12:55:00+05:30",
