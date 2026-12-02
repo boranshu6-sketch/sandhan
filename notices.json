@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T15:51:49+05:30",
+ "updated": "2026-12-02T17:52:32+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -3957,6 +3957,27 @@
    "title": "Assistant Professor (4 posts: Management 1, Education 1, Sociology 2)",
    "type": "State Govt",
    "id": "lcc-lakhimpur-ap-2026"
+  },
+  {
+   "added": "2026-12-02T18:20:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lastDate": "2026-12-05",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Advertisement posted on the college website on 21 Nov 2026; subjects, fee and application mode are in the notice. From news reports; confirm on the official notice.",
+   "notice": "https://www.lgcollege.ac.in/uploads/notice/Recruitment-Add-2026.pdf",
+   "noticePdf": true,
+   "org": "Lakhimpur Girls' College, North Lakhimpur",
+   "posts": 3,
+   "quals": [
+    "pg"
+   ],
+   "ref": "",
+   "state": "Assam",
+   "title": "Assistant Professor (3 posts)",
+   "type": "State Govt",
+   "id": "lgc-lakhimpur-ap-2026"
   },
   {
    "added": "2026-11-22T04:00:04Z",
