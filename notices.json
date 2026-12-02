@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T02:53:05+05:30",
+ "updated": "2026-12-03T03:54:07+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -768,6 +768,29 @@
    "title": "Technician-C (Biochemistry), project",
    "type": "Central Govt",
    "id": "bbci-technician-c-biochem-adv62-2026"
+  },
+  {
+   "added": "2026-12-03T03:55:00+05:30",
+   "apply": "https://bel-india.in/",
+   "field": "Engineering & Technical",
+   "lastDate": "2026-12-08",
+   "notes": "First-class BE/BTech in CS or ECE plus a listed OEM or professional certification; 8 years' experience for Deputy Manager, 4 years for Senior Engineer. Fee Rs 400 + GST (Deputy Manager), Rs 600 + GST (Senior Engineer). From news reports; confirm on the official notice.",
+   "notice": "https://bel-india.in/wp-content/uploads/2026/11/NWCS-DM-SE-Web-Advertisement-Fiinal.pdf",
+   "noticePdf": true,
+   "org": "Bharat Electronics Limited (BEL)",
+   "posts": 17,
+   "quals": [
+    "eng"
+   ],
+   "ref": "",
+   "state": "All India",
+   "subjects": [
+    "Computer Science",
+    "Electrical & Electronics"
+   ],
+   "title": "Deputy Manager (16, fixed tenure) & Senior Engineer (1), Network & Cyber Security SBU",
+   "type": "PSU",
+   "id": "bel-nwcs-dm-se-2026"
   },
   {
    "added": "2026-11-27T04:40:00Z",
@@ -4498,6 +4521,30 @@
    "title": "Assistant Engineer (Mechanical), Journalist, Coach & other posts",
    "type": "State Govt",
    "id": "mpsc-meg-2026"
+  },
+  {
+   "added": "2026-12-03T03:55:00+05:30",
+   "apply": "https://mpsc.meghalaya.gov.in/",
+   "field": "Admin & Clerical",
+   "lastDate": "2026-12-26",
+   "lastIST": "17:00",
+   "lastTime": "5:00 PM IST",
+   "notes": "Graduate in any discipline with shorthand speed of 80 words per minute; online application closes 5 PM on 26 Dec 2026. From news reports; confirm on the official notice.",
+   "notice": "https://mpsc.meghalaya.gov.in/advt/Advt26Nov2026.pdf",
+   "noticePdf": true,
+   "org": "Meghalaya Public Service Commission",
+   "posts": 18,
+   "quals": [
+    "grad"
+   ],
+   "ref": "",
+   "state": "Meghalaya",
+   "subjects": [
+    "Any"
+   ],
+   "title": "Stenographer Grade-III",
+   "type": "State Govt",
+   "id": "mpsc-steno-g3-18-2026"
   },
   {
    "added": "2026-11-22T06:10:05Z",
