@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T17:52:32+05:30",
+ "updated": "2026-12-02T18:47:33+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -3061,6 +3061,30 @@
    "title": "Junior Research Fellow / Project Associate-I, ANRF project on magnetospheric transients",
    "type": "Central Govt",
    "id": "iig-jrf-pa1-anrf-2026"
+  },
+  {
+   "added": "2026-12-02T18:55:00+05:30",
+   "apply": "https://forms.gle/BrdcEwGnGLAZbGzX9",
+   "field": "Teaching & Research",
+   "lastDate": "2026-12-07",
+   "notes": "Postgraduate in Commerce, Management or Economics with at least 55% and NET; Rs 37,000 per month; apply online through the Google Form linked in the advertisement. From news reports; confirm on the official notice.",
+   "notice": "https://www.iiitg.ac.in/vacancy-for-a-research-assistant-ra-position-1",
+   "org": "Indian Institute of Information Technology Guwahati",
+   "posts": 1,
+   "quals": [
+    "pg",
+    "res"
+   ],
+   "ref": "",
+   "state": "Assam",
+   "subjects": [
+    "Commerce & Accounts",
+    "Management",
+    "Economics"
+   ],
+   "title": "Research Assistant, ICSSR project on family economy and women's agency (Khasi and Bodo)",
+   "type": "Central Govt",
+   "id": "iiitg-ra-icssr-khasi-bodo-2026"
   },
   {
    "added": "2026-11-25T10:05:00+05:30",
@@ -6802,6 +6826,35 @@
    "title": "Laboratory Technician (walk-in, 1 Dec 2026)",
    "type": "State Govt",
    "id": "uasd-labtech-2026"
+  },
+  {
+   "added": "2026-12-02T18:55:00+05:30",
+   "apply": "",
+   "country": "Germany",
+   "field": "Teaching & Research",
+   "kind": [
+    "phd"
+   ],
+   "lab": true,
+   "lastDate": "2026-12-17",
+   "notes": "Master's in Chemistry, Chemical Engineering, Materials Science, Nanotechnology, Physics or related field; TV-L E13, 67% part-time, fixed term to 30 June 2030, start 1 March 2027. Apply by email to Dr. Benjamin Mockenhaupt quoting code 571-26. From the Federal Employment Agency job listing; confirm with the university.",
+   "notice": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208720291-S",
+   "org": "University of Duisburg-Essen, Faculty of Chemistry",
+   "posts": 1,
+   "quals": [
+    "pg"
+   ],
+   "ref": "571-26",
+   "state": "International",
+   "subjects": [
+    "Chemistry",
+    "Chemical Engineering",
+    "Materials Science",
+    "Physics"
+   ],
+   "title": "Doctoral Researcher, Technical Chemistry (CRC/TRR 247, project C05)",
+   "type": "International",
+   "id": "ude-phd-techchem-571-26"
   },
   {
    "added": "2026-11-22T22:55:00+05:30",
