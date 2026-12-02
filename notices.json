@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T01:52:30+05:30",
+ "updated": "2026-12-03T02:53:05+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -4573,6 +4573,30 @@
    "title": "RMO/Medical Officer (Ayurvedic), Consultant (HR), Accounts Assistant, Programme Assistant",
    "type": "State Govt",
    "id": "nam-assam-2026"
+  },
+  {
+   "added": "2026-12-02T21:35:00Z",
+   "apply": "",
+   "field": "Other",
+   "lastDate": "2027-01-13",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Deputation post at Pay Level-13 for serving officers; Master's in Library and Information Science with 12 years' experience; maximum age 56. Apply offline in duplicate through proper channel to the Head of Office, National Library, Kolkata-700027. From news reports; confirm on the official notice.",
+   "notice": "https://www.nationallibrary.gov.in",
+   "noticePdf": false,
+   "org": "National Library, Kolkata (Ministry of Culture)",
+   "posts": 1,
+   "quals": [
+    "pg"
+   ],
+   "ref": "ADM/CON/S-I(45)/69",
+   "state": "West Bengal",
+   "subjects": [
+    "Arts & Humanities"
+   ],
+   "title": "Principal Library and Information Officer (on deputation)",
+   "type": "Central Govt",
+   "id": "national-library-plio-deputation-2027"
   },
   {
    "added": "2026-11-23T12:40:00Z",
