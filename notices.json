@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T23:47:15+05:30",
+ "updated": "2026-12-03T00:52:40+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -2928,12 +2928,40 @@
    "id": "icmr-champ-keylong-yp2-2026"
   },
   {
+   "added": "2026-12-03T00:55:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2027-01-04",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Permanent posts listed on the ICMR employment page. See the advertisement for eligibility, age and fee.",
+   "notice": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1796207661_advertisement_sc-c_champ_idrone.pdf",
+   "noticePdf": true,
+   "org": "ICMR Centre for High Altitude Medicine and Public Health Research (ICMR-CHAMP), Keylong",
+   "posts": 3,
+   "quals": [
+    "med",
+    "phd"
+   ],
+   "ref": "ICMR/Rectt/CHAMP/01/2026-RPCell",
+   "state": "All India",
+   "subjects": [
+    "Nursing & Medicine",
+    "Life Sciences"
+   ],
+   "title": "Scientist-C (Medical 1, Non-Medical 2)",
+   "type": "Central Govt",
+   "verified": true,
+   "id": "icmr-champ-scientist-c-2026"
+  },
+  {
    "added": "2026-11-22T07:45:00Z",
    "apply": "https://recruitment.icmr.org.in",
    "field": "Teaching & Research",
-   "lastDate": "2026-11-30",
+   "lastDate": "2026-12-08",
    "lastIST": "17:30",
-   "lastTime": "5:30 PM IST",
+   "lastTime": "5:30 PM IST (extended)",
    "notes": "Senior posts needing MD/MS or a PhD with about 15 years' experience; direct recruitment or deputation. Apply online only.",
    "notice": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1793626822_directorsadvertisement_0001.pdf",
    "noticePdf": true,
@@ -2998,6 +3026,29 @@
    "id": "icmr-emr-consultant-01-2026"
   },
   {
+   "added": "2026-12-03T00:55:00+05:30",
+   "apply": "",
+   "field": "Admin & Clerical",
+   "lastDate": "2026-12-17",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Temporary positions listed on the ICMR employment page. See the advertisement for eligibility and how to apply.",
+   "notice": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1796104018_advertisementforypiandypii.pdf",
+   "noticePdf": true,
+   "org": "Indian Council of Medical Research (ICMR) Headquarters, New Delhi",
+   "posts": null,
+   "quals": [
+    "grad",
+    "pg"
+   ],
+   "ref": "Central Procurement Cell/Staff/YP/2025-26",
+   "state": "Delhi",
+   "title": "Young Professional-I (Admin) and Young Professional-II (F&A), Central Procurement Cell",
+   "type": "Central Govt",
+   "verified": true,
+   "id": "icmr-hq-yp1-yp2-procurement-2026"
+  },
+  {
    "added": "2026-11-28T02:53:00+05:30",
    "apply": "",
    "field": "Teaching & Research",
@@ -3040,6 +3091,28 @@
    "id": "icmr-ijmr-yp3-2026"
   },
   {
+   "added": "2026-12-03T00:55:00+05:30",
+   "apply": "",
+   "field": "Health",
+   "lastDate": "2026-12-14",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Temporary consultant positions listed on the ICMR employment page. See the advertisement for eligibility and how to apply.",
+   "notice": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1796037651_advertisement_consultantmipppunit_30nov2026emailupdate_v3.pdf",
+   "noticePdf": true,
+   "org": "Indian Council of Medical Research (ICMR) Headquarters, New Delhi",
+   "posts": null,
+   "quals": [
+    "pg"
+   ],
+   "ref": "",
+   "state": "Delhi",
+   "title": "Consultants, Medical Innovation Public Private Partnership (MI-PPP) Unit",
+   "type": "Central Govt",
+   "verified": true,
+   "id": "icmr-mippp-consultants-2026"
+  },
+  {
    "added": "2026-11-22T07:45:00Z",
    "apply": "https://recruitment.icmr.org.in",
    "field": "Teaching & Research",
@@ -3068,6 +3141,32 @@
    "type": "Central Govt",
    "verified": true,
    "id": "icmr-nie-scientist-2026"
+  },
+  {
+   "added": "2026-12-03T00:55:00+05:30",
+   "apply": "",
+   "field": "Health",
+   "lastDate": "2026-12-10",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Temporary project position listed on the ICMR employment page; the advertisement includes the application form.",
+   "notice": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1796039105_22advertisementforjuniorconsultantmedical_english.pdf",
+   "noticePdf": true,
+   "org": "ICMR-National Institute for Health Research (ICMR-NIHR), Bhubaneswar",
+   "posts": null,
+   "quals": [
+    "med",
+    "pg"
+   ],
+   "ref": "ICMR-NIHRBB/Estt-Proj-Rect/189/2026-27",
+   "state": "Odisha",
+   "subjects": [
+    "Nursing & Medicine"
+   ],
+   "title": "Junior Consultant (Medical/Non-Medical)",
+   "type": "Central Govt",
+   "verified": true,
+   "id": "icmr-nihr-bbsr-jr-consultant-2026"
   },
   {
    "added": "2026-11-22T07:45:00Z",
