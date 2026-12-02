@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T09:54:55+05:30",
+ "updated": "2026-12-02T10:47:08+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -2106,6 +2106,33 @@
    "id": "fremaa-dfo-2026"
   },
   {
+   "added": "2026-12-02T10:55:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lastDate": "2026-12-08",
+   "notes": "For the four-year Integrated Teacher Education Programme: HOD-Education (1) and Assistant Professors in Assamese, English, History, Geography, Political Science, Economics, Educational Studies, Health & Physical Education and Art Education; PG with 55% plus B.Ed and NET/SLET/PhD where applicable; apply by email. From news reports; confirm on the official notice.",
+   "notice": "https://www.furkatingcollege.edu.in/wp-content/uploads/2026/11/Adobe-Scan-28-Nov-2026.pdf",
+   "noticePdf": true,
+   "org": "Furkating College, Golaghat",
+   "posts": 12,
+   "quals": [
+    "pg",
+    "bed",
+    "phd"
+   ],
+   "ref": "",
+   "state": "Assam",
+   "subjects": [
+    "Education",
+    "Arts & Humanities",
+    "Social Sciences",
+    "Economics"
+   ],
+   "title": "HOD-Education & Assistant Professor (ITEP B.A. B.Ed.)",
+   "type": "State Govt",
+   "id": "furkating-college-itep-12-2026"
+  },
+  {
    "added": "2026-11-23T16:20:00Z",
    "apply": "https://www.gailonline.com/",
    "field": "Other",
@@ -3887,7 +3914,7 @@
   },
   {
    "added": "2026-11-28T06:52:00+05:30",
-   "apply": "https://nhm.assam.gov.in",
+   "apply": "https://nhmssd.assam.gov.in/eHRMIS_latest/Recruitments/",
    "field": "Teaching & Research",
    "lastDate": "2026-12-16",
    "notes": "Online applications 2 to 16 December 2026; first class B.Pharm and M.Pharm (or Pharm.D) with Assam Pharmacy Council registration, age 21-38 as on 1 Jan 2026; fee Rs 250 (reserved Rs 150). From news reports; confirm on the official notice.",
@@ -5435,6 +5462,34 @@
    "id": "pragjyotish-college-ap-la-ja-2026"
   },
   {
+   "added": "2026-12-02T10:55:00+05:30",
+   "apply": "",
+   "field": "Banking",
+   "lastDate": "2026-12-15",
+   "notes": "Lateral recruitment of Managers (IT, Credit, Forex, Treasury, Cyber Security, AI, Agriculture, Data Privacy), Senior Managers and Chief Managers; age 25-45 by scale as on 1 Dec 2026; fee Rs 850 (SC/ST/PwBD Rs 100); online only. From news reports; confirm on the official notice.",
+   "notice": "https://www.punjabandsind.bank.in",
+   "noticePdf": false,
+   "org": "Punjab & Sind Bank",
+   "posts": 171,
+   "quals": [
+    "grad",
+    "eng",
+    "pg"
+   ],
+   "ref": "",
+   "state": "All India",
+   "subjects": [
+    "Computer Science",
+    "Commerce & Accounts",
+    "Agriculture",
+    "Management",
+    "Law"
+   ],
+   "title": "Specialist Officers (MMGS II, MMGS III, SMGS IV)",
+   "type": "PSU",
+   "id": "psb-so-171-2026"
+  },
+  {
    "added": "2026-11-23T14:55:00+05:30",
    "apply": "",
    "field": "Teaching & Research",
@@ -6182,6 +6237,29 @@
    "type": "PSU",
    "verified": true,
    "id": "sidbi-ab-2026"
+  },
+  {
+   "added": "2026-12-02T10:55:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lastDate": "2026-12-15",
+   "notes": "Offline application in prescribed format (3 sets) with Rs 2,000 demand draft, to reach the Principal, Srikishan Sarda College, Hailakandi by 15 Dec 2026; eligibility as per Assam Government rules. From news reports; confirm on the official notice.",
+   "notice": "https://www.sscollegehkd.ac.in/cms/admin/dashboard/uploads/notices/20261121085119_Advertisement_SSC.pdf",
+   "noticePdf": true,
+   "org": "Srikishan Sarda College, Hailakandi",
+   "posts": 3,
+   "quals": [
+    "pg"
+   ],
+   "ref": "",
+   "state": "Assam",
+   "subjects": [
+    "Arts & Humanities",
+    "Statistics"
+   ],
+   "title": "Assistant Professor (English 2, Statistics 1)",
+   "type": "State Govt",
+   "id": "sks-college-hailakandi-ap-2026"
   },
   {
    "added": "2026-11-27T20:46:00+05:30",
