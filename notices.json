@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T22:52:26+05:30",
+ "updated": "2026-12-02T23:47:15+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -1563,6 +1563,42 @@
    "title": "Technician (1), Group II (8 permanent posts)",
    "type": "Central Govt",
    "id": "csir-igib-technician-05-2026"
+  },
+  {
+   "added": "2026-12-02T23:55:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-09",
+   "lastIST": "10:00",
+   "lastTime": "Walk-in registration 9:00–10:00 AM IST",
+   "notes": "Walk-in interview on 9 Dec 2026 with filled application form (from the CSIR-IICT website) and documents; age limit 35 years (40 for Senior Project Associate). Pay Rs 25,000 to Rs 58,000 plus HRA depending on post; temporary, initially up to 6 months.",
+   "notice": "https://iict.res.in/career/Walk-in-Interview_Notification_No._PS-10-2026_1796103219.pdf",
+   "noticePdf": true,
+   "org": "CSIR-Indian Institute of Chemical Technology (IICT), Hyderabad",
+   "posts": 13,
+   "quals": [
+    "grad",
+    "eng",
+    "pg",
+    "res"
+   ],
+   "ref": "Notification No. PS/10/2026",
+   "state": "Telangana",
+   "subjects": [
+    "Chemistry",
+    "Chemical Engineering",
+    "Pharmacy",
+    "Biochemistry",
+    "Microbiology",
+    "Biotechnology",
+    "Physics",
+    "Materials Science"
+   ],
+   "title": "Project Technical Support-III, Senior Project Associate, Project Associate-I & Research Associate-I (walk-in 9 Dec 2026)",
+   "type": "Central Govt",
+   "verified": true,
+   "id": "csir-iict-ps10-walkin-2026"
   },
   {
    "added": "2026-12-02T10:30:00+05:30",
@@ -5832,6 +5868,29 @@
    "title": "Assistant Professor (Political Science 1, Anthropology 1), Library Assistant (1) & Junior Assistant (1)",
    "type": "State Govt",
    "id": "pragjyotish-college-ap-la-ja-2026"
+  },
+  {
+   "added": "2026-12-02T23:55:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-04",
+   "notes": "M.Sc. in Life Sciences with 55% and CSIR-UGC NET/GATE; age up to 28; Rs 37,000 + HRA; apply by email with CV, interview 8 Dec 2026. From news reports; confirm on the official notice.",
+   "notice": "https://presiuniv.ac.in/",
+   "org": "Presidency University, Kolkata",
+   "posts": 1,
+   "quals": [
+    "pg",
+    "res"
+   ],
+   "ref": "",
+   "state": "West Bengal",
+   "subjects": [
+    "Life Sciences"
+   ],
+   "title": "Junior Research Fellow, Institute of Health Sciences (RNA capping enzyme project)",
+   "type": "State Govt",
+   "id": "presidency-kol-jrf-ihs-2026"
   },
   {
    "added": "2026-12-02T10:55:00+05:30",
