@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T13:52:13+05:30",
+ "updated": "2026-12-02T14:47:00+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -625,6 +625,36 @@
    "title": "Junior Administrative Assistant",
    "type": "State Govt",
    "id": "avs-kahilipara-jaa-2026"
+  },
+  {
+   "added": "2026-12-02T14:58:00+05:30",
+   "apply": "https://www.balmerlawrie.com/careers/current-openings",
+   "field": "Other",
+   "lastDate": "2026-12-25",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Online application. Posts include Junior Officer (Sales & Marketing, Operations, OL & Admin), Officer (SCM, Quality, Electrical & Maintenance), Assistant/Deputy Manager (Civil, HR, IT, Sales, Pharma vertical) and COO (Logistics); most need 1 to 22 years' experience. From news reports; confirm on the official notice.",
+   "notice": "https://www.balmerlawrie.com/careers/current-openings",
+   "noticePdf": false,
+   "org": "Balmer Lawrie & Co. Ltd",
+   "posts": 18,
+   "quals": [
+    "grad",
+    "eng",
+    "pg"
+   ],
+   "ref": "",
+   "state": "All India",
+   "subjects": [
+    "Any",
+    "Electrical & Electronics",
+    "Civil Engineering",
+    "Computer Science",
+    "Management"
+   ],
+   "title": "Officer, Junior Officer, Assistant Manager, Deputy Manager & Chief Operating Officer (18 posts, various functions)",
+   "type": "PSU",
+   "id": "balmer-lawrie-18-posts-dec-2026"
   },
   {
    "added": "2026-12-02T12:50:00+05:30",
@@ -6640,6 +6670,36 @@
    "title": "Village Panchayat Secretary",
    "type": "State Govt",
    "id": "tnrd-panchayat-secretary-2026"
+  },
+  {
+   "added": "2026-12-02T14:58:00+05:30",
+   "apply": "https://www.academictransfer.com/en/jobs/365300/phd-in-synthesis-of-sustainable-pfas-free-polymers-for-high-performance-applications/apply/",
+   "country": "Netherlands",
+   "field": "Teaching & Research",
+   "kind": [
+    "phd"
+   ],
+   "lab": true,
+   "lastDate": "2026-12-04",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Four-year funded PhD (salary scale P, EUR 3,204 to 4,051 per month) in the HARFF project; needs BSc and MSc in Chemistry with organic or polymer chemistry background. Ideal start 1 January 2027.",
+   "notice": "https://www.academictransfer.com/en/jobs/365300/phd-in-synthesis-of-sustainable-pfas-free-polymers-for-high-performance-applications",
+   "noticePdf": false,
+   "org": "Eindhoven University of Technology (TU/e)",
+   "posts": 1,
+   "quals": [
+    "pg"
+   ],
+   "ref": "2026/709",
+   "state": "International",
+   "subjects": [
+    "Chemistry"
+   ],
+   "title": "PhD position: Synthesis of Sustainable PFAS-Free Polymers for High-Performance Applications",
+   "type": "International",
+   "verified": true,
+   "id": "tue-phd-pfas-free-polymers-2026"
   },
   {
    "added": "2026-11-28T11:55:00+05:30",
