@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T08:47:12+05:30",
+ "updated": "2026-12-02T09:54:55+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -255,6 +255,30 @@
    "id": "amscl-procurement-2026"
   },
   {
+   "added": "2026-12-02T10:30:00+05:30",
+   "apply": "https://erecruitment.andamannicobar.gov.in/CSignin.aspx",
+   "field": "Other",
+   "lastDate": "2026-12-26",
+   "lastIST": "23:59",
+   "lastTime": "11:59 PM IST",
+   "notes": "Online application; fee Rs 100 (women and eligible ST exempt); age 18-33 (men), 18-38 (women) as on 26 Dec 2026; physical test includes 10 km run (8 km for women). From news reports; confirm on the official notice.",
+   "notice": "https://erecruitment.andamannicobar.gov.in",
+   "noticePdf": false,
+   "org": "Department of Environment & Forests, Andaman & Nicobar Administration",
+   "posts": 64,
+   "quals": [
+    "10"
+   ],
+   "ref": "",
+   "state": "Andaman and Nicobar Islands",
+   "subjects": [
+    "Any"
+   ],
+   "title": "Mazdoor (Group C), Nicobar Forest Division",
+   "type": "State Govt",
+   "id": "an-forest-nicobar-mazdoor-2026"
+  },
+  {
    "added": "2026-11-25T23:58:00+05:30",
    "apply": "",
    "field": "Engineering & Technical",
@@ -379,7 +403,7 @@
     "eng",
     "pg"
    ],
-   "ref": "",
+   "ref": "ARIAS/64/2026-SWIFT",
    "state": "Assam",
    "subjects": [
     "Agriculture",
@@ -1400,6 +1424,37 @@
    "title": "Technician (1), Group II (8 permanent posts)",
    "type": "Central Govt",
    "id": "csir-igib-technician-05-2026"
+  },
+  {
+   "added": "2026-12-02T10:30:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-17",
+   "lastIST": null,
+   "lastTime": "Walk-in 17 Dec 2026 (Jammu); 14 Dec 2026 (Srinagar)",
+   "notes": "Walk-in at CSIR-IIIM Canal Road, Jammu on 17 Dec 2026 (codes 01-05) and Br. Lab, Sanat Nagar, Srinagar on 14 Dec 2026 (code 06); bring filled Annexure-I. Max age 35 (PA-I, PA-II), 45 (PS-III). From news reports; confirm on the official notice.",
+   "notice": "https://iiim.res.in/wp-content/uploads/2026/12/advt-45-2026.pdf",
+   "noticePdf": true,
+   "org": "CSIR-Indian Institute of Integrative Medicine (IIIM), Jammu & Srinagar",
+   "posts": 7,
+   "quals": [
+    "grad",
+    "pg",
+    "phd"
+   ],
+   "ref": "Project Advertisement No. 45/2026",
+   "state": "Jammu and Kashmir",
+   "subjects": [
+    "Microbiology",
+    "Biotechnology",
+    "Botany",
+    "Agriculture",
+    "Pharmacy"
+   ],
+   "title": "Project Associate-I (5), Project Scientist-III (1) & Project Assistant-II (1), walk-in",
+   "type": "Central Govt",
+   "id": "csir-iiim-project-45-2026"
   },
   {
    "added": "2026-11-23T20:05:00+05:30",
@@ -4962,6 +5017,33 @@
    "id": "oil-walkin-fitter-mech-26-319"
   },
   {
+   "added": "2026-12-02T10:30:00+05:30",
+   "apply": "",
+   "field": "Health",
+   "lastDate": "2026-12-21",
+   "lastIST": "09:00",
+   "lastTime": "9:00 AM IST (walk-in registration closes)",
+   "notes": "Walk-in on 21 Dec 2026, registration 7-9 AM at Employee Welfare Office, Nehru Maidan, Duliajan; open to Assam and Arunachal Pradesh domiciles; GNM/B.Sc Nursing or relevant 2-year technician diploma with experience; max age 40 (General). From news reports; confirm on the official notice.",
+   "notice": "https://www.oil-india.com/download-advertisement-document?detail=NlVTeg==",
+   "noticePdf": true,
+   "org": "Oil India Limited, Field Headquarters, Duliajan",
+   "posts": 13,
+   "quals": [
+    "12",
+    "dip",
+    "grad"
+   ],
+   "ref": "HRAQ/CONT-WP-B/26-321",
+   "state": "Assam",
+   "subjects": [
+    "Nursing & Medicine",
+    "Medical Lab Technology"
+   ],
+   "title": "Contractual Nurse (9), Paramedical Dialysis Technician (1) & Paramedical Hospital Technician (3), walk-in",
+   "type": "PSU",
+   "id": "oil-walkin-nurse-tech-26-321"
+  },
+  {
    "added": "2026-11-22T22:55:00+05:30",
    "apply": "https://www.opsc.gov.in",
    "field": "Admin & Clerical",
@@ -5427,6 +5509,35 @@
    "type": "International",
    "verified": true,
    "id": "radboud-pd-relativity-2027"
+  },
+  {
+   "added": "2026-12-02T10:30:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-14",
+   "lastIST": "15:00",
+   "lastTime": "3:00 PM IST (walk-in registration closes)",
+   "notes": "Walk-in on 14 Dec 2026, registration 10 AM-3 PM at RCB, Faridabad; M.Sc Life Sciences (60%) with NET/GATE or equivalent, max age 35; Rs 37,000 + HRA for six months. From news reports; confirm on the official notice.",
+   "notice": "https://rcb.res.in/files/advertisement-files/advt._no._48_project_2026_hr.pdf",
+   "noticePdf": true,
+   "org": "Regional Centre for Biotechnology (RCB), Faridabad",
+   "posts": 1,
+   "quals": [
+    "pg",
+    "res"
+   ],
+   "ref": "48/Project/2026/HR",
+   "state": "Haryana",
+   "subjects": [
+    "Life Sciences",
+    "Biotechnology",
+    "Biochemistry",
+    "Botany"
+   ],
+   "title": "Project-JRF (plant molecular biology project), walk-in",
+   "type": "Central Govt",
+   "id": "rcb-pjrf-48-2026"
   },
   {
    "added": "2026-11-27T20:46:00+05:30",
