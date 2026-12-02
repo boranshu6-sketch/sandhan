@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T12:52:35+05:30",
+ "updated": "2026-12-02T13:52:13+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -874,6 +874,32 @@
    "title": "Assistant Professor (8 posts)",
    "type": "State Govt",
    "id": "birjhora-mahavidyalaya-2026"
+  },
+  {
+   "added": "2026-12-02T13:55:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lastDate": "2026-12-11",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Offline application to the Principal, Birjhora Kanya Mahavidyalaya, Bongaigaon 783380, with a demand draft of Rs 1,500 (Assistant Professor, DHE format) or Rs 500 (Junior Assistant: graduate with 6-month computer course and English/Assamese typing). From news reports; confirm on the official notice.",
+   "notice": "https://www.bkmbongaigaon.ac.in/uploads/notice_1795779481.pdf",
+   "noticePdf": true,
+   "org": "Birjhora Kanya Mahavidyalaya, Bongaigaon",
+   "posts": 2,
+   "quals": [
+    "grad",
+    "pg"
+   ],
+   "ref": "",
+   "state": "Assam",
+   "subjects": [
+    "Arts & Humanities",
+    "Any"
+   ],
+   "title": "Assistant Professor (History 1) and Junior Assistant (1)",
+   "type": "State Govt",
+   "id": "bkm-bongaigaon-ap-ja-2026"
   },
   {
    "added": "2026-11-22T15:30:00Z",
@@ -6950,6 +6976,55 @@
    "type": "Central Govt",
    "verified": true,
    "id": "upsc-14-2026"
+  },
+  {
+   "added": "2026-12-02T13:55:00+05:30",
+   "apply": "https://upsconline.nic.in",
+   "field": "Defence & Police",
+   "lastDate": "2026-12-22",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Per the UPSC 2027 calendar the notice is due on 2 December 2026, applications close 22 December 2026 and the exam is on 11 April 2027. Entry to IMA, INA, AFA and OTA; vacancies, fee and age limits will be in the detailed notice. From news reports; confirm on the official notice.",
+   "notice": "https://www.upsc.gov.in/uploads/2026/06/Calendar-Year-2027-Engl-200526_0.pdf",
+   "noticePdf": true,
+   "org": "Union Public Service Commission (UPSC)",
+   "posts": null,
+   "quals": [
+    "grad",
+    "eng"
+   ],
+   "ref": "",
+   "state": "All India",
+   "subjects": [
+    "Any"
+   ],
+   "title": "Combined Defence Services Examination (I), 2027",
+   "type": "Central Govt",
+   "id": "upsc-cds-1-2027"
+  },
+  {
+   "added": "2026-12-02T13:55:00+05:30",
+   "apply": "https://upsconline.nic.in",
+   "field": "Defence & Police",
+   "lastDate": "2026-12-22",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Per the UPSC 2027 calendar the notice is due on 2 December 2026, applications close 22 December 2026 and the exam is on 11 April 2027. Vacancies, fee and age limits will be in the detailed notice. From news reports; confirm on the official notice.",
+   "notice": "https://www.upsc.gov.in/uploads/2026/06/Calendar-Year-2027-Engl-200526_0.pdf",
+   "noticePdf": true,
+   "org": "Union Public Service Commission (UPSC)",
+   "posts": null,
+   "quals": [
+    "12"
+   ],
+   "ref": "",
+   "state": "All India",
+   "subjects": [
+    "Any"
+   ],
+   "title": "National Defence Academy & Naval Academy Examination (I), 2027",
+   "type": "Central Govt",
+   "id": "upsc-nda-na-1-2027"
   },
   {
    "added": "2026-11-22T04:01:09Z",
