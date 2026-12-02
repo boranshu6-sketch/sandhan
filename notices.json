@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T18:47:33+05:30",
+ "updated": "2026-12-02T19:53:17+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -682,6 +682,40 @@
    "title": "Lecturer in Pedagogy (Assamese, Mathematics, History) for B.Ed. and Lecturer for D.El.Ed.",
    "type": "State Govt",
    "id": "barpeta-bt-college-lecturer-2026"
+  },
+  {
+   "added": "2026-12-02T20:10:00+05:30",
+   "apply": "",
+   "country": "Germany",
+   "field": "Teaching & Research",
+   "kind": [
+    "phd"
+   ],
+   "lastDate": "2027-01-18",
+   "lastIST": null,
+   "lastTime": "",
+   "notes": "Up to EUR 10,000 for up to six months abroad (start from 1 Aug 2027) for students enrolled in MSc, PhD or medical programmes in drug discovery, agriculture, medical sciences, or climate and health; online application only. From news reports; confirm on the official notice.",
+   "notice": "https://www.bayer-foundation.com/science/fellowships-stipends",
+   "noticePdf": false,
+   "org": "Bayer Foundation",
+   "posts": null,
+   "quals": [
+    "grad",
+    "pg",
+    "res"
+   ],
+   "ref": "",
+   "state": "International",
+   "subjects": [
+    "Life Sciences",
+    "Pharmacy",
+    "Nursing & Medicine",
+    "Agriculture",
+    "Environmental Science"
+   ],
+   "title": "Bayer Foundation Scientific Fellowships 2027 (MSc, PhD and medical students)",
+   "type": "International",
+   "id": "bayer-foundation-fellowships-2027"
   },
   {
    "added": "2026-11-27T14:51:37+05:30",
@@ -3539,6 +3573,39 @@
    "id": "iitkgp-jrf-2026"
   },
   {
+   "added": "2026-12-02T20:10:00+05:30",
+   "apply": "https://imcbio-phdprogram.unistra.fr/",
+   "country": "France",
+   "field": "Teaching & Research",
+   "kind": [
+    "phd"
+   ],
+   "lab": true,
+   "lastDate": "2027-01-24",
+   "lastIST": "22:30",
+   "lastTime": "10:30 PM IST (6:00 PM Paris time)",
+   "notes": "Open to holders of an M2/Master's or equivalent (or expected in 2027); registration closes 17 Jan 2027, 6 PM Paris time, and applications must be finalised by 24 Jan 2027. Three-year funded fellowships; results expected 19 Feb 2027.",
+   "notice": "https://imcbio-phdprogram.unistra.fr/",
+   "noticePdf": false,
+   "org": "IMCBio Graduate School, University of Strasbourg (IGBMC, IBMC, IBMP, GMGM, ITM)",
+   "posts": 8,
+   "quals": [
+    "pg"
+   ],
+   "ref": "",
+   "state": "International",
+   "subjects": [
+    "Life Sciences",
+    "Biochemistry",
+    "Biotechnology",
+    "Microbiology"
+   ],
+   "title": "IMCBio International PhD Program, PhD Call 2027 (molecular and cellular biology)",
+   "type": "International",
+   "verified": true,
+   "id": "imcbio-phd-call-2027"
+  },
+  {
    "added": "2026-11-25T11:05:00+05:30",
    "apply": "https://ibpsreg.ibps.in/inbraoct26/",
    "field": "Apprenticeship",
@@ -4738,6 +4805,32 @@
    "id": "nit-meghalaya-gf-physics-2026"
   },
   {
+   "added": "2026-12-02T20:10:00+05:30",
+   "apply": "https://forms.gle/fCzPYZEKAi26cj1b9",
+   "field": "Teaching & Research",
+   "lastDate": "2026-12-08",
+   "lastIST": "17:00",
+   "lastTime": "5:00 PM IST",
+   "notes": "PhD or submitted thesis with first class BE/BTech and ME/MTech in the relevant specialisation; apply through the online form linked in the notice. From news reports; confirm on the official notice.",
+   "notice": "https://nitsikkim.ac.in/documents/Opportunities/2026/Advertisement_Rec_Temp%20Faculty_ME_2026.pdf",
+   "noticePdf": true,
+   "org": "National Institute of Technology (NIT) Sikkim",
+   "posts": null,
+   "quals": [
+    "eng",
+    "pg",
+    "phd"
+   ],
+   "ref": "",
+   "state": "Sikkim",
+   "subjects": [
+    "Mechanical Engineering"
+   ],
+   "title": "Temporary Faculty, Mechanical Engineering (Production / Industrial Engineering)",
+   "type": "Central Govt",
+   "id": "nit-sikkim-temp-faculty-me-2026"
+  },
+  {
    "added": "2026-11-28T11:55:00+05:30",
    "apply": "",
    "field": "Teaching & Research",
@@ -5021,6 +5114,31 @@
    "title": "Assistant Registrar (1), University Engineer (1) & Warden (2)",
    "type": "State Govt",
    "id": "nlu-assam-ar-ue-warden-2026"
+  },
+  {
+   "added": "2026-12-02T20:10:00+05:30",
+   "apply": "https://npcrecruitments.in/",
+   "field": "Admin & Clerical",
+   "lastDate": "2026-12-28",
+   "lastIST": "17:00",
+   "lastTime": "5:00 PM IST",
+   "notes": "Group B, Pay Level 6 (Rs 35,400-1,12,400); graduate degree plus 5 years' experience in accounts/finance or administrative work in government, PSU or autonomous body; online registration. From news reports; confirm on the official notice.",
+   "notice": "https://npcindia.gov.in/api/v1/careers/files/career_20261127172235_95722401f80343f69249971ab3ee7e85.pdf",
+   "noticePdf": true,
+   "org": "National Productivity Council (NPC)",
+   "posts": 15,
+   "quals": [
+    "grad"
+   ],
+   "ref": "",
+   "state": "All India",
+   "subjects": [
+    "Commerce & Accounts",
+    "Any"
+   ],
+   "title": "Technical Assistant (Accounts) (10) & Technical Assistant (5)",
+   "type": "Central Govt",
+   "id": "npc-ta-accounts-15-2026"
   },
   {
    "added": "2026-11-25T13:50:00+05:30",
