@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T14:47:00+05:30",
+ "updated": "2026-12-02T15:51:49+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -1952,6 +1952,35 @@
    "type": "Central Govt",
    "verified": true,
    "id": "dos-deputation-groupab-2026"
+  },
+  {
+   "added": "2026-12-02T15:55:00+05:30",
+   "apply": "https://dshm.delhi.gov.in/",
+   "field": "Health",
+   "lastDate": "2026-12-16",
+   "lastIST": "17:00",
+   "lastTime": "5:00 PM IST",
+   "notes": "Online applications from 2 Dec 2026; MO needs MBBS with DMC registration (max age 45), Pharmacist B.Pharm or D.Pharm (max 30), MPHW ANM or 12th plus MPHW course with 2 years' experience (max 30); no fee reported. From news reports; confirm on the official notice.",
+   "notice": "https://dshm.delhi.gov.in/",
+   "noticePdf": false,
+   "org": "Delhi State Health Mission (DSHM), Govt of NCT of Delhi",
+   "posts": 800,
+   "quals": [
+    "10",
+    "12",
+    "dip",
+    "grad",
+    "med"
+   ],
+   "ref": "5-2026",
+   "state": "Delhi",
+   "subjects": [
+    "Nursing & Medicine",
+    "Pharmacy"
+   ],
+   "title": "Medical Officer (300), Pharmacist (250) & MPHW (250), contractual under PM-ABHIM",
+   "type": "State Govt",
+   "id": "dshm-mo-pharmacist-mphw-800-2026"
   },
   {
    "added": "2026-11-25T23:05:00+05:30",
