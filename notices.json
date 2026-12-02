@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T19:53:17+05:30",
+ "updated": "2026-12-02T22:52:26+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -2325,6 +2325,30 @@
    "id": "gail-cgm-law-2026"
   },
   {
+   "added": "2026-12-02T23:05:00+05:30",
+   "apply": "",
+   "field": "Other",
+   "lastDate": "2026-12-09",
+   "lastIST": null,
+   "lastTime": "",
+   "notes": "Minimum graduate with basic computer skills; relevant experience desirable. Apply by emailing a resume as given on the university website. From news reports; confirm on the official notice.",
+   "notice": "https://gcuniversity.ac.in/",
+   "noticePdf": false,
+   "org": "Girijananda Chowdhury University",
+   "posts": null,
+   "quals": [
+    "grad"
+   ],
+   "ref": "",
+   "state": "Assam",
+   "subjects": [
+    "Any"
+   ],
+   "title": "Warden (Boys & Girls Hostel), Tezpur Campus",
+   "type": "Private",
+   "id": "gcu-tezpur-warden-dec-2026"
+  },
+  {
    "added": "2026-11-22T22:30:00Z",
    "apply": "",
    "field": "Teaching & Research",
@@ -3741,6 +3765,32 @@
    "id": "iocl-barauni-apprentice-2026"
   },
   {
+   "added": "2026-12-02T23:05:00+05:30",
+   "apply": "https://ipa.org.in/recruitment-view/87/je-civil-20-posts-je-mechanical-08-posts",
+   "field": "Engineering & Technical",
+   "lastDate": "2027-01-07",
+   "lastIST": null,
+   "lastTime": "",
+   "notes": "Online applications tentatively 7 Dec 2026 to 7 Jan 2027; diploma or degree in the discipline; age up to 30 (relaxations apply); fee Rs 400 UR, Rs 300 OBC/EWS, nil for SC/ST/women/PwBD. From news reports; confirm on the official notice.",
+   "notice": "https://ipa.org.in/upload/media/media-2026112810443561743639.pdf",
+   "noticePdf": true,
+   "org": "Indian Ports Association (IPA)",
+   "posts": 28,
+   "quals": [
+    "dip",
+    "eng"
+   ],
+   "ref": "2026/ALHW/01",
+   "state": "All India",
+   "subjects": [
+    "Civil Engineering",
+    "Mechanical Engineering"
+   ],
+   "title": "Junior Engineer (Civil 20, Mechanical 8), Andaman Lakshadweep Harbour Works",
+   "type": "Central Govt",
+   "id": "ipa-alhw-je-2026"
+  },
+  {
    "added": "2026-11-22T07:00:06Z",
    "apply": "",
    "field": "Engineering & Technical",
@@ -3837,6 +3887,31 @@
    "title": "JSPS Postdoctoral Fellowship (Standard), FY2027 second round",
    "type": "International",
    "id": "jsps-postdoc-2027"
+  },
+  {
+   "added": "2026-12-02T23:05:00+05:30",
+   "apply": "https://cetonline.karnataka.gov.in/kea/gpcfdasdarpc2026",
+   "field": "Admin & Clerical",
+   "lastDate": "2026-12-04",
+   "lastIST": null,
+   "lastTime": "",
+   "notes": "Last date extended from 25 Nov to 4 Dec 2026 (RPC 4,233 and Kalyana Karnataka 1,198 posts). Fee Rs 750 (GM/2A/2B/3A/3B), Rs 500 (SC/ST/Cat-1), Rs 250 (PwD); age 18-40 for GM. From news reports; confirm on the official notice.",
+   "notice": "https://cetonline.karnataka.gov.in/",
+   "noticePdf": false,
+   "org": "Karnataka Examinations Authority (KEA)",
+   "posts": 5431,
+   "quals": [
+    "12",
+    "grad"
+   ],
+   "ref": "",
+   "state": "Karnataka",
+   "subjects": [
+    "Any"
+   ],
+   "title": "First Division Assistant (FDA), Second Division Assistant (SDA) & other Group C posts",
+   "type": "State Govt",
+   "id": "kea-fda-sda-5431-2026"
   },
   {
    "added": "2026-11-25T10:05:00+05:30",
@@ -6737,6 +6812,35 @@
    "title": "Psychologist, Therapists, Special Educator, Nurse, Data Entry Operator & other posts at Cross Disability Early Intervention Centres (Cuttack, Guwahati, Balangir, Ranchi, Imphal)",
    "type": "Central Govt",
    "id": "svnirtar-cdeic-75-2026"
+  },
+  {
+   "added": "2026-12-02T23:05:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-17",
+   "lastIST": null,
+   "lastTime": "",
+   "notes": "M.Sc./B.E./B.Tech./BS-MS with 55% and valid NET/GATE; Rs 37,000 per month plus HRA; age up to 28 (relaxation as per rules). Apply by email to the PI (Dr Saona Seth) with Annexure-I and CV. From news reports; confirm on the official notice.",
+   "notice": "https://www.tezu.ernet.in/ProjectWalkin/20-649Advt.Hin-Eng.pdf",
+   "noticePdf": true,
+   "org": "Tezpur University",
+   "posts": 1,
+   "quals": [
+    "pg",
+    "eng",
+    "res"
+   ],
+   "ref": "",
+   "state": "Assam",
+   "subjects": [
+    "Chemistry",
+    "Materials Science",
+    "Chemical Engineering"
+   ],
+   "title": "Junior Research Fellow, MOF composite membranes for PEM fuel cells (Applied Sciences)",
+   "type": "Central Govt",
+   "id": "tezu-jrf-mof-pemfc-2026"
   },
   {
    "added": "2026-11-27T18:05:00+05:30",
