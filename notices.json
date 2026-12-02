@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T11:53:23+05:30",
+ "updated": "2026-12-02T12:52:35+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -625,6 +625,33 @@
    "title": "Junior Administrative Assistant",
    "type": "State Govt",
    "id": "avs-kahilipara-jaa-2026"
+  },
+  {
+   "added": "2026-12-02T12:50:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lastDate": "2026-12-09",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "2 B.Ed. pedagogy lecturers (PG with 55%, M.Ed. with 55% and NET/SLET/PhD) and 2 D.El.Ed. lecturers (Master's and M.Ed./M.A. Education with 50%). Applications by post or in person to the Principal with a Rs 500 fee, to reach by 9 December 2026. From news reports; confirm on the official notice.",
+   "notice": "https://barpetabtcollege.org/images/content/recruitments/1796117722Advertisement%20in%20Details%20%201st%20Dec%202026.pdf",
+   "noticePdf": true,
+   "org": "Barpeta BT College, Barpeta",
+   "posts": 4,
+   "quals": [
+    "pg",
+    "bed"
+   ],
+   "ref": "",
+   "state": "Assam",
+   "subjects": [
+    "Education",
+    "Arts & Humanities",
+    "Mathematics"
+   ],
+   "title": "Lecturer in Pedagogy (Assamese, Mathematics, History) for B.Ed. and Lecturer for D.El.Ed.",
+   "type": "State Govt",
+   "id": "barpeta-bt-college-lecturer-2026"
   },
   {
    "added": "2026-11-27T14:51:37+05:30",
