@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T22:52:52+05:30",
+ "updated": "2026-12-03T23:49:09+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -2075,6 +2075,30 @@
    "title": "Principal",
    "type": "State Govt",
    "id": "darrang-college-principal-2026"
+  },
+  {
+   "added": "2026-12-03T23:58:00+05:30",
+   "apply": "",
+   "field": "Admin & Clerical",
+   "lastDate": "2026-12-21",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Open only to serving staff with at least 15 years' service in a DC establishment in Assam, with experience especially in the Revenue branch; application in the standard form through proper channel to reach the DC, Dhubri by 21 Dec 2026. Pay Band Rs 22,000-97,000 plus Grade Pay Rs 11,500. From news reports; confirm on the official notice.",
+   "notice": "https://dhubri.assam.gov.in/sites/default/files/public_utility/Advertisement%20for%20Revenue%20Sheristedar.pdf",
+   "noticePdf": true,
+   "org": "Office of the District Commissioner, Dhubri",
+   "posts": null,
+   "quals": [
+    "grad"
+   ],
+   "ref": "PER-11/293/2023-PER-DBB/295",
+   "state": "Assam",
+   "subjects": [
+    "Any"
+   ],
+   "title": "Revenue Sheristadar (in-service, Assam Ministerial District Establishment)",
+   "type": "State Govt",
+   "id": "dc-dhubri-revenue-sheristadar-2026"
   },
   {
    "added": "2026-11-22T04:00:05Z",
@@ -5215,6 +5239,31 @@
    "title": "CALIBRE AI in Biology Postdoctoral Fellowship (2027 call)",
    "type": "Central Govt",
    "id": "ncbs-calibre-ai-bio-pdf-2027"
+  },
+  {
+   "added": "2026-12-03T23:58:00+05:30",
+   "apply": "",
+   "field": "Admin & Clerical",
+   "lastDate": "2027-01-04",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Posts include LDC (4), Private Secretary, Senior Hindi Translator, Assistant (Accounts) and Steno Grade-D, on deputation for serving officers (age up to 45) or contract for retired officers (up to 62) and qualified professionals; apply by post or email to NCSK, Lok Nayak Bhawan, Khan Market, New Delhi. From news reports; confirm on the official notice.",
+   "notice": "https://ncsk.nic.in",
+   "noticePdf": false,
+   "org": "National Commission for Safai Karamcharis (NCSK), New Delhi",
+   "posts": 12,
+   "quals": [
+    "12",
+    "grad"
+   ],
+   "ref": "11023/1/2026-Admn.",
+   "state": "Delhi",
+   "subjects": [
+    "Any"
+   ],
+   "title": "Deputy Director, Assistant Director, Section Officer, LDC & other posts (12, deputation/contract)",
+   "type": "Central Govt",
+   "id": "ncsk-deputation-contract-12-2026"
   },
   {
    "added": "2026-11-23T12:40:00Z",
