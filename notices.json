@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T19:48:12+05:30",
+ "updated": "2026-12-03T20:47:30+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -363,6 +363,30 @@
    "title": "Assistant Motor Vehicle Inspector, Technical Assistant, Assistant Chemical Examiner, Royalty Inspector, AD (Mines) & Lab Assistant",
    "type": "State Govt",
    "id": "appsc-amvi-mines-2026"
+  },
+  {
+   "added": "2026-12-03T20:55:00+05:30",
+   "apply": "https://psc.ap.gov.in/",
+   "field": "Admin & Clerical",
+   "lastDate": "2026-12-28",
+   "lastIST": "23:59",
+   "lastTime": "11:59 PM IST",
+   "notes": "Needs at least 5 years' practice as an advocate in the AP High Court or Supreme Court; age 28-44 as on 1 July 2026; online application via OTPR, selection by computer-based test. From news reports; confirm on the official notice.",
+   "notice": "https://psc.ap.gov.in/",
+   "noticePdf": false,
+   "org": "Andhra Pradesh Public Service Commission (APPSC)",
+   "posts": 6,
+   "quals": [
+    "grad"
+   ],
+   "ref": "Notification No. 29/2026",
+   "state": "Andhra Pradesh",
+   "subjects": [
+    "Law"
+   ],
+   "title": "Deputy Commissioner of Endowments",
+   "type": "State Govt",
+   "id": "appsc-dy-commr-endowments-29-2026"
   },
   {
    "added": "2026-11-22T04:01:06Z",
