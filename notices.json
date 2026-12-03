@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T05:52:08+05:30",
+ "updated": "2026-12-03T06:52:25+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -1563,6 +1563,40 @@
    "title": "Junior Research Fellow, Mulberry Division (walk-in, 3 Dec 2026)",
    "type": "Central Govt",
    "id": "csgrc-jrf-hosur-2026"
+  },
+  {
+   "added": "2026-12-03T07:05:00+05:30",
+   "apply": "https://www.ceeri.res.in/",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-21",
+   "lastIST": "17:00",
+   "lastTime": "5:00 PM IST",
+   "notes": "Online application on the CEERI website; qualifications range from B.Sc./diploma to M.Sc., M.Tech or PhD (some posts need NET/GATE); pay Rs 20,000 to 57,000 per month consolidated. From news reports; confirm on the official notice.",
+   "notice": "https://www.ceeri.res.in/",
+   "noticePdf": false,
+   "org": "CSIR-Central Electronics Engineering Research Institute (CEERI), Pilani",
+   "posts": 17,
+   "quals": [
+    "dip",
+    "grad",
+    "eng",
+    "pg",
+    "res",
+    "phd"
+   ],
+   "ref": "PF-10/2026",
+   "state": "Rajasthan",
+   "subjects": [
+    "Electrical & Electronics",
+    "Physics",
+    "Computer Science",
+    "Materials Science",
+    "Chemistry"
+   ],
+   "title": "Senior Project Associate, SRF, JRF, Project Associate & Project Assistant (project posts)",
+   "type": "Central Govt",
+   "id": "csir-ceeri-pf10-2026"
   },
   {
    "added": "2026-11-27T07:35:00Z",
@@ -4569,6 +4603,40 @@
    "title": "Stenographer Grade-III",
    "type": "State Govt",
    "id": "mpsc-steno-g3-18-2026"
+  },
+  {
+   "added": "2026-12-03T07:05:00+05:30",
+   "apply": "",
+   "country": "European Union",
+   "field": "Teaching & Research",
+   "kind": [
+    "phd"
+   ],
+   "lab": true,
+   "lastDate": "2027-01-30",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Six of 15 positions still open: DC13 closes 30 Jan 2027, DC3 31 Jan 2027, DC10 1 May 2027, DC4/DC6/DC8 31 May 2027; apply by email to the coordinator with the documents listed. Master's in a relevant field, English B2 and MSCA mobility rule apply. From news reports; confirm on the official notice.",
+   "notice": "https://ideas-msca.eu/",
+   "noticePdf": false,
+   "org": "IDEAS Doctoral Network (Marie Sklodowska-Curie Actions), coordinated by University of Lille",
+   "posts": 6,
+   "quals": [
+    "pg",
+    "res"
+   ],
+   "ref": "",
+   "state": "International",
+   "subjects": [
+    "Physics",
+    "Chemistry",
+    "Materials Science",
+    "Pharmacy",
+    "Biotechnology"
+   ],
+   "title": "Doctoral Candidates (MSCA IDEAS Doctoral Network, remaining positions DC3, DC4, DC6, DC8, DC10, DC13)",
+   "type": "International",
+   "id": "msca-ideas-dn-phd-2027"
   },
   {
    "added": "2026-11-22T06:10:05Z",
