@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T13:52:18+05:30",
+ "updated": "2026-12-03T14:52:28+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -2300,6 +2300,40 @@
    "id": "embl-eipod-linc-2027"
   },
   {
+   "added": "2026-12-03T15:05:00+05:30",
+   "apply": "https://applications.embo.org/01/register.php?reg=S019",
+   "country": "European Union",
+   "field": "Teaching & Research",
+   "kind": [
+    "postdoc"
+   ],
+   "lab": true,
+   "lastDate": "2027-01-22",
+   "lastIST": "18:30",
+   "lastTime": "6:30 PM IST (14:00 CET)",
+   "notes": "Applications are accepted year-round; 22 January 2027 is the next hard cut-off. Check the eligibility and mobility rules on the EMBO site before applying.",
+   "notice": "https://www.embo.org/funding/fellowships-grants-and-career-support/postdoctoral-fellowships/application/",
+   "noticePdf": false,
+   "org": "European Molecular Biology Organization (EMBO)",
+   "posts": null,
+   "quals": [
+    "phd",
+    "pdf"
+   ],
+   "ref": "",
+   "state": "International",
+   "subjects": [
+    "Life Sciences",
+    "Biochemistry",
+    "Biotechnology",
+    "Microbiology"
+   ],
+   "title": "EMBO Postdoctoral Fellowships (January 2027 cut-off)",
+   "type": "International",
+   "verified": true,
+   "id": "embo-postdoc-jan-2027"
+  },
+  {
    "added": "2026-11-26T19:10:00+05:30",
    "apply": "",
    "field": "Health",
@@ -2800,6 +2834,38 @@
    "title": "Associate Professor-II (Life Sciences, Bioinformatics, Pharmacy/Pharmacology)",
    "type": "Central Govt",
    "id": "iasst-assoc-prof2-2026"
+  },
+  {
+   "added": "2026-12-03T15:05:00+05:30",
+   "apply": "",
+   "field": "Agriculture",
+   "lab": true,
+   "lastDate": "2026-12-11",
+   "lastIST": "10:00",
+   "lastTime": "Walk-in, reporting 10:00 AM IST",
+   "notes": "JRF (DBT mahseer genomics project, Rs 37,000 + HRA, NET/GATE required, age up to 35) and YP-II (NICRA project, Rs 42,000, age 21-45); walk-in at ICAR-CICFR, Bhimtal with form and biodata. From news reports; confirm on the official notice.",
+   "notice": "https://cicfr.res.in/wp-content/uploads/2026/11/Recruitment-1.pdf",
+   "noticePdf": true,
+   "org": "ICAR-Central Institute of Coldwater Fisheries Research (CICFR), Bhimtal",
+   "posts": 3,
+   "quals": [
+    "pg",
+    "res"
+   ],
+   "ref": "12-1(19)/2018-Estt.Pt.III",
+   "state": "Uttarakhand",
+   "subjects": [
+    "Zoology",
+    "Life Sciences",
+    "Biotechnology",
+    "Biochemistry",
+    "Microbiology",
+    "Environmental Science",
+    "Agriculture"
+   ],
+   "title": "Junior Research Fellow (1) & Young Professional-II (2), walk-in 11 Dec",
+   "type": "Central Govt",
+   "id": "icar-cicfr-jrf-yp2-dec-2026"
   },
   {
    "added": "2026-11-25T10:30:00Z",
@@ -7635,6 +7701,35 @@
    "type": "International",
    "verified": true,
    "id": "tue-phd-pfas-free-polymers-2026"
+  },
+  {
+   "added": "2026-12-03T15:05:00+05:30",
+   "apply": "https://twas.org/opportunity/twas-fapesp-postdoctoral-fellowship-programme-developing-countries",
+   "country": "Brazil",
+   "field": "Teaching & Research",
+   "kind": [
+    "postdoc"
+   ],
+   "lab": true,
+   "lastDate": "2027-04-01",
+   "notes": "Up to 12 months at a host institution in São Paulo state, Brazil, for nationals of developing countries with a PhD obtained in the last 7 years; no age limit. Apply online through the programme page.",
+   "notice": "https://twas.org/opportunities/fellowships/postdoctoral",
+   "noticePdf": false,
+   "org": "The World Academy of Sciences (TWAS) and FAPESP",
+   "posts": null,
+   "quals": [
+    "phd",
+    "pdf"
+   ],
+   "ref": "",
+   "state": "International",
+   "subjects": [
+    "Any"
+   ],
+   "title": "TWAS-FAPESP Postdoctoral Fellowship for Developing Countries (Brazil)",
+   "type": "International",
+   "verified": true,
+   "id": "twas-fapesp-postdoc-2027"
   },
   {
    "added": "2026-11-28T11:55:00+05:30",
