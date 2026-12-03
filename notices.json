@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T12:48:16+05:30",
+ "updated": "2026-12-03T13:52:18+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -1063,6 +1063,32 @@
    "title": "Assistant Education Development Officer (AEDO)",
    "type": "State Govt",
    "id": "bpsc-aedo-16-2026"
+  },
+  {
+   "added": "2026-12-03T14:05:00+05:30",
+   "apply": "https://bpsc.bihar.gov.in",
+   "field": "Teaching & Research",
+   "lastDate": "2027-01-21",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Online applications open 22 December 2026. PhD in the subject with 8 years' experience and at least 6 research publications; minimum age 30; pay Level 13A1; fee Rs 100 (general). From news reports; confirm on the official notice.",
+   "notice": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Advertisement-23-252026-Associate-Professor-Phy-Math-Chem-in-EC_BPSC-20261127-8o94lb.pdf",
+   "noticePdf": true,
+   "org": "Bihar Public Service Commission (BPSC)",
+   "posts": 12,
+   "quals": [
+    "phd"
+   ],
+   "ref": "Advt. No. 23/2026",
+   "state": "Bihar",
+   "subjects": [
+    "Physics",
+    "Chemistry",
+    "Mathematics"
+   ],
+   "title": "Associate Professor (Physics 5, Chemistry 4, Mathematics 3)",
+   "type": "State Govt",
+   "id": "bpsc-assoc-prof-pcm-23-2026"
   },
   {
    "added": "2026-11-23T18:55:00+05:30",
@@ -7857,6 +7883,34 @@
    "type": "International",
    "verified": true,
    "id": "unicef-nyc-d1-2026"
+  },
+  {
+   "added": "2026-12-03T14:05:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "kind": [
+    "postdoc"
+   ],
+   "lastDate": "2027-01-15",
+   "lastIST": "17:00",
+   "lastTime": "5:00 PM IST",
+   "notes": "For Indian citizens affiliated with an Indian academic institution, PhD awarded on or after 1 January 2021, not holding a permanent post; 2–3 positions for 24 months with a USD 1,750 monthly stipend. From news reports; confirm on the official notice.",
+   "notice": "https://uohyd.ac.in/careers-uoh/files/postings/12007.pdf",
+   "noticePdf": true,
+   "org": "University of Hyderabad, Department of Political Science",
+   "posts": null,
+   "quals": [
+    "pdf"
+   ],
+   "ref": "",
+   "state": "Telangana",
+   "subjects": [
+    "Social Sciences",
+    "Arts & Humanities"
+   ],
+   "title": "UoH–Harvard-Yenching Institute Postdoctoral Fellowship in China Studies",
+   "type": "Central Govt",
+   "id": "uoh-hyi-china-studies-pdf-2027"
   },
   {
    "added": "2026-11-26T06:10:00+05:30",
