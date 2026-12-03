@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T07:51:58+05:30",
+ "updated": "2026-12-03T08:47:56+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -3564,6 +3564,32 @@
    "id": "iitg-admin-asst-transpath-2026"
   },
   {
+   "added": "2026-12-03T09:05:00+05:30",
+   "apply": "https://iitg.ac.in/rndproj/recruitment/",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-04",
+   "lastIST": "17:00",
+   "lastTime": "5:00 PM IST",
+   "notes": "Master's in science or engineering with 4 years' experience in computational chemistry; Rs 38,000 plus 10% HRA for 4 months; offline interview on 7 Dec 2026 at 10:00 AM. From news reports; confirm on the official notice.",
+   "notice": "https://www.iitg.ac.in/pdf/d9fd493a1cf20143b6bfe7ad3c7a6ab2.pdf",
+   "noticePdf": true,
+   "org": "IIT Guwahati, Department of Chemistry (R&D Section)",
+   "posts": 1,
+   "quals": [
+    "pg",
+    "res"
+   ],
+   "ref": "IITG/II&SI/Project Staff Rectt-2026/163",
+   "state": "Assam",
+   "subjects": [
+    "Chemistry"
+   ],
+   "title": "Associate Project Scientist (computational chemistry), IIT Guwahati–Oil India nanofluidics project",
+   "type": "Central Govt",
+   "id": "iitg-aps-chem-nanofluidic-2026"
+  },
+  {
    "added": "2026-11-27T14:51:37+05:30",
    "apply": "https://iitg.ac.in/rndproj/recruitment/",
    "field": "Teaching & Research",
@@ -3587,6 +3613,31 @@
    "title": "Faculty Coordinator, Department of Chemical Engineering (project)",
    "type": "Central Govt",
    "id": "iitg-faculty-coord-cheme-2026"
+  },
+  {
+   "added": "2026-12-03T09:05:00+05:30",
+   "apply": "https://iitg.ac.in/rndproj/recruitment/",
+   "field": "Teaching & Research",
+   "lastDate": "2026-12-04",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Diploma in Electrical or Electronics Engineering with 3 years' experience; Rs 28,000 per month for 3 months; online interview on 8 Dec 2026 at 11:00 AM. From news reports; confirm on the official notice.",
+   "notice": "https://www.iitg.ac.in/pdf/3dce7fe749b33786c5dc2c3c55bdf733.pdf",
+   "noticePdf": true,
+   "org": "IIT Guwahati, Centre for Intelligent Cyber Physical Systems (R&D Section)",
+   "posts": 1,
+   "quals": [
+    "dip",
+    "eng"
+   ],
+   "ref": "ICPSSPNNMHS00228xSKD003",
+   "state": "Assam",
+   "subjects": [
+    "Electrical & Electronics"
+   ],
+   "title": "Junior Project Fellow, Himalayan ecohydrology project",
+   "type": "Central Govt",
+   "id": "iitg-jpf-ecohydrology-2026"
   },
   {
    "added": "2026-11-22T07:00:02Z",
@@ -3613,6 +3664,66 @@
    "title": "Junior Research Fellow (GATE), Mechanical Engineering project",
    "type": "Central Govt",
    "id": "iitg-jrf-mech-2026"
+  },
+  {
+   "added": "2026-12-03T09:05:00+05:30",
+   "apply": "https://iitg.ac.in/rndproj/recruitment/",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-03",
+   "lastIST": "17:30",
+   "lastTime": "5:30 PM IST",
+   "notes": "Six-month project posts ranging from Laboratory Attendant (Class 5) and Project Technician (ITI) to SRF (NET/GATE with 2 years' research) and Senior Project Scientist; apply online; offline interview on 7 Dec 2026 at 10:00 AM. From news reports; confirm on the official notice.",
+   "notice": "https://www.iitg.ac.in/pdf/f2bd46e6c1aa5a56a485e4ca13e87cc8.pdf",
+   "noticePdf": true,
+   "org": "IIT Guwahati, Centre for Nanotechnology (R&D Section)",
+   "posts": 21,
+   "quals": [
+    "8",
+    "iti",
+    "grad",
+    "eng",
+    "pg",
+    "res",
+    "phd"
+   ],
+   "ref": "2627R-0599-NANO0771DIPN",
+   "state": "Assam",
+   "subjects": [
+    "Physics",
+    "Chemistry",
+    "Materials Science",
+    "Electrical & Electronics",
+    "Commerce & Accounts",
+    "Computer Science"
+   ],
+   "title": "SRF (8), Project Engineers/Scientists, Project Technician, Lab Attendant, Admin Assistant & other project posts, INUP-i2i2",
+   "type": "Central Govt",
+   "id": "iitg-nano-inup-21-posts-2026"
+  },
+  {
+   "added": "2026-12-03T09:05:00+05:30",
+   "apply": "https://iitg.ac.in/rndproj/recruitment/",
+   "field": "Engineering & Technical",
+   "lastDate": "2026-12-06",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "B.E./B.Tech in Electronics & Communication, Electrical, Instrumentation or allied areas; Rs 29,500 per month for 6 months; online interview on 7 Dec 2026 at 11:00 AM. From news reports; confirm on the official notice.",
+   "notice": "https://www.iitg.ac.in/pdf/5c0b4ece64c3a4e079f88b19e767d756.docx",
+   "noticePdf": false,
+   "org": "IIT Guwahati, Department of Design (R&D Section)",
+   "posts": 1,
+   "quals": [
+    "eng"
+   ],
+   "ref": "xDESSPNTIHF01322xxSA002",
+   "state": "Assam",
+   "subjects": [
+    "Electrical & Electronics"
+   ],
+   "title": "Project Associate-I (Electronics), SWASTH foot-health assistive product project",
+   "type": "Central Govt",
+   "id": "iitg-pa1-electronics-swasth-2026"
   },
   {
    "added": "2026-11-22T21:53:15+05:30",
@@ -3688,6 +3799,32 @@
    "title": "Research Associate-I, ISRO project on deep machine learning in fundamental and space physics",
    "type": "Central Govt",
    "id": "iitg-ra1-phys-ml-2026"
+  },
+  {
+   "added": "2026-12-03T09:05:00+05:30",
+   "apply": "https://iitg.ac.in/rndproj/recruitment/",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-08",
+   "lastIST": "17:00",
+   "lastTime": "5:00 PM IST",
+   "notes": "PhD in Engineering with at least three first-author papers on biomass pyrolysis; Rs 73,200 per month for 11 months; online interview on 11 Dec 2026 for shortlisted candidates. From news reports; confirm on the official notice.",
+   "notice": "https://www.iitg.ac.in/pdf/c2077bb400a0e362b86175f1c7239045.pdf",
+   "noticePdf": true,
+   "org": "IIT Guwahati, Department of Chemical Engineering (R&D Section)",
+   "posts": 1,
+   "quals": [
+    "phd",
+    "pdf"
+   ],
+   "ref": "2627R-0564-CLEG0619KAKM",
+   "state": "Assam",
+   "subjects": [
+    "Chemical Engineering"
+   ],
+   "title": "Research Associate-II, DST-INAE bio-oil hydrodeoxygenation project",
+   "type": "Central Govt",
+   "id": "iitg-ra2-cheme-biooil-2026"
   },
   {
    "added": "2026-11-26T06:10:00+05:30",
@@ -5104,7 +5241,7 @@
   },
   {
    "added": "2026-12-02T07:55:00+05:30",
-   "apply": "",
+   "apply": "https://forms.gle/igbzbtEX97rnhzHs7",
    "field": "Teaching & Research",
    "lab": true,
    "lastDate": "2026-12-15",
@@ -5120,7 +5257,7 @@
     "phd",
     "res"
    ],
-   "ref": "",
+   "ref": "NIPERG/Project-Rectt./2026/14",
    "state": "Assam",
    "subjects": [
     "Biotechnology",
