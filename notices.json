@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T11:48:27+05:30",
+ "updated": "2026-12-03T12:48:16+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -8470,6 +8470,38 @@
    "type": "International",
    "verified": true,
    "id": "warwick-phd-single-molecule-2027"
+  },
+  {
+   "added": "2026-12-03T00:00:00+05:30",
+   "apply": "",
+   "country": "United Kingdom",
+   "field": "Teaching & Research",
+   "kind": [
+    "phd"
+   ],
+   "lab": true,
+   "lastDate": "2027-02-16",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "48-month studentship (supervisors Prof. Julie Macpherson and Prof. Patrick Unwin), fully funded for UK applicants at the UKRI rate; self-funded applicants also considered. Apply by emailing a CV to j.macpherson@warwick.ac.uk; start Sept/Oct 2027.",
+   "notice": "https://www.jobs.ac.uk/job/DTR674/phd-studentship-nanoscale-electrochemistry-electrodeposition-of-crystalline",
+   "noticePdf": false,
+   "org": "University of Warwick, Department of Chemistry",
+   "posts": null,
+   "quals": [
+    "grad",
+    "pg"
+   ],
+   "ref": "",
+   "state": "International",
+   "subjects": [
+    "Chemistry",
+    "Physics",
+    "Materials Science"
+   ],
+   "title": "Funded PhD: Nanoscale electrochemistry – electrodeposition of crystalline transition metal dichalcogenides",
+   "type": "International",
+   "id": "warwick-phd-tmdc-electrodep-2027"
   },
   {
    "added": "2026-11-26T04:30:00Z",
