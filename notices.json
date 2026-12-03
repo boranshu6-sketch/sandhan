@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T10:47:55+05:30",
+ "updated": "2026-12-03T11:48:27+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -8523,6 +8523,32 @@
    "title": "Industrial Development Officer (Directorate of MSME)",
    "type": "State Govt",
    "id": "wbpsc-ido-2026"
+  },
+  {
+   "added": "2026-12-03T11:55:00+05:30",
+   "apply": "https://psc.wb.gov.in",
+   "field": "Admin & Clerical",
+   "lastDate": "2026-12-22",
+   "lastIST": "15:00",
+   "lastTime": "3:00 PM IST",
+   "notes": "B.Com, ICAI/ICMA membership, or two-year MBA/PGDM (Finance); knowledge of Bengali required. No fee; age up to 41 as on 01.01.2023; prelims, mains and personality test. From news reports; confirm on the official notice.",
+   "notice": "https://psc.wb.gov.in",
+   "noticePdf": false,
+   "org": "Public Service Commission, West Bengal (Finance Department, Govt of West Bengal)",
+   "posts": 20,
+   "quals": [
+    "grad",
+    "pg"
+   ],
+   "ref": "Advt. No. 18/2023",
+   "state": "West Bengal",
+   "subjects": [
+    "Commerce & Accounts",
+    "Management"
+   ],
+   "title": "West Bengal Audit and Accounts Service (WBAAS) Recruitment Examination",
+   "type": "State Govt",
+   "id": "wbpsc-wbaas-18-2023"
   },
   {
    "added": "2026-11-25T21:05:00+05:30",
