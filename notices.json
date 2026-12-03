@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T15:53:09+05:30",
+ "updated": "2026-12-03T16:47:41+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -1767,6 +1767,40 @@
    "title": "Project JRF (Molecular Biology and Biotechnology, post code BBD-8)",
    "type": "Central Govt",
    "id": "csir-niist-pjrf-pa38-2026"
+  },
+  {
+   "added": "2026-12-03T16:55:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-15",
+   "lastIST": "11:00",
+   "lastTime": "11:00 AM IST (walk-in reporting 9–11 AM)",
+   "notes": "Walk-in on 15 Dec 2026 at Vivekananda Hall, CSIR-NIScPR, Pusa Gate, New Delhi; four posts under the Jigyasa project and one PS-II on a haemophilia project. Pay Rs 25,000–67,000 plus HRA; age limit 35 (40 for Senior PA and PS-II). From news reports; confirm on the official notice.",
+   "notice": "https://niscpr.res.in/includes/images/jobs/job_Advertisement_1795607132_PpzqmyKbPifT.pdf",
+   "noticePdf": true,
+   "org": "CSIR-National Institute of Science Communication and Policy Research (NIScPR), New Delhi",
+   "posts": 5,
+   "quals": [
+    "pg",
+    "eng",
+    "med",
+    "phd",
+    "res"
+   ],
+   "ref": "NIScPR/01/XI/2026-R&A",
+   "state": "Delhi",
+   "subjects": [
+    "Life Sciences",
+    "Agriculture",
+    "Pharmacy",
+    "Nursing & Medicine",
+    "Physics",
+    "Chemistry"
+   ],
+   "title": "Project Associate-I (2), Project Associate-II, Senior Project Associate & Project Scientist-II, walk-in",
+   "type": "Central Govt",
+   "id": "csir-niscpr-pa-ps2-walkin-dec-2026"
   },
   {
    "added": "2026-11-28T06:52:00+05:30",
