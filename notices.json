@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T01:48:18+05:30",
+ "updated": "2026-12-04T02:50:56+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -259,6 +259,30 @@
    "title": "Driver (4) & Security Guard (4)",
    "type": "Private",
    "id": "ain-guwahati-driver-guard-2026"
+  },
+  {
+   "added": "2026-12-04T02:55:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lastDate": "2026-12-10",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Master's in Philosophy, Assamese-medium schooling, and 60% aggregate across HSLC, HSSLC and degree. Apply by email using the form on the school website; Rs 22,000 per month during probation. From news reports; confirm on the official notice.",
+   "notice": "https://www.assamjatiyabidyalay.com/wp-content/uploads/2026/12/Wanted-teacher-of-Philosophy-at-Assam-Jatiya-Bidyalay-against-leave-vacancy.pdf",
+   "noticePdf": true,
+   "org": "Assam Jatiya Bidyalay",
+   "posts": 1,
+   "quals": [
+    "pg"
+   ],
+   "ref": "",
+   "state": "Assam",
+   "subjects": [
+    "Arts & Humanities"
+   ],
+   "title": "Teacher (Philosophy), leave vacancy",
+   "type": "Private",
+   "id": "ajb-teacher-philosophy-dec-2026"
   },
   {
    "added": "2026-11-22T07:45:00Z",
@@ -2901,6 +2925,32 @@
    "id": "gu-monsoon-jrf-ra-2026"
   },
   {
+   "added": "2026-12-04T02:55:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": false,
+   "lastDate": "2026-12-10",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "RA needs PG and PhD in social science (Rs 30,000/month); Field Investigator needs PG in social science with 55% (Rs 15,000/month). Apply by email to the PI, Dr. Bharati Bharali. From news reports; confirm on the official notice.",
+   "notice": "https://drive.google.com/file/d/1pUT5ZWtbIZ8UL1kV2d2Z5_6FontxL9Sy/view",
+   "noticePdf": false,
+   "org": "Gauhati University, Department of Communication and Journalism",
+   "posts": 2,
+   "quals": [
+    "pg",
+    "phd"
+   ],
+   "ref": "",
+   "state": "Assam",
+   "subjects": [
+    "Social Sciences"
+   ],
+   "title": "Research Associate (1) & Field Investigator (1), ASDMA flood project",
+   "type": "State Govt",
+   "id": "gu-ra-fi-asdma-flood-2026"
+  },
+  {
    "added": "2026-11-22T21:53:15+05:30",
    "apply": "",
    "field": "Teaching & Research",
@@ -4853,6 +4903,30 @@
    "title": "Assistant Professor (History 1, Economics 1, Political Science 1)",
    "type": "State Govt",
    "id": "marangi-mahavidyalaya-ap-2026"
+  },
+  {
+   "added": "2026-12-04T02:55:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lastDate": "2026-12-18",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Ph.D. with 15 years as Professor or Associate Professor, 10 publications and UGC research score of 10; upper age 55. Apply by post in the DHE Assam format with a Rs 5,000 fee. From news reports; confirm on the official notice.",
+   "notice": "https://margheritacollege.in/upload/notice/1796274307.pdf",
+   "noticePdf": true,
+   "org": "Margherita College, Tinsukia",
+   "posts": 1,
+   "quals": [
+    "phd"
+   ],
+   "ref": "",
+   "state": "Assam",
+   "subjects": [
+    "Any"
+   ],
+   "title": "Principal",
+   "type": "State Govt",
+   "id": "margherita-college-principal-2026"
   },
   {
    "added": "2026-12-03T04:58:00+05:30",
@@ -7238,6 +7312,33 @@
    "id": "rrc-nr-apprentice-2026"
   },
   {
+   "added": "2026-12-04T02:55:00+05:30",
+   "apply": "https://sso.rajasthan.gov.in/",
+   "field": "Engineering & Technical",
+   "lastDate": "2026-12-17",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Diploma or degree in civil, mechanical or electrical engineering; age 18-40. Apply online via Rajasthan SSO from 18 Nov to 17 Dec 2026; fee Rs 600 (Rs 400 for reserved categories). From news reports; confirm on the official notice.",
+   "notice": "https://rssb.rajasthan.gov.in/",
+   "noticePdf": false,
+   "org": "Rajasthan Staff Selection Board (RSSB)",
+   "posts": 1909,
+   "quals": [
+    "dip",
+    "eng"
+   ],
+   "ref": "",
+   "state": "Rajasthan",
+   "subjects": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electrical & Electronics"
+   ],
+   "title": "Junior Engineer (Civil, Mechanical, Electrical) Combined Recruitment 2026",
+   "type": "State Govt",
+   "id": "rssb-je-combined-1909-2026"
+  },
+  {
    "added": "2026-11-22T03:00:02Z",
    "apply": "",
    "field": "Teaching & Research",
@@ -8633,6 +8734,30 @@
    "type": "International",
    "verified": true,
    "id": "uva-phd-nano-electrochem-2026"
+  },
+  {
+   "added": "2026-12-04T02:55:00+05:30",
+   "apply": "",
+   "field": "Health",
+   "lastDate": "2026-12-09",
+   "lastIST": "09:00",
+   "lastTime": "Walk-in interview, reporting 9:00 AM IST",
+   "notes": "Regular post; M.Sc Nursing with at least 2 years of teaching or clinical experience. Walk-in interview on 9 Dec 2026 at the school in Numaligarh; Rs 30,000 per month during probation. From news reports; confirm on the official notice.",
+   "notice": "https://vknrlnursingschool.edu.in/wp-content/uploads/2026/12/Advertisement-for-the-Post-of-Nursing-Tutor.pdf",
+   "noticePdf": true,
+   "org": "VKNRL School of Nursing, Numaligarh",
+   "posts": 1,
+   "quals": [
+    "pg"
+   ],
+   "ref": "",
+   "state": "Assam",
+   "subjects": [
+    "Nursing & Medicine"
+   ],
+   "title": "Nursing Tutor (Female)",
+   "type": "Private",
+   "id": "vknrl-nursing-tutor-dec-2026"
   },
   {
    "added": "2026-11-26T06:10:00+05:30",
