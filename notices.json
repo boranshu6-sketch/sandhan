@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T02:50:56+05:30",
+ "updated": "2026-12-04T03:52:28+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -2793,6 +2793,31 @@
    "title": "Chief Accounts Officer (contract, walk-in 8 Dec 2026)",
    "type": "State Govt",
    "id": "gmdwsb-cao-walkin-2026"
+  },
+  {
+   "added": "2026-12-04T04:00:00+05:30",
+   "apply": "",
+   "field": "Engineering & Technical",
+   "lastDate": "2026-12-05",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Contract posts for engineering graduates (Electrical, Mechanical, Electronics or related) with post-wise experience; online application via the Careers section of gujaratmetrorail.com; age limits as on 21 Nov 2026 range from 32 (Engineer) to 53 (AGM). From news reports; confirm on the official notice.",
+   "notice": "https://www.gujaratmetrorail.com/wp-content/uploads/2026/11/Recruitment-notification-of-Rolling-Stock-dept-21112026.pdf",
+   "noticePdf": true,
+   "org": "Gujarat Metro Rail Corporation (GMRC) Limited",
+   "posts": 12,
+   "quals": [
+    "eng"
+   ],
+   "ref": "GMRCL/HR/RECT/RS/Nov-2026/31",
+   "state": "Gujarat",
+   "subjects": [
+    "Electrical & Electronics",
+    "Mechanical Engineering"
+   ],
+   "title": "Additional GM, Joint GM, Sr DGM, Manager (O&M), Asst Manager, Engineer (Rolling Stock)",
+   "type": "State Govt",
+   "id": "gmrc-rolling-stock-31-2026"
   },
   {
    "added": "2026-11-22T22:30:00Z",
