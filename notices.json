@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T16:47:41+05:30",
+ "updated": "2026-12-03T17:46:29+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -1226,6 +1226,34 @@
    "id": "cci-bokajan-geologist-2026"
   },
   {
+   "added": "2026-12-03T12:20:00Z",
+   "apply": "https://www.apprenticeshipindia.gov.in/",
+   "field": "Apprenticeship",
+   "lastDate": "2026-12-22",
+   "lastTime": "",
+   "notes": "Trade 539 and Fresher 56 apply via the NAPS portal; Technician 386 and Graduate 200 apply via the NATS portal (nats.education.gov.in). Applications from 2 Dec 2026. From news reports; confirm on the official notice.",
+   "notice": "https://www.centralcoalfields.in/",
+   "noticePdf": false,
+   "org": "Central Coalfields Limited (CCL), Ranchi",
+   "posts": 1181,
+   "quals": [
+    "10",
+    "12",
+    "iti",
+    "dip",
+    "grad",
+    "eng"
+   ],
+   "ref": "CCL/Apprenticeship/Advertisement/2026-27/867",
+   "state": "Jharkhand",
+   "subjects": [
+    "Any"
+   ],
+   "title": "Trade, Fresher, Technician & Graduate Apprentices (1,181 seats)",
+   "type": "PSU",
+   "id": "ccl-apprentice-867-2026"
+  },
+  {
    "added": "2026-11-23T02:30:00Z",
    "apply": "https://www.coconutboard.gov.in",
    "field": "Agriculture",
@@ -2215,6 +2243,32 @@
    "title": "Multi Tasking Staff (MTS), Post Code 810/26",
    "type": "State Govt",
    "id": "dsssb-mts-06-2026"
+  },
+  {
+   "added": "2026-12-03T12:20:00Z",
+   "apply": "https://www.du.ac.in/",
+   "field": "Engineering & Technical",
+   "lab": true,
+   "lastDate": "2026-12-23",
+   "lastTime": "23 Dec 2026, or two weeks after publication in Employment News, whichever is later",
+   "notes": "Posts: Senior TA 19, Senior TA (Computers) 3, TA 33, TA (Computers) 30, Laboratory Assistant 27; relevant bachelor's/master's plus experience. Upper age 32 (35 for Senior TA); see 'Work with DU' > Advertisement. From news reports; confirm on the official notice.",
+   "notice": "https://www.du.ac.in/",
+   "noticePdf": false,
+   "org": "University of Delhi",
+   "posts": 112,
+   "quals": [
+    "grad",
+    "pg"
+   ],
+   "ref": "R&P/328/2026",
+   "state": "All India",
+   "subjects": [
+    "Any",
+    "Computer Science"
+   ],
+   "title": "Senior Technical Assistant, Technical Assistant & Laboratory Assistant (112 posts)",
+   "type": "Central Govt",
+   "id": "du-technical-328-2026"
   },
   {
    "added": "2026-11-22T07:45:00Z",
