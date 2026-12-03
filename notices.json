@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T21:48:08+05:30",
+ "updated": "2026-12-03T22:52:52+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -184,6 +184,37 @@
    "title": "Faculty: Professor (16), Additional Professor (5), Associate Professor (19) & Assistant Professor (16)",
    "type": "Central Govt",
    "id": "aiims-gorakhpur-faculty-2026"
+  },
+  {
+   "added": "2026-12-03T22:52:00+05:30",
+   "apply": "https://forms.gle/Lx3NbNNEHi24GM42A",
+   "field": "Health",
+   "lab": true,
+   "lastDate": "2026-12-15",
+   "lastIST": "17:00",
+   "lastTime": "5:00 PM IST",
+   "notes": "Contract posts under a DHR-ICMR project (Lab Technician Rs 28,000 + HRA; PRS-I Rs 56,000 + HRA); apply through the Google form, then written test/interview on 18 Dec 2026 at AIIMS Rajkot. From news reports; confirm on the official notice.",
+   "notice": "https://www.aiimsrajkot.edu.in/api/files/VRDL_Syndromic%20Surveillance%20Recruitments.pdf",
+   "noticePdf": true,
+   "org": "AIIMS Rajkot, Department of Microbiology (VRDL)",
+   "posts": 6,
+   "quals": [
+    "12",
+    "grad",
+    "pg",
+    "phd"
+   ],
+   "ref": "AIIMS/RAJKOT/VRDL/2026/316",
+   "state": "Gujarat",
+   "subjects": [
+    "Life Sciences",
+    "Microbiology",
+    "Medical Lab Technology",
+    "Nursing & Medicine"
+   ],
+   "title": "Project Research Scientist-I, Laboratory Technician (PTS-III), Research Assistant/Staff Nurse & Data Entry Operator (VRDL project)",
+   "type": "Central Govt",
+   "id": "aiims-rajkot-vrdl-316-2026"
   },
   {
    "added": "2026-11-22T07:00:03Z",
@@ -5060,6 +5091,30 @@
    "title": "Marie Skłodowska-Curie Postdoctoral Fellowships 2027",
    "type": "International",
    "id": "msca-pf-2027"
+  },
+  {
+   "added": "2026-12-03T22:52:00+05:30",
+   "apply": "https://forms.gle/qbQaoqLSRacUFmM36",
+   "field": "Other",
+   "lastDate": "2026-12-16",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Contract post in New Delhi needing 10 to 15 years of video editing and post-production experience; apply online through the Google form. From news reports; confirm on the official notice.",
+   "notice": "https://www.meity.gov.in/static/uploads/2026/12/49f4f94a6557a72cdf522432c7bc6b78.pdf",
+   "noticePdf": true,
+   "org": "MyGov, Digital India Corporation (MeitY)",
+   "posts": 1,
+   "quals": [
+    "grad"
+   ],
+   "ref": "",
+   "state": "Delhi",
+   "subjects": [
+    "Any"
+   ],
+   "title": "Video Editor (Senior Level)",
+   "type": "Central Govt",
+   "id": "mygov-video-editor-dec-2026"
   },
   {
    "added": "2026-11-23T02:30:00Z",
