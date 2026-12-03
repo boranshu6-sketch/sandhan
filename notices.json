@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T04:48:04+05:30",
+ "updated": "2026-12-03T05:52:08+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -6785,6 +6785,30 @@
    "id": "sb-deorah-college-ap-2026"
   },
   {
+   "added": "2026-12-03T05:55:00+05:30",
+   "apply": "https://ibpsreg.ibps.in/sbirajmoct26/",
+   "field": "Banking",
+   "lastDate": "2026-12-20",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Master's in Hindi or English with the other language as a subject or medium, plus at least 1 year of English-Hindi translation experience; age 23-32 as on 31.10.2026. Online registration 30 Nov to 20 Dec 2026; fee Rs 750 (nil for SC/ST/PwBD). From news reports; confirm on the official notice.",
+   "notice": "https://sbi.bank.in/documents/77530/57941334/30112026_Detail_+ADV_CRPD_SCO_2026_27_32.pdf/d805baf5-13d7-3374-429c-f72596f259b1?t=1796019459598",
+   "noticePdf": true,
+   "org": "State Bank of India",
+   "posts": 21,
+   "quals": [
+    "pg"
+   ],
+   "ref": "CRPD/SCO/2026-27/32",
+   "state": "All India",
+   "subjects": [
+    "Arts & Humanities"
+   ],
+   "title": "Rajbhasha Adhikari (Specialist Cadre Officer)",
+   "type": "PSU",
+   "id": "sbi-rajbhasha-adhikari-32-2026"
+  },
+  {
    "added": "2026-11-22T07:00:00Z",
    "apply": "https://sbi.bank.in/web/careers/current-openings",
    "field": "Banking",
@@ -6885,6 +6909,57 @@
    "title": "Junior Research Fellow, Plant Pathology (11-month project)",
    "type": "State Govt",
    "id": "sdau-jrf-plant-pathology-2026"
+  },
+  {
+   "added": "2026-12-03T05:55:00+05:30",
+   "apply": "https://sesta.org/careers",
+   "field": "Other",
+   "lastDate": "2026-12-06",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Master's or higher in Environmental Sciences, Forestry, Ecology, Natural Resource Management, Public Policy or a related field, with 3-4 years in climate policy or rural development, at least 3 years in North East India. Apply online. From news reports; confirm on the official notice.",
+   "notice": "https://files.sesta.in/uploads/attachment/27-11-2026/10a54337-cc27-4bae-93e3-5b5d58c7f6ff.pdf",
+   "noticePdf": true,
+   "org": "Seven Sisters Development Assistance (SESTA)",
+   "posts": 1,
+   "quals": [
+    "pg"
+   ],
+   "ref": "",
+   "state": "Assam",
+   "subjects": [
+    "Environmental Science",
+    "Agriculture",
+    "Social Sciences"
+   ],
+   "title": "Regional Climate Expert (Karbi Anglong)",
+   "type": "Private",
+   "id": "sesta-climate-expert-2026"
+  },
+  {
+   "added": "2026-12-03T05:55:00+05:30",
+   "apply": "https://sesta.org/careers",
+   "field": "Other",
+   "lastDate": "2026-12-04",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Master's in Development Studies, Social Work, Public Policy/Administration, Sociology or Mass Communication preferred, with at least 2 years of relevant experience. Apply online. From news reports; confirm on the official notice.",
+   "notice": "https://files.sesta.in/uploads/attachment/27-11-2026/cf829a0b-aa62-4001-ad7e-87edb671e826.pdf",
+   "noticePdf": true,
+   "org": "Seven Sisters Development Assistance (SESTA)",
+   "posts": 1,
+   "quals": [
+    "pg"
+   ],
+   "ref": "",
+   "state": "Assam",
+   "subjects": [
+    "Social Sciences",
+    "Arts & Humanities"
+   ],
+   "title": "Trainer (NoDe), Guwahati",
+   "type": "Private",
+   "id": "sesta-trainer-node-2026"
   },
   {
    "added": "2026-11-22T04:01:03Z",
