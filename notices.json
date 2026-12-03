@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T14:52:28+05:30",
+ "updated": "2026-12-03T15:53:09+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -3943,6 +3943,33 @@
    "title": "Research Associate-II, DST-INAE bio-oil hydrodeoxygenation project",
    "type": "Central Govt",
    "id": "iitg-ra2-cheme-biooil-2026"
+  },
+  {
+   "added": "2026-12-03T15:53:00+05:30",
+   "apply": "https://iitg.ac.in/rndproj/recruitment/",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-08",
+   "lastIST": "17:00",
+   "lastTime": "5:00 PM IST",
+   "notes": "M.Sc Physics with CSIR-UGC NET/GATE or a national-level exam; Rs 37,000 + 20% HRA + medical (total Rs 45,650) for 3 months. Apply online by 8 Dec, then walk-in interview on 10 Dec 2026 at 9:00 AM, Dept of Chemical Engineering. From news reports; confirm on the official notice.",
+   "notice": "https://www.iitg.ac.in/pdf/9b3b198208829839eb43239f65e8170e.pdf",
+   "noticePdf": true,
+   "org": "Indian Institute of Technology Guwahati",
+   "posts": 1,
+   "quals": [
+    "pg",
+    "res"
+   ],
+   "ref": "IITG/II&SI/Project Staff Rectt-2026/167",
+   "state": "Assam",
+   "subjects": [
+    "Physics",
+    "Materials Science"
+   ],
+   "title": "Research Fellow (MXene EMI-shielding coatings project), Dept of Chemical Engineering",
+   "type": "Central Govt",
+   "id": "iitg-rf-mxene-emi-167-2026"
   },
   {
    "added": "2026-11-26T06:10:00+05:30",
@@ -7978,6 +8005,31 @@
    "type": "International",
    "verified": true,
    "id": "unicef-nyc-d1-2026"
+  },
+  {
+   "added": "2026-12-03T15:53:00+05:30",
+   "apply": "https://ekam.unionbankofindia.bank.in/career",
+   "field": "Banking",
+   "lastDate": "2026-12-21",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Graduate with GARP FRM or PRMIA certification (or 2 years as CRO of a regulated lender) and 5 years in corporate credit and risk management at AGM level or above. Fee Rs 1,180 (SC/ST/PwBD Rs 177); apply online. From news reports; confirm on the official notice.",
+   "notice": "https://www.unionbankofindia.bank.in/pdf/cro-notification-nov-26.pdf",
+   "noticePdf": true,
+   "org": "Union Bank of India",
+   "posts": 1,
+   "quals": [
+    "grad"
+   ],
+   "ref": "",
+   "state": "All India",
+   "subjects": [
+    "Commerce & Accounts",
+    "Management"
+   ],
+   "title": "Chief Risk Officer (contract)",
+   "type": "PSU",
+   "id": "union-bank-cro-2026"
   },
   {
    "added": "2026-12-03T14:05:00+05:30",
