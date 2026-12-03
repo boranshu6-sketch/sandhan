@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T09:53:07+05:30",
+ "updated": "2026-12-03T10:47:55+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -4899,6 +4899,36 @@
    "title": "Principal Library and Information Officer (on deputation)",
    "type": "Central Govt",
    "id": "national-library-plio-deputation-2027"
+  },
+  {
+   "added": "2026-12-03T10:58:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "kind": [
+    "postdoc"
+   ],
+   "lab": true,
+   "lastDate": "2027-01-15",
+   "notes": "Two-year fellowship for PhD holders in the natural or computer sciences, about Rs 1,25,000 per month plus Rs 3 lakh a year contingency; applicants must contact a host mentor and submit a 3-page proposal and two reference letters. From news reports; confirm on the official notice.",
+   "notice": "https://www.ncbs.res.in/academic/postdoc-calibre-ai-in-biology-postdoctoral-fellowship-program",
+   "org": "National Centre for Biological Sciences (NCBS-TIFR), Bengaluru, with ICTS",
+   "posts": null,
+   "quals": [
+    "phd",
+    "pdf"
+   ],
+   "ref": "",
+   "state": "Karnataka",
+   "subjects": [
+    "Life Sciences",
+    "Computer Science",
+    "Physics",
+    "Mathematics",
+    "Chemistry"
+   ],
+   "title": "CALIBRE AI in Biology Postdoctoral Fellowship (2027 call)",
+   "type": "Central Govt",
+   "id": "ncbs-calibre-ai-bio-pdf-2027"
   },
   {
    "added": "2026-11-23T12:40:00Z",
