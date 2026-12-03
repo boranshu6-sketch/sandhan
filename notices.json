@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T08:47:56+05:30",
+ "updated": "2026-12-03T09:53:07+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -3224,6 +3224,32 @@
    "type": "Central Govt",
    "verified": true,
    "id": "icmr-nihr-bbsr-jr-consultant-2026"
+  },
+  {
+   "added": "2026-12-03T09:53:00+05:30",
+   "apply": "",
+   "field": "Health",
+   "lastDate": "2026-12-05",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Graduate in Public Health/Community Health/Population Studies/Demography/Social Work/Life Sciences with 3 years' experience, or PG in these subjects; Rs 36,400 per month consolidated; age up to 35; selection by shortlisting and interview. From news reports; confirm on the official notice.",
+   "notice": "https://nirwoh.icmr.gov.in/wp-content/uploads/2026/11/Final-Requisition-9th.pdf",
+   "noticePdf": true,
+   "org": "ICMR-National Institute for Research on Women's Health (NIRWoH), Mumbai",
+   "posts": 1,
+   "quals": [
+    "grad",
+    "pg"
+   ],
+   "ref": "Requisition No. 9",
+   "state": "Maharashtra",
+   "subjects": [
+    "Social Sciences",
+    "Life Sciences"
+   ],
+   "title": "Project Technical Support-III, SARPA snakebite project (posting at MRHRU Vani, Nashik)",
+   "type": "Central Govt",
+   "id": "icmr-nirwoh-pts3-sarpa-2026"
   },
   {
    "added": "2026-11-22T07:45:00Z",
