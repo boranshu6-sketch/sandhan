@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T01:46:12+05:30",
+ "updated": "2026-12-05T02:47:21+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -9280,6 +9280,37 @@
    "title": "Inter (12th) Level Combined Recruitment",
    "type": "State Govt",
    "id": "upsssc-inter-2026"
+  },
+  {
+   "added": "2026-12-05T02:55:00+05:30",
+   "apply": "https://ats.talentadore.com/apply/postdoctoral-researcher-positions-4-positions-in-the-fields-of-science-medicine-and-technology/ZQ5WKW",
+   "country": "Finland",
+   "field": "Teaching & Research",
+   "kind": [
+    "postdoc"
+   ],
+   "lab": true,
+   "lastDate": "2027-01-15",
+   "lastIST": "19:30",
+   "lastTime": "7:30 PM IST (4:00 PM Finnish time)",
+   "notes": "Three-year positions in science, medicine and technology starting between 1 Sep and 1 Dec 2027. Postdoc applicants need a doctorate completed no more than five years before the deadline; apply for only one position type per round.",
+   "notice": "https://www.utu.fi/en/research/research-collegia/tcsm/call-for-applications",
+   "noticePdf": false,
+   "org": "University of Turku (TCSMT), Finland",
+   "posts": 8,
+   "quals": [
+    "phd",
+    "pdf"
+   ],
+   "ref": "",
+   "state": "International",
+   "subjects": [
+    "Any"
+   ],
+   "title": "Postdoctoral Researcher (4) and Junior Group Leader (4), Turku Collegium for Science, Medicine and Technology, Call 2027",
+   "type": "International",
+   "verified": true,
+   "id": "utu-tcsmt-postdoc-jgl-2027"
   },
   {
    "added": "2026-11-22T06:30:04Z",
