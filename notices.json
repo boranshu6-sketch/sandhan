@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T14:48:20+05:30",
+ "updated": "2026-12-04T15:52:11+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -2225,6 +2225,59 @@
    "title": "Assistant Professor (8) & Junior Assistant (1)",
    "type": "State Govt",
    "id": "dhakuakhana-college-2026"
+  },
+  {
+   "added": "2026-12-04T15:55:00+05:30",
+   "apply": "https://hr.wbhealth.gov.in",
+   "field": "Health",
+   "lastDate": "2026-12-24",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Contractual posts for permanent residents of West Bengal; online registration 8 to 22 Dec 2026, form submission till 24 Dec. Fee Rs 100 (reserved Rs 50); age 21-40 (AYUSH Doctor 21-50). From news reports; confirm on the official notice.",
+   "notice": "https://cdn.s3waas.gov.in/s3fc3cf452d3da8402bebb765225ce8c0e/uploads/2026/12/17963605489253.pdf",
+   "noticePdf": true,
+   "org": "District Health & Family Welfare Samiti, Rampurhat Health District (Birbhum)",
+   "posts": 24,
+   "quals": [
+    "10",
+    "grad",
+    "med"
+   ],
+   "ref": "AYUSH : I/2026-2027",
+   "state": "West Bengal",
+   "subjects": [
+    "Nursing & Medicine",
+    "Any"
+   ],
+   "title": "AYUSH Doctor (1), Multipurpose Staff (1), Yoga Professional (22), National AYUSH Mission",
+   "type": "State Govt",
+   "id": "dhfws-rampurhat-ayush-24-2026"
+  },
+  {
+   "added": "2026-12-04T15:55:00+05:30",
+   "apply": "https://ora.digitalindiacorporation.in/",
+   "field": "Engineering & Technical",
+   "lastDate": "2026-12-17",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Contract posts in Delhi/NCR; Lead Developer needs 8+ years' web development experience, Database Admin 7+ years' database experience. From news reports; confirm on the official notice.",
+   "notice": "https://diccdnmedia.digitalindiacorporation.in/wp-content/uploads/2026/12/Advt-DPDP.pdf",
+   "noticePdf": true,
+   "org": "Digital India Corporation (MeitY), New Delhi",
+   "posts": 2,
+   "quals": [
+    "grad",
+    "eng",
+    "pg"
+   ],
+   "ref": "N-22030/149/2024-DIC",
+   "state": "Delhi",
+   "subjects": [
+    "Computer Science"
+   ],
+   "title": "Lead Developer (1) and Database Admin (1), contract",
+   "type": "Central Govt",
+   "id": "dic-lead-dev-dba-dpdp-2026"
   },
   {
    "added": "2026-11-23T03:30:00Z",
@@ -5034,6 +5087,32 @@
    "title": "Postdoc in Generative AI for Humanoid Robots",
    "type": "International",
    "id": "kth-pd-ai-robots-2026"
+  },
+  {
+   "added": "2026-12-04T15:55:00+05:30",
+   "apply": "https://www.duk.ac.in/careers",
+   "field": "Admin & Clerical",
+   "lastDate": "2026-12-18",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "One-year contract; Rs 50,000 (Placement Officer, PG in Technology/Management with 3 years' experience, age up to 40) and Rs 30,000 (Executive, any degree with 1 year's experience, age up to 36). From news reports; confirm on the official notice.",
+   "notice": "https://duk.ac.in/data/2026/12/Notification-KUDSIT-568-AD_AIII-2026.pdf",
+   "noticePdf": true,
+   "org": "Kerala University of Digital Sciences, Innovation and Technology (Digital University Kerala), Thiruvananthapuram",
+   "posts": 2,
+   "quals": [
+    "grad",
+    "pg"
+   ],
+   "ref": "KUDSIT/568/AD AIII/2026",
+   "state": "Kerala",
+   "subjects": [
+    "Any",
+    "Management"
+   ],
+   "title": "Placement Officer (1) and Admissions & Outreach Executive (1)",
+   "type": "State Govt",
+   "id": "kudsit-placement-outreach-568-2026"
   },
   {
    "added": "2026-11-26T06:25:00Z",
