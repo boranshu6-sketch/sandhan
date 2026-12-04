@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T02:47:21+05:30",
+ "updated": "2026-12-05T03:52:06+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -3270,6 +3270,36 @@
    "id": "gu-7posts-2026"
   },
   {
+   "added": "2026-12-05T04:05:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": false,
+   "lastDate": "2026-12-14",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "ANRF ARG project on machine translation of science textbooks into five Assam languages. JRF needs B.Tech plus Master's in Electronics/CS/IT with Python or AI/ML (Rs 37,000 + HRA with NET/GATE, Rs 30,000 + HRA without); Field Worker needs a degree with Assamese (1) or Bodo (1) proficiency (Rs 24,000 + HRA). Apply by email as one PDF to the Co-PI by 14 Dec 2026. From news reports; confirm on the official notice.",
+   "notice": "https://drive.google.com/file/d/15J-ji0qOIyOF1anrJaE1K96hhcuOt9Cc/view",
+   "noticePdf": false,
+   "org": "Gauhati University",
+   "posts": 3,
+   "quals": [
+    "grad",
+    "eng",
+    "pg",
+    "res"
+   ],
+   "ref": "",
+   "state": "Assam",
+   "subjects": [
+    "Computer Science",
+    "Electrical & Electronics",
+    "Arts & Humanities"
+   ],
+   "title": "Junior Research Fellow (1) & Field Worker (2), ANRF machine translation project",
+   "type": "State Govt",
+   "id": "gu-jrf-fw-anrf-mt-2026"
+  },
+  {
    "added": "2026-11-22T15:50:00+05:30",
    "apply": "",
    "field": "Teaching & Research",
@@ -3594,6 +3624,36 @@
    "title": "Young Professional-II (EAP-488 project), walk-in",
    "type": "Central Govt",
    "id": "icar-crri-yp2-41-2026"
+  },
+  {
+   "added": "2026-12-05T04:05:00+05:30",
+   "apply": "",
+   "field": "Agriculture",
+   "lab": true,
+   "lastDate": "2026-12-21",
+   "lastIST": "09:30",
+   "lastTime": "9:30 AM IST (walk-in reporting)",
+   "notes": "Walk-in at Directors Committee Room, Pusa Campus, New Delhi. RA needs PhD in biotechnology/agriculture/botany/genetics/plant or life sciences/bioinformatics (Rs 54,000 + HRA); SRF needs a relevant Master's (Rs 37,000 + HRA); age up to 35 with relaxation. From news reports; confirm on the official notice.",
+   "notice": "https://nbpgr.org.in/nbpgr2023/wp-content/uploads/2026/12/1_Advertisement_RA-and-SRF_Nov-2026-website-1.pdf",
+   "noticePdf": true,
+   "org": "ICAR-National Bureau of Plant Genetic Resources (ICAR-NBPGR), New Delhi",
+   "posts": 2,
+   "quals": [
+    "pg",
+    "res",
+    "phd"
+   ],
+   "ref": "",
+   "state": "Delhi",
+   "subjects": [
+    "Agriculture",
+    "Biotechnology",
+    "Botany",
+    "Life Sciences"
+   ],
+   "title": "Research Associate (1) & Senior Research Fellow (1), rice photosynthesis project (walk-in 21 Dec 2026)",
+   "type": "Central Govt",
+   "id": "icar-nbpgr-ra-srf-c3-rice-2026"
   },
   {
    "added": "2026-11-25T09:30:00Z",
