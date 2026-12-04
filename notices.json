@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T08:53:11+05:30",
+ "updated": "2026-12-04T09:53:04+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -5753,6 +5753,37 @@
    "title": "Junior Research Fellow (Microbiologist), walk-in 16 Dec 2026",
    "type": "Central Govt",
    "id": "nih-kolkata-jrf-micro-2026"
+  },
+  {
+   "added": "2026-12-04T09:55:00+05:30",
+   "apply": "https://niperguwahati.ac.in/DOC/ADMISSION-FORMS/PhD_Application_Form_2026_Winter.pdf",
+   "field": "Teaching & Research",
+   "kind": [
+    "phd"
+   ],
+   "lab": true,
+   "lastDate": "2026-12-10",
+   "notes": "Needs a master's in pharmaceutical sciences, life sciences, biotechnology, chemistry or a related field (60% or CGPA 6.75; 55% for SC/ST) and a valid CSIR-UGC, DBT, ICMR, DST-INSPIRE or equivalent fellowship; GPAT/GATE alone is not accepted. Email the form and CV to academics@niperguwahati.in; age limit 28 with relaxations; interview date to be notified.",
+   "notice": "https://niperguwahati.ac.in/admission.html",
+   "noticePdf": false,
+   "org": "National Institute of Pharmaceutical Education and Research (NIPER) Guwahati",
+   "posts": null,
+   "quals": [
+    "pg",
+    "res"
+   ],
+   "ref": "",
+   "state": "Assam",
+   "subjects": [
+    "Pharmacy",
+    "Life Sciences",
+    "Biotechnology",
+    "Chemistry"
+   ],
+   "title": "Direct PhD Admission Programme 2026-27 (winter session)",
+   "type": "Central Govt",
+   "verified": true,
+   "id": "niperg-direct-phd-winter-2026"
   },
   {
    "added": "2026-11-22T04:00:00Z",
