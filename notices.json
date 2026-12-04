@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T18:53:23+05:30",
+ "updated": "2026-12-04T19:52:03+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -8561,6 +8561,38 @@
    "title": "MPSO / Assistant Section Officer",
    "type": "State Govt",
    "id": "tgpsc-aso-2026"
+  },
+  {
+   "added": "2026-12-04T20:10:00+05:30",
+   "apply": "https://www.tnpscexams.in/",
+   "field": "Engineering & Technical",
+   "lab": false,
+   "lastDate": "2027-01-06",
+   "lastIST": "23:59",
+   "lastTime": "11:59 PM IST",
+   "notes": "Online applications 8 Dec 2026 to 6 Jan 2027; correction window 10-12 Jan 2027. Includes 92 Tester Chemical posts (B.Sc. Chemistry); OTR fee Rs 150 plus exam fee Rs 100; adequate Tamil knowledge required. From news reports; confirm on the official notice.",
+   "notice": "https://www.tnpsc.gov.in/Document/english/CTS%20-Non%20Interview-II%20English.pdf",
+   "noticePdf": true,
+   "org": "Tamil Nadu Public Service Commission (TNPSC)",
+   "posts": 1166,
+   "quals": [
+    "grad",
+    "eng",
+    "pg"
+   ],
+   "ref": "Notification No. 14/2026 (Advt. No. 750)",
+   "state": "Tamil Nadu",
+   "subjects": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electrical & Electronics",
+    "Chemistry",
+    "Geology",
+    "Commerce & Accounts"
+   ],
+   "title": "Combined Technical Services Exam (Non-Interview Posts) II: Assistant Engineer (Civil/Mech/Electrical), Tester Chemical and other posts",
+   "type": "State Govt",
+   "id": "tnpsc-cts-ni-2-14-2026"
   },
   {
    "added": "2026-11-26T12:30:00Z",
