@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T16:52:18+05:30",
+ "updated": "2026-12-04T17:52:55+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -490,6 +490,31 @@
    "title": "Group 2 Services (Executive & Non-Executive)",
    "type": "State Govt",
    "id": "appsc-g2-2026"
+  },
+  {
+   "added": "2026-12-04T17:58:00+05:30",
+   "apply": "https://apscrecruitment.in",
+   "field": "Teaching & Research",
+   "lastDate": "2027-01-07",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "M.Sc. in Botany, or M.Sc. in Sericulture/Sericulture Technology with Agronomy specialisation; age 21-38 as on 01-01-2026 with relaxations; pay PB-3 Rs 22,000-97,000 + GP 11,800. Online applications open 8 Dec 2026; fee Rs 297.20 (OBC/MOBC 197.20; SC/ST/BPL/PwBD 47.20), payable till 10 Jan 2027. From news reports; confirm on the official notice.",
+   "notice": "https://apsc.nic.in/advt_2026/Advt_13_2026.pdf",
+   "noticePdf": true,
+   "org": "Assam Public Service Commission (APSC)",
+   "posts": 1,
+   "quals": [
+    "pg"
+   ],
+   "ref": "",
+   "state": "Assam",
+   "subjects": [
+    "Botany",
+    "Agriculture"
+   ],
+   "title": "Lecturer (Botany), Sericultural Training Institute, Titabor",
+   "type": "State Govt",
+   "id": "apsc-lecturer-botany-sti-titabor-2026"
   },
   {
    "added": "2026-12-04T17:05:00+05:30",
@@ -3050,6 +3075,37 @@
    "title": "Additional GM, Joint GM, Sr DGM, Manager (O&M), Asst Manager, Engineer (Rolling Stock)",
    "type": "State Govt",
    "id": "gmrc-rolling-stock-31-2026"
+  },
+  {
+   "added": "2026-12-04T17:58:00+05:30",
+   "apply": "",
+   "country": "Germany",
+   "field": "Teaching & Research",
+   "kind": [
+    "phd"
+   ],
+   "lab": false,
+   "lastDate": "2026-12-08",
+   "lastIST": "00:30",
+   "lastTime": "12:30 AM IST, 8 Dec (8:00 PM CET, 7 Dec)",
+   "notes": "Master's in Chemistry, Physics or a related discipline; programming and simulation experience an advantage. 65% E13 TV-L, 3 years (extendable to 4), start from 1 March 2027; apply by email to r.maurer@chemie.uni-goettingen.de as a single PDF (motivation letter, CV, certificates).",
+   "notice": "https://uni-goettingen.de/en/712500.html",
+   "noticePdf": false,
+   "org": "Georg-August-Universität Göttingen, Faculty of Chemistry",
+   "posts": 1,
+   "quals": [
+    "pg"
+   ],
+   "ref": "Job-ID 3424",
+   "state": "International",
+   "subjects": [
+    "Chemistry",
+    "Physics"
+   ],
+   "title": "PhD position, Theoretical Chemistry (Maurer group)",
+   "type": "International",
+   "verified": true,
+   "id": "goettingen-phd-theochem-3424-2026"
   },
   {
    "added": "2026-11-22T22:30:00Z",
