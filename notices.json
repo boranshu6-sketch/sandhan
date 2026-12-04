@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T19:52:03+05:30",
+ "updated": "2026-12-04T20:47:54+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -540,6 +540,35 @@
    "title": "ITI Apprentices (252 seats): Diesel Mechanic, Electrician, Fitter, Motor Mechanic, Welder, Machinist, Draughtsman (Civil), Painter",
    "type": "State Govt",
    "id": "apsrtc-vja-iti-apprentice-252-2026"
+  },
+  {
+   "added": "2026-12-04T20:58:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-15",
+   "lastIST": null,
+   "lastTime": "",
+   "notes": "First-class M.Sc. Biotechnology/Biochemistry/Organic Chemistry or M.Pharm with NET/GATE for JRF (Rs 37,000 + HRA, age up to 28); without NET/GATE selection as PA-I (Rs 25,000 + HRA, age up to 35). Apply online via the ARI job portal (arijob.ourlib.in) linked in the notice. From news reports; confirm on the official notice.",
+   "notice": "https://aripune.res.in/wp-content/uploads/2026/11/AdvTRecT_22-SP-3645_JRF-2026-27-Final.pdf",
+   "noticePdf": true,
+   "org": "MACS-Agharkar Research Institute (ARI), Pune",
+   "posts": null,
+   "quals": [
+    "pg",
+    "res"
+   ],
+   "ref": "ADVT/RecT/RGSTC/22/SP-364(5)/2026-27",
+   "state": "Maharashtra",
+   "subjects": [
+    "Biotechnology",
+    "Biochemistry",
+    "Chemistry",
+    "Pharmacy"
+   ],
+   "title": "JRF / Project Associate-I, medicinal plants project (Bioprospecting Group)",
+   "type": "Central Govt",
+   "id": "ari-pune-jrf-rgstc-sp364-2026"
   },
   {
    "added": "2026-11-25T10:05:00+05:30",
@@ -3993,6 +4022,35 @@
    "title": "Postdoctoral Fellowships, Fall 2027 cycle (incl. ANRF N-PDF and named fellowships)",
    "type": "Central Govt",
    "id": "icts-postdoc-2027"
+  },
+  {
+   "added": "2026-12-04T20:58:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-15",
+   "lastIST": null,
+   "lastTime": "",
+   "notes": "M.Sc./B.E./B.Tech. in Biotechnology, Botany, Microbiology or allied subject with 55% and NET/GATE; Rs 37,000 per month; age up to 28 (relaxation as per rules); 36-month project. Apply by email to the PI with biodata and certificates. From news reports; confirm on the official notice.",
+   "notice": "https://portal.igntu.ac.in/upload/notices/Recruitment_Notice/7f0327c7-6f73-4534-804d-394b5e192629.pdf",
+   "noticePdf": true,
+   "org": "Indira Gandhi National Tribal University (IGNTU), Amarkantak",
+   "posts": 1,
+   "quals": [
+    "pg",
+    "eng",
+    "res"
+   ],
+   "ref": "",
+   "state": "Madhya Pradesh",
+   "subjects": [
+    "Biotechnology",
+    "Botany",
+    "Microbiology"
+   ],
+   "title": "Junior Research Fellow, chickpea root microbiome project (Dept. of Biotechnology)",
+   "type": "Central Govt",
+   "id": "igntu-jrf-root-microbiome-2026"
   },
   {
    "added": "2026-11-26T06:10:00+05:30",
