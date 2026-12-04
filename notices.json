@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T15:52:11+05:30",
+ "updated": "2026-12-04T16:52:18+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -490,6 +490,31 @@
    "title": "Group 2 Services (Executive & Non-Executive)",
    "type": "State Govt",
    "id": "appsc-g2-2026"
+  },
+  {
+   "added": "2026-12-04T17:05:00+05:30",
+   "apply": "https://www.apprenticeshipindia.gov.in",
+   "field": "Apprenticeship",
+   "lastDate": "2026-12-19",
+   "lastIST": null,
+   "lastTime": "",
+   "notes": "Online registration 5 to 19 December 2026 on the apprenticeship portal; open to ITI (NCVT) pass-outs from NTR, Krishna, West Godavari, Eluru, Guntur, Bapatla and Palnadu districts; Rs 118 processing fee at certificate verification. From news reports; confirm on the official notice.",
+   "notice": "https://apsrtc.ap.gov.in/Tenders/APP.%20REGISTRATION%20&%20APPLYING191226.pdf",
+   "noticePdf": true,
+   "org": "Andhra Pradesh State Road Transport Corporation (APSRTC), Zonal Staff Training College, Vijayawada",
+   "posts": 252,
+   "quals": [
+    "iti"
+   ],
+   "ref": "P1/20(01)/2026-ZSTC-VJA",
+   "state": "Andhra Pradesh",
+   "subjects": [
+    "Mechanical Engineering",
+    "Electrical & Electronics"
+   ],
+   "title": "ITI Apprentices (252 seats): Diesel Mechanic, Electrician, Fitter, Motor Mechanic, Welder, Machinist, Draughtsman (Civil), Painter",
+   "type": "State Govt",
+   "id": "apsrtc-vja-iti-apprentice-252-2026"
   },
   {
    "added": "2026-11-25T10:05:00+05:30",
@@ -1781,6 +1806,28 @@
    "title": "Senior Project Associate, SRF, JRF, Project Associate & Project Assistant (project posts)",
    "type": "Central Govt",
    "id": "csir-ceeri-pf10-2026"
+  },
+  {
+   "added": "2026-12-04T17:05:00+05:30",
+   "apply": "",
+   "field": "Defence & Police",
+   "lab": false,
+   "lastDate": "2027-01-12",
+   "lastIST": null,
+   "lastTime": "",
+   "notes": "Listed on the CSIR recruitment page with last date 12 January 2027; check the advertisement for number of posts, eligibility, age and fee. From news reports; confirm on the official notice.",
+   "notice": "https://www.csir.res.in/sites/default/files/2026-12/advt_security_assistant_csir_cmeri_eng.pdf",
+   "noticePdf": true,
+   "org": "CSIR-Central Mechanical Engineering Research Institute (CMERI), Durgapur",
+   "posts": null,
+   "quals": [
+    "grad"
+   ],
+   "ref": "Advt 02/2026",
+   "state": "All India",
+   "title": "Security Assistant, Advt 02/2026",
+   "type": "Central Govt",
+   "id": "csir-cmeri-security-asst-02-2026"
   },
   {
    "added": "2026-11-27T07:35:00Z",
