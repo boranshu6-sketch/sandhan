@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T06:52:30+05:30",
+ "updated": "2026-12-04T07:52:55+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -3468,13 +3468,13 @@
    "apply": "",
    "field": "Teaching & Research",
    "lastDate": "2026-12-18",
-   "lastIST": "",
-   "lastTime": "",
-   "notes": "Temporary engagement at ICMR Headquarters; the application form is linked on the ICMR employment page. Check the notice for qualification, age and remuneration.",
+   "lastIST": "09:30",
+   "lastTime": "Walk-in 18 Dec 2026, reporting 9:30–10:30 AM IST",
+   "notes": "Walk-in interview on 18 Dec 2026 at ICMR, V. Ramalingaswami Bhawan, New Delhi; Rs 42,000 per month, age up to 35, PG with 55% and 1 year experience. Pay, age and post count from news reports; confirm on the official notice.",
    "notice": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1795775013_advfor18thdecember2026.pdf",
    "noticePdf": true,
    "org": "Indian Council of Medical Research (ICMR) Headquarters, New Delhi",
-   "posts": null,
+   "posts": 2,
    "quals": [
     "pg"
    ],
