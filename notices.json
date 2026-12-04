@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T07:52:55+05:30",
+ "updated": "2026-12-04T08:53:11+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -2275,6 +2275,31 @@
    "type": "State Govt",
    "verified": true,
    "id": "dispur-college-2026"
+  },
+  {
+   "added": "2026-12-04T09:05:00+05:30",
+   "apply": "",
+   "field": "Admin & Clerical",
+   "lastDate": "2026-12-15",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Deputation for Central Government officers (analogous post, or 5 years in Pay Level 10); maximum age 56. Applications through proper channel must reach the Director (P&A), DOS, Antariksh Bhavan, Bengaluru by 15 Dec 2026 (extended by OM of 30 Nov 2026).",
+   "notice": "https://www.isro.gov.in/media_isro/pdf/recruitmentNotice/2026/Oct/Accounts_Officer_Finance_26102026.pdf",
+   "noticePdf": true,
+   "org": "Department of Space (DOS), Bengaluru",
+   "posts": 1,
+   "quals": [
+    "grad"
+   ],
+   "ref": "A.26012/1/2023-I (Vol.II)",
+   "state": "All India",
+   "subjects": [
+    "Any"
+   ],
+   "title": "Accounts Officer (Finance), Pay Level 11, on deputation",
+   "type": "Central Govt",
+   "verified": true,
+   "id": "dos-accounts-officer-finance-2026"
   },
   {
    "added": "2026-11-26T23:58:00+05:30",
