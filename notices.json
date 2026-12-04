@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T20:47:54+05:30",
+ "updated": "2026-12-04T21:46:23+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -6457,6 +6457,35 @@
    "id": "nitp-pa-jrf-chem-anrf-2026"
   },
   {
+   "added": "2026-12-04T21:55:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-09",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "M.Sc. Life Sciences/Biotechnology, B.Pharm, 4-year BS or B.Tech/M.Tech Biotechnology with 65% and NET/GATE; Rs 37,000 per month; age up to 28. Apply by email to the PI as one PDF. From news reports; confirm on the official notice.",
+   "notice": "https://nitrkl.ac.in/docs/Career/ProjectFelow/2026/27112026171946178.pdf",
+   "noticePdf": true,
+   "org": "National Institute of Technology (NIT) Rourkela",
+   "posts": 1,
+   "quals": [
+    "grad",
+    "pg",
+    "res"
+   ],
+   "ref": "NITR/SR/2026/Advt.-25LS050/L/090",
+   "state": "Odisha",
+   "subjects": [
+    "Life Sciences",
+    "Biotechnology",
+    "Pharmacy"
+   ],
+   "title": "Junior Research Fellow, MoES glioblastoma nanomedicine project (Life Science)",
+   "type": "Central Govt",
+   "id": "nitrkl-jrf-ls-glioblastoma-090-2026"
+  },
+  {
    "added": "2026-11-23T01:55:00+05:30",
    "apply": "https://eapplication.nitrkl.ac.in",
    "field": "Teaching & Research",
@@ -9444,6 +9473,33 @@
    "title": "Senior Research Fellow, CSIR-funded project (Department of Physics)",
    "type": "Central Govt",
    "id": "vnit-srf-physics-csir-2026"
+  },
+  {
+   "added": "2026-12-04T21:55:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-11",
+   "lastIST": "",
+   "lastTime": "Office hours",
+   "notes": "M.Sc. Agricultural Biotechnology or Molecular Biology and Biotechnology; Rs 37,000 + HRA. Submit application with certificates to the Dean's office, Latur, by 11 Dec 2026. From news reports; confirm on the official notice.",
+   "notice": "https://www.vnmkv.ac.in/uploads/advertise/6b0d54ce947de_1796035790.pdf",
+   "noticePdf": true,
+   "org": "Vasantrao Naik Marathwada Krishi Vidyapeeth (VNMKV), Vilasrao Deshmukh College of Agricultural Biotechnology, Latur",
+   "posts": 1,
+   "quals": [
+    "pg",
+    "res"
+   ],
+   "ref": "VDCOABL/PB/ANRF/837/2026",
+   "state": "Maharashtra",
+   "subjects": [
+    "Biotechnology",
+    "Agriculture"
+   ],
+   "title": "Junior Research Fellow, ANRF project on oligosaccharide signalling in plant immunity",
+   "type": "State Govt",
+   "id": "vnmkv-latur-jrf-anrf-837-2026"
   },
   {
    "added": "2026-11-22T06:30:09Z",
