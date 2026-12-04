@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T09:53:04+05:30",
+ "updated": "2026-12-04T10:52:04+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -283,6 +283,33 @@
    "title": "Teacher (Philosophy), leave vacancy",
    "type": "Private",
    "id": "ajb-teacher-philosophy-dec-2026"
+  },
+  {
+   "added": "2026-12-04T11:05:00+05:30",
+   "apply": "https://www.amrita.edu/job/junior-research-fellow-amrita-bio-medical-engineering-research-centre-ambe-coimbatore/",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-06",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "M.Sc in chemistry or nanoscience with NET/GATE, or M.Tech in chemical engineering. Apply online through the Amrita job page. From news reports; confirm on the official notice.",
+   "notice": "https://www.amrita.edu/job/junior-research-fellow-amrita-bio-medical-engineering-research-centre-ambe-coimbatore/",
+   "noticePdf": false,
+   "org": "Amrita Vishwa Vidyapeetham, Amrita Bio-Medical Engineering Research Centre (AMBE), Coimbatore",
+   "posts": 1,
+   "quals": [
+    "pg",
+    "res"
+   ],
+   "ref": "",
+   "state": "Tamil Nadu",
+   "subjects": [
+    "Chemistry",
+    "Chemical Engineering"
+   ],
+   "title": "Junior Research Fellow, DST project on paper microfluidic fluorescent sensors for metal ions in water",
+   "type": "Private",
+   "id": "amrita-ambe-jrf-microfluidic-2026"
   },
   {
    "added": "2026-11-22T07:45:00Z",
@@ -2820,6 +2847,32 @@
    "id": "gmc-msu-phs-entomologist-2026"
   },
   {
+   "added": "2026-12-04T11:05:00+05:30",
+   "apply": "",
+   "field": "Health",
+   "lab": true,
+   "lastDate": "2026-12-07",
+   "lastIST": "09:30",
+   "lastTime": "9:30 AM IST (walk-in reporting time)",
+   "notes": "Walk-in interview on 7 Dec 2026 at the Department of Microbiology, 5th floor, GMCH, Guwahati; needs 10th pass plus DMLT and 2 years' experience, age up to 28 years. Rs 18,000 + 20% HRA per month; posting at Assam State Zoo, Guwahati. From news reports; confirm on the official notice.",
+   "notice": "https://gmch.assam.gov.in/",
+   "noticePdf": false,
+   "org": "Gauhati Medical College & Hospital (GMCH), Department of Microbiology",
+   "posts": 3,
+   "quals": [
+    "10",
+    "dip"
+   ],
+   "ref": "",
+   "state": "Assam",
+   "subjects": [
+    "Medical Lab Technology"
+   ],
+   "title": "Project Technical Support-I (3 posts), One Health sentinel surveillance project (walk-in 7 Dec 2026)",
+   "type": "State Govt",
+   "id": "gmch-pts1-onehealth-zoo-2026"
+  },
+  {
    "added": "2026-11-25T21:05:00+05:30",
    "apply": "",
    "field": "Admin & Clerical",
@@ -3746,6 +3799,35 @@
    "id": "iiitg-ra-icssr-khasi-bodo-2026"
   },
   {
+   "added": "2026-12-04T11:05:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "kind": [
+    "postdoc"
+   ],
+   "lastDate": "2026-12-27",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "One-year fellowship in ESDM/IT/ITES areas at Rs 1,08,393 per month plus Rs 1 lakh annual contingency; PhD within the last 5 years, age up to 40, apply through the online form in the advertisement. Interview expected in the first week of January 2027. From news reports; confirm on the official notice.",
+   "notice": "https://www.iiitg.ac.in/uploads/2026/12/03/dbcd1acff7439febc3fae7b7a6afe4f0.pdf",
+   "noticePdf": true,
+   "org": "Indian Institute of Information Technology (IIIT) Guwahati",
+   "posts": 1,
+   "quals": [
+    "phd",
+    "pdf"
+   ],
+   "ref": "IIITG/ACAD/2.3.4 (Visvesvaraya) Vol - II/2026/Postdoc",
+   "state": "Assam",
+   "subjects": [
+    "Computer Science",
+    "Electrical & Electronics"
+   ],
+   "title": "Postdoctoral Fellow (Visvesvaraya PhD Scheme Phase-II), CSE/ECE",
+   "type": "Central Govt",
+   "id": "iiitg-visvesvaraya-pdf-2026"
+  },
+  {
    "added": "2026-11-25T10:05:00+05:30",
    "apply": "https://forms.cloud.microsoft/r/5yP0ym353M",
    "field": "Other",
@@ -4310,6 +4392,62 @@
    "title": "Project Associate (temporary)",
    "type": "Central Govt",
    "id": "iith-pa-2026"
+  },
+  {
+   "added": "2026-12-04T11:05:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-15",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Master's in chemistry/chemical sciences (or 4-year UG) with first division plus GATE or CSIR/UGC-NET; age up to 32; Rs 37,000 + HRA per month. Apply by email to the PI as given in the advertisement. From news reports; confirm on the official notice.",
+   "notice": "https://www.iiti.ac.in/uploads/career/2026/Nov/377552aa6446d8ecf0afaf8e211fb08a.pdf",
+   "noticePdf": true,
+   "org": "IIT Indore, Department of Chemistry",
+   "posts": 1,
+   "quals": [
+    "pg",
+    "res"
+   ],
+   "ref": "",
+   "state": "Madhya Pradesh",
+   "subjects": [
+    "Chemistry"
+   ],
+   "title": "Junior Research Fellow, ANRF project on ML-integrated scanning probe microscopy of Li-ion battery interfaces",
+   "type": "Central Govt",
+   "id": "iiti-jrf-chem-anrf-battery-2026"
+  },
+  {
+   "added": "2026-12-04T11:05:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-06",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "M.Sc/M.Tech in chemistry, physics, materials science, environmental science or nanotechnology with GATE or CSIR-UGC NET; Rs 37,000 + HRA per month for 12 months. Apply by email with a single PDF as described in the advertisement. From news reports; confirm on the official notice.",
+   "notice": "https://people.iitism.ac.in/~download/projectOpening//uploads/pdfprj/973/Project%20JRF_2026-11-23_10-58-30.pdf",
+   "noticePdf": true,
+   "org": "IIT (ISM) Dhanbad, Department of Chemistry and Chemical Biology",
+   "posts": 1,
+   "quals": [
+    "pg",
+    "eng",
+    "res"
+   ],
+   "ref": "SRDP1422G",
+   "state": "Jharkhand",
+   "subjects": [
+    "Chemistry",
+    "Physics",
+    "Materials Science",
+    "Environmental Science"
+   ],
+   "title": "Junior Research Fellow, TexMiN project on 3D-printed microfluidic quantum-dot sensor for critical minerals",
+   "type": "Central Govt",
+   "id": "iitism-jrf-texmin-srdp1422g-2026"
   },
   {
    "added": "2026-11-22T15:30:00Z",
@@ -5933,6 +6071,32 @@
    "title": "Temporary Faculty, Mechanical Engineering (Production / Industrial Engineering)",
    "type": "Central Govt",
    "id": "nit-sikkim-temp-faculty-me-2026"
+  },
+  {
+   "added": "2026-12-04T11:05:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-10",
+   "lastIST": "17:00",
+   "lastTime": "5:00 PM IST",
+   "notes": "First-class M.Sc in organic or general chemistry; JRF needs GATE/NET; age up to 30. JRF Rs 37,000 or PA-I Rs 30,000 plus 20% HRA; hybrid interview on 11 Dec 2026. From news reports; confirm on the official notice.",
+   "notice": "https://nitc.ac.in/imgserver/uploads/attachments/Ed__5daee304-27ed-4e87-bb52-00da4ea60390_.pdf",
+   "noticePdf": true,
+   "org": "NIT Calicut, Department of Chemistry",
+   "posts": 1,
+   "quals": [
+    "pg",
+    "res"
+   ],
+   "ref": "ANRF/IRG/2025/000999/CS",
+   "state": "Kerala",
+   "subjects": [
+    "Chemistry"
+   ],
+   "title": "JRF / Project Associate-I, ANRF project on Toll-like receptor agonist vaccine adjuvants",
+   "type": "Central Govt",
+   "id": "nitc-jrf-pa1-anrf-tlr-2026"
   },
   {
    "added": "2026-11-28T11:55:00+05:30",
