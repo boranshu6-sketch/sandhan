@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T12:49:09+05:30",
+ "updated": "2026-12-04T13:48:11+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -2475,6 +2475,36 @@
    "id": "dvc-et-2026"
   },
   {
+   "added": "2026-12-04T13:55:00+05:30",
+   "apply": "https://recruitment.purabi.coop/jobs",
+   "field": "Agriculture",
+   "lastDate": "2026-12-23",
+   "lastIST": "17:30",
+   "lastTime": "5:30 PM IST",
+   "notes": "Executive needs MSW/MBA (Agribusiness or Rural Management)/MSc Agriculture/MVSc/PGDM-RM with 3 years' experience; Assistant-I needs a Mechanical/Electrical diploma or RAC diploma/ITI with 1 year's experience. Online applications 4 to 23 December 2026. From news reports; confirm on the official notice.",
+   "notice": "https://recruitment.purabi.coop/files/REOI_EAMUL_%20December%202026.pdf",
+   "noticePdf": true,
+   "org": "East Assam Milk Producers' Co-operative Union Ltd (EAMUL, Purabi Dairy), Jorhat",
+   "posts": 2,
+   "quals": [
+    "iti",
+    "dip",
+    "pg"
+   ],
+   "ref": "",
+   "state": "Assam",
+   "subjects": [
+    "Agriculture",
+    "Social Sciences",
+    "Management",
+    "Mechanical Engineering",
+    "Electrical & Electronics"
+   ],
+   "title": "Executive (Procurement & Input) and Assistant-I (Technical)",
+   "type": "State Govt",
+   "id": "eamul-exec-asst1-dec-2026"
+  },
+  {
    "added": "2026-11-27T00:50:00+05:30",
    "apply": "https://nats.education.gov.in/student_type.php",
    "field": "Apprenticeship",
@@ -3126,6 +3156,65 @@
    "id": "gu-web-developer-2026"
   },
   {
+   "added": "2026-12-04T13:55:00+05:30",
+   "apply": "",
+   "field": "Defence & Police",
+   "lastDate": "2026-12-10",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "For superannuated test pilots and flight test engineers from the armed forces, DRDO or NAL; maximum age 61; one-year contract. Apply by email in the prescribed format to DGM (HR), HAL Corporate Office. From news reports; confirm on the official notice.",
+   "notice": "https://hal-india.co.in/backend//wp-content/uploads/career/Notification-for-Consultant-RW-Pilots-FTEs-25.11.26.pdf",
+   "noticePdf": true,
+   "org": "Hindustan Aeronautics Limited (HAL), Flight Operations (Rotary Wing), Bengaluru",
+   "posts": 6,
+   "quals": [
+    "grad",
+    "eng"
+   ],
+   "ref": "HAL/HR/36(28)/2026",
+   "state": "Karnataka",
+   "subjects": [
+    "Any"
+   ],
+   "title": "Consultant: Experimental Test Pilot (4) and Flight Test Engineer (2), Rotary Wing",
+   "type": "PSU",
+   "id": "hal-consultant-etp-fte-rw-2026"
+  },
+  {
+   "added": "2026-12-04T13:55:00+05:30",
+   "apply": "https://forms.gle/2W3J98brPyqYL8oW9",
+   "field": "Apprenticeship",
+   "lastDate": "2026-12-15",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "For candidates who passed in 2022-2026; register on the NATS portal first, then apply through HAL's Google form. Maximum age 26 with relaxations; stipend Rs 17,500 (degree, engineering) or Rs 15,000 (diploma, engineering). From news reports; confirm on the official notice.",
+   "notice": "https://hal-india.co.in/backend//wp-content/uploads/career/DEGREE%20AND%20DIPLOMA%20APPRENTICES%20SELECTION%202026-27_1796095644.pdf",
+   "noticePdf": true,
+   "org": "Hindustan Aeronautics Limited (HAL), Accessories Division, Lucknow",
+   "posts": null,
+   "quals": [
+    "dip",
+    "grad",
+    "eng"
+   ],
+   "ref": "HAL-ADL/2652/26/01/TRG",
+   "state": "Uttar Pradesh",
+   "subjects": [
+    "Mechanical Engineering",
+    "Electrical & Electronics",
+    "Computer Science",
+    "Civil Engineering",
+    "Commerce & Accounts",
+    "Physics",
+    "Chemistry",
+    "Mathematics",
+    "Pharmacy"
+   ],
+   "title": "Degree and Diploma Apprentices (Engineering and Non-Engineering), 2026-27",
+   "type": "PSU",
+   "id": "hal-lucknow-degree-diploma-apprentice-2026"
+  },
+  {
    "added": "2026-11-22T06:10:06Z",
    "apply": "",
    "country": "Germany",
@@ -3422,19 +3511,20 @@
   },
   {
    "added": "2026-12-03T00:55:00+05:30",
-   "apply": "",
+   "apply": "https://recruitment.icmr.org.in/",
    "field": "Teaching & Research",
    "lab": true,
    "lastDate": "2027-01-04",
-   "lastIST": "",
-   "lastTime": "",
-   "notes": "Permanent posts listed on the ICMR employment page. See the advertisement for eligibility, age and fee.",
+   "lastIST": "17:30",
+   "lastTime": "5:30 PM IST",
+   "notes": "Regular Scientist-C posts at ICMR-CHAMP Keylong and the ICMR i-DRONE initiative, New Delhi; Pay Level 11, maximum age 40, apply online by 5:30 PM. See the advertisement for fee and full eligibility.",
    "notice": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1796207661_advertisement_sc-c_champ_idrone.pdf",
    "noticePdf": true,
    "org": "ICMR Centre for High Altitude Medicine and Public Health Research (ICMR-CHAMP), Keylong",
    "posts": 3,
    "quals": [
     "med",
+    "pg",
     "phd"
    ],
    "ref": "ICMR/Rectt/CHAMP/01/2026-RPCell",
