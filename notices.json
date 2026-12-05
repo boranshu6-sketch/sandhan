@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T11:47:27+05:30",
+ "updated": "2026-12-05T12:49:30+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -2977,6 +2977,31 @@
    "title": "Chief General Manager (Law), Grade E-8",
    "type": "PSU",
    "id": "gail-cgm-law-2026"
+  },
+  {
+   "added": "2026-12-05T13:20:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-05",
+   "notes": "M.Sc/M.Tech in Biotechnology or life sciences (55%) with NET/DBT/ICMR-JRF or GATE; Rs 37,000 + 9% HRA; age limit 30. Apply via the form linked in the notice. From news reports; confirm on the official notice.",
+   "notice": "https://gbu.edu.in/wp-content/uploads/2026/11/DBT_Advertisement_GS_NAK-20112026.pdf",
+   "noticePdf": true,
+   "org": "Gujarat Biotechnology University (GBU), Gandhinagar",
+   "posts": 2,
+   "quals": [
+    "pg",
+    "res"
+   ],
+   "ref": "GBU/ACA/e-file/265/2026/0539/Academic",
+   "state": "Gujarat",
+   "subjects": [
+    "Biotechnology",
+    "Life Sciences"
+   ],
+   "title": "Junior Research Fellow (2), DBT project on agrobiological formulations for drought stress",
+   "type": "State Govt",
+   "id": "gbu-jrf-dbt-drought-2026"
   },
   {
    "added": "2026-12-02T23:05:00+05:30",
