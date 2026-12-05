@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T04:48:12+05:30",
+ "updated": "2026-12-05T05:48:54+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -3485,6 +3485,35 @@
    "type": "International",
    "verified": true,
    "id": "humboldt-hrf-2027"
+  },
+  {
+   "added": "2026-12-05T05:55:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-23",
+   "lastIST": null,
+   "lastTime": "",
+   "notes": "PG in basic science or master's in Genetics/Plant Breeding/Agri Biotechnology/Biotechnology/Botany; JRF needs NET/GATE (Rs 37,000 + HRA), PA-I Rs 25,000 + HRA; apply by email as a single PDF. From news reports; confirm on the official notice.",
+   "notice": "https://iari.res.in/files/jobs/Junior_Research_Fellow_and_Project_Associate-I_03122026.pdf",
+   "noticePdf": true,
+   "org": "ICAR-Indian Agricultural Research Institute, Regional Station, Wellington",
+   "posts": 1,
+   "quals": [
+    "pg",
+    "res"
+   ],
+   "ref": "Project Code 24-897-TG-3778",
+   "state": "Tamil Nadu",
+   "subjects": [
+    "Botany",
+    "Biotechnology",
+    "Agriculture",
+    "Life Sciences"
+   ],
+   "title": "Junior Research Fellow / Project Associate-I (DBT project)",
+   "type": "Central Govt",
+   "id": "iari-wellington-jrf-pa1-dbt-2026"
   },
   {
    "added": "2026-11-22T14:40:00Z",
