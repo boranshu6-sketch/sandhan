@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T07:53:10+05:30",
+ "updated": "2026-12-05T08:48:38+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -3185,6 +3185,32 @@
    "id": "gmrc-rolling-stock-31-2026"
   },
   {
+   "added": "2026-12-05T09:15:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-08",
+   "lastIST": "16:00",
+   "lastTime": "4:00 PM IST (walk-in)",
+   "notes": "M.Sc. Organic Chemistry with 55% and NET-LS or GATE; age up to 30 years; Rs 37,000 per month plus HRA. Walk-in by 4:00 PM on 8 Dec 2026 at School of Chemical Sciences, Taleigao Plateau; no TA/DA. From news reports; confirm on the official notice.",
+   "notice": "https://webassets.unigoa.ac.in/uploads/confg_docs/20261202.174110~Vacancy_JRF_SCS_Dec26.pdf",
+   "noticePdf": true,
+   "org": "Goa University, School of Chemical Sciences",
+   "posts": null,
+   "quals": [
+    "pg",
+    "res"
+   ],
+   "ref": "GU/D-RDRM/ANRF/SCS/RK/20/2025-26",
+   "state": "Goa",
+   "subjects": [
+    "Chemistry"
+   ],
+   "title": "Project Associate-I / Junior Research Fellow, ANRF project in organic synthesis (walk-in 8 Dec 2026)",
+   "type": "State Govt",
+   "id": "goa-univ-jrf-pa1-anrf-chem-2026"
+  },
+  {
    "added": "2026-12-04T17:58:00+05:30",
    "apply": "",
    "country": "Germany",
@@ -5083,6 +5109,34 @@
    "type": "Central Govt",
    "verified": true,
    "id": "inst-jrf-anrf-nanogen-2026"
+  },
+  {
+   "added": "2026-12-05T09:15:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-09",
+   "lastIST": "10:30",
+   "lastTime": "10:30 AM IST (walk-in reporting time)",
+   "notes": "M.Sc./M.Tech in Life Sciences, Nanotechnology or related field with NET-LS, GATE or GPAT; age up to 28 years; Rs 37,000 per month plus 20% HRA. Hybrid walk-in at INST Mohali on 9 Dec 2026, CV by email beforehand. From news reports; confirm on the official notice.",
+   "notice": "https://inst.ac.in/userpics/1718_1796298385.pdf",
+   "noticePdf": true,
+   "org": "Institute of Nano Science and Technology (INST), Mohali",
+   "posts": 1,
+   "quals": [
+    "pg",
+    "res"
+   ],
+   "ref": "14(10)/2026-INST",
+   "state": "Punjab",
+   "subjects": [
+    "Life Sciences",
+    "Biotechnology",
+    "Materials Science"
+   ],
+   "title": "Junior Research Fellow, ANRF project on piezoelectric soft robotics for neuromodulation (walk-in 9 Dec 2026)",
+   "type": "Central Govt",
+   "id": "inst-jrf-anrf-neuromod-14-10-2026"
   },
   {
    "added": "2026-11-22T12:30:00Z",
