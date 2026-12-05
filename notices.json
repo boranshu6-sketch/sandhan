@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T09:48:37+05:30",
+ "updated": "2026-12-05T10:52:30+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -7955,6 +7955,30 @@
    "type": "International",
    "verified": true,
    "id": "radboud-pd-relativity-2027"
+  },
+  {
+   "added": "2026-12-05T11:05:00+05:30",
+   "apply": "",
+   "field": "Health",
+   "lastDate": "2026-12-08",
+   "lastIST": "17:15",
+   "lastTime": "5:15 PM IST",
+   "notes": "MBBS (allopathic) or PG in General Medicine with at least 2 years of practice; dispensary or residence within 10-15 km of the RBI office in Aizawl. Application to the General Manager & Officer-in-Charge, HRMD, RBI, VZ Building, Thakthing Veng, Aizawl 796005. From news reports; confirm on the official notice.",
+   "notice": "https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5234",
+   "noticePdf": false,
+   "org": "Reserve Bank of India, Aizawl",
+   "posts": 1,
+   "quals": [
+    "med"
+   ],
+   "ref": "",
+   "state": "Mizoram",
+   "subjects": [
+    "Nursing & Medicine"
+   ],
+   "title": "Bank's Medical Consultant (contract)",
+   "type": "Central Govt",
+   "id": "rbi-aizawl-bmc-dec-2026"
   },
   {
    "added": "2026-12-02T12:05:00+05:30",
