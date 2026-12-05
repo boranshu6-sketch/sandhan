@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T13:47:27+05:30",
+ "updated": "2026-12-05T14:54:40+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -2425,6 +2425,32 @@
    "title": "Assistant Professor (8) & Junior Assistant (1)",
    "type": "State Govt",
    "id": "dhakuakhana-college-2026"
+  },
+  {
+   "added": "2026-12-05T15:20:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lastDate": "2026-12-20",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Eligibility as per Govt O.M. No. AHE.239/2021/68 dated 24/01/2022; apply offline in the DHE Assam format to the Principal-cum-Secretary with a Rs 1,500 demand draft. From news reports; confirm on the official notice.",
+   "notice": "https://www.dhemajicommercecollege.edu.in/public/uploads/images/bb8f8231-8572-44fd-b4a9-f502327c3f94.jpg",
+   "noticePdf": false,
+   "org": "Dhemaji Commerce College, Aradhal, Dhemaji",
+   "posts": 5,
+   "quals": [
+    "pg"
+   ],
+   "ref": "",
+   "state": "Assam",
+   "subjects": [
+    "Commerce & Accounts",
+    "Economics",
+    "Arts & Humanities"
+   ],
+   "title": "Assistant Professor (Accountancy 2, Economics 1, Assamese 1, English 1)",
+   "type": "State Govt",
+   "id": "dhemaji-commerce-college-ap-2026"
   },
   {
    "added": "2026-12-04T15:55:00+05:30",
@@ -7261,6 +7287,34 @@
    "title": "Graduate Executive Trainee through GATE 2025 (Mechanical, Electrical, Civil, Mining)",
    "type": "PSU",
    "id": "nlc-get-10-2026"
+  },
+  {
+   "added": "2026-12-05T15:20:00+05:30",
+   "apply": "https://www.nlcindia.in/website/en/careers/jobs/currentopenings.html",
+   "field": "Health",
+   "lab": true,
+   "lastDate": "2027-01-04",
+   "lastIST": "17:00",
+   "lastTime": "5:00 PM IST (registration); final submission by 6 Jan 2027, 5:00 PM",
+   "notes": "Nurse 17, Nursing Assistant 24, Maternity Assistant 5, Lab Technician 3, Emergency Care Technician 4 and others; Tamil proficiency required; age limit 30 (UR) as on 1 Dec 2026; fee Rs 486 (UR/OBC/EWS). From news reports; confirm on the official notice.",
+   "notice": "https://www.nlcindia.in/website/en/careers/jobs/currentopenings.html",
+   "noticePdf": false,
+   "org": "NLC India Limited, General Hospital, Neyveli",
+   "posts": 56,
+   "quals": [
+    "10",
+    "12",
+    "grad"
+   ],
+   "ref": "Advt. No. 09/2026",
+   "state": "Tamil Nadu",
+   "subjects": [
+    "Nursing & Medicine",
+    "Medical Lab Technology"
+   ],
+   "title": "Nurse, Nursing Assistant, Maternity Assistant, Lab Technician, Radiographer & other paramedical posts (fixed term)",
+   "type": "PSU",
+   "id": "nlc-paramedical-09-2026"
   },
   {
    "added": "2026-11-25T13:50:00+05:30",
