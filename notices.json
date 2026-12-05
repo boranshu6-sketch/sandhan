@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T12:49:30+05:30",
+ "updated": "2026-12-05T13:47:27+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -737,6 +737,29 @@
    "id": "asseb-jaa-pa-2026"
   },
   {
+   "added": "2026-12-05T13:55:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lastDate": "2026-12-28",
+   "notes": "Qualifications as per UGC/AICTE norms; preference for AI, data science, cyber security, ML and IoT. Pay Rs 25,000–60,000 per month; apply by post to the Registrar, ASTU, Jalukbari, Guwahati-781013. From news reports; confirm on the official notice.",
+   "notice": "https://astu.ac.in/wp-content/uploads/ASTU_Faculty-Advt-062026.pdf",
+   "noticePdf": true,
+   "org": "Assam Science and Technology University (ASTU), Guwahati",
+   "posts": null,
+   "quals": [
+    "eng",
+    "pg"
+   ],
+   "ref": "Advertisement No. 06/2026",
+   "state": "Assam",
+   "subjects": [
+    "Computer Science"
+   ],
+   "title": "Faculty (temporary), self-financing UG/PG programmes, mainly Computer Science & Engineering",
+   "type": "State Govt",
+   "id": "astu-faculty-06-2026"
+  },
+  {
    "added": "2026-12-04T04:58:00+05:30",
    "apply": "",
    "field": "Admin & Clerical",
@@ -891,6 +914,32 @@
    "title": "Lecturer in Pedagogy (Assamese, Mathematics, History) for B.Ed. and Lecturer for D.El.Ed.",
    "type": "State Govt",
    "id": "barpeta-bt-college-lecturer-2026"
+  },
+  {
+   "added": "2026-12-05T13:55:00+05:30",
+   "apply": "",
+   "field": "Agriculture",
+   "lab": true,
+   "lastDate": "2026-12-21",
+   "lastIST": "17:00",
+   "lastTime": "5:00 PM IST (biodata)",
+   "notes": "Master's in Agricultural Chemicals or Industrial Chemistry; Rs 37,000 + HRA. Send biodata by 21 Dec, walk-in 22 Dec 2026 at 11 AM at BAU Sabour. From news reports; confirm on the official notice.",
+   "notice": "https://bausabour.ac.in/album/File128_11_202606_11_47PIMG1.pdf",
+   "noticePdf": true,
+   "org": "Bihar Agricultural University (BAU), Sabour",
+   "posts": 1,
+   "quals": [
+    "pg"
+   ],
+   "ref": "",
+   "state": "Bihar",
+   "subjects": [
+    "Chemistry",
+    "Agriculture"
+   ],
+   "title": "Junior Research Fellow, pesticide residue monitoring project (walk-in 22 Dec 2026)",
+   "type": "State Govt",
+   "id": "bau-sabour-jrf-pesticide-2026"
   },
   {
    "added": "2026-12-02T20:10:00+05:30",
@@ -4917,6 +4966,32 @@
    "id": "iith-pa-2026"
   },
   {
+   "added": "2026-12-05T13:55:00+05:30",
+   "apply": "https://forms.gle/J1CNCkRw6hSQjRkV7",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-05",
+   "notes": "Degree in Mechanical/Mechatronics/Instrumentation/ECE or related; age up to 32. Fellowship Rs 37,000 + HRA; apply via Google Form, interview tentatively 8 Dec 2026.",
+   "notice": "https://www.iiti.ac.in/uploads/career/2026/Nov/af6828c8cca82fe2c992afa7687193d7.pdf",
+   "noticePdf": true,
+   "org": "IIT Indore, Department of Mechanical Engineering",
+   "posts": 1,
+   "quals": [
+    "eng",
+    "pg"
+   ],
+   "ref": "IITI/AgriHub/P-III/2026/PRJ-R/01/26-2",
+   "state": "Madhya Pradesh",
+   "subjects": [
+    "Mechanical Engineering",
+    "Electrical & Electronics"
+   ],
+   "title": "Junior Research Fellow, AgriHub project on sensor data logger for post-harvest storage",
+   "type": "Central Govt",
+   "verified": true,
+   "id": "iiti-jrf-agrihub-datalogger-2026"
+  },
+  {
    "added": "2026-12-04T11:05:00+05:30",
    "apply": "",
    "field": "Teaching & Research",
@@ -4941,6 +5016,34 @@
    "title": "Junior Research Fellow, ANRF project on ML-integrated scanning probe microscopy of Li-ion battery interfaces",
    "type": "Central Govt",
    "id": "iiti-jrf-chem-anrf-battery-2026"
+  },
+  {
+   "added": "2026-12-05T13:55:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-14",
+   "notes": "First-class M.Sc./M.Tech in physics, atmospheric/climate/environmental science, remote sensing, ECE, data science or related; GATE/NET desirable; age up to 35. Fellowship Rs 37,000 + HRA; email a single PDF to saurabh.das@iiti.ac.in within 21 days of the 23 Nov 2026 advertisement (about 14 Dec).",
+   "notice": "https://www.iiti.ac.in/uploads/career/2026/Nov/c7fa459da5aa220b426600a5d1574a48.pdf",
+   "noticePdf": true,
+   "org": "IIT Indore, Department of Astronomy, Astrophysics and Space Engineering",
+   "posts": 2,
+   "quals": [
+    "pg",
+    "eng"
+   ],
+   "ref": "IIT/DAASE/SD/ANRF/Proj-JRF/2026-2027/01",
+   "state": "Madhya Pradesh",
+   "subjects": [
+    "Physics",
+    "Environmental Science",
+    "Electrical & Electronics",
+    "Computer Science"
+   ],
+   "title": "Junior Research Fellow (2), ANRF project on aerosol-cloud-precipitation interaction",
+   "type": "Central Govt",
+   "verified": true,
+   "id": "iiti-jrf-daase-anrf-aerosol-2026"
   },
   {
    "added": "2026-12-04T11:05:00+05:30",
@@ -5162,6 +5265,35 @@
    "title": "Junior Research Fellow, ANRF project on piezoelectric soft robotics for neuromodulation (walk-in 9 Dec 2026)",
    "type": "Central Govt",
    "id": "inst-jrf-anrf-neuromod-14-10-2026"
+  },
+  {
+   "added": "2026-12-05T13:55:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-14",
+   "notes": "M.Sc./B.Pharm/BS-MS/B.Tech in relevant field with 55% and valid NET/GATE/GPAT; age up to 28. Fellowship Rs 37,000 + HRA; apply by email as per notice. From news reports; confirm on the official notice.",
+   "notice": "https://inst.ac.in/userpics/1708_1796039401.pdf",
+   "noticePdf": true,
+   "org": "Institute of Nano Science and Technology (INST), Mohali",
+   "posts": 1,
+   "quals": [
+    "pg",
+    "eng"
+   ],
+   "ref": "",
+   "state": "Punjab",
+   "subjects": [
+    "Life Sciences",
+    "Chemistry",
+    "Biotechnology",
+    "Biochemistry",
+    "Pharmacy",
+    "Materials Science"
+   ],
+   "title": "Junior Research Fellow, CSIR project on gold nanoroses for glioblastoma therapy",
+   "type": "Central Govt",
+   "id": "inst-jrf-csir-glioma-2026"
   },
   {
    "added": "2026-11-22T12:30:00Z",
