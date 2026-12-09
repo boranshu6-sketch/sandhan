@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T21:54:04+05:30",
+ "updated": "2026-12-09T22:47:51+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -1750,6 +1750,32 @@
    "title": "Deputy Director, Assistant Director, Development Officer, Field Officer, LDC & other Group A/B/C posts",
    "type": "Central Govt",
    "id": "cdb-various-2026"
+  },
+  {
+   "added": "2026-12-09T23:10:00+05:30",
+   "apply": "https://cdfd.org.in/APPS/Advt06_2026/",
+   "field": "Admin & Clerical",
+   "lastDate": "2027-01-18",
+   "lastIST": "18:00",
+   "lastTime": "6:00 PM IST",
+   "notes": "Online application; Technical Officer-II needs First Class B.Sc. with 8 years or M.Sc./B.Tech. with 4 years of relevant experience (M.Sc. Life Sciences desirable), JMA needs a degree, 3 years' office experience and typing/shorthand. Fee Rs 200-500 depending on post; women, SC, ST, PwBD and ex-servicemen exempt. From news reports; confirm on the official notice.",
+   "notice": "https://cdfd.org.in/APPS/Advt06_2026/admin_28112026.pdf",
+   "noticePdf": true,
+   "org": "Centre for DNA Fingerprinting and Diagnostics (CDFD), Hyderabad",
+   "posts": 4,
+   "quals": [
+    "grad",
+    "pg"
+   ],
+   "ref": "06/2026",
+   "state": "Telangana",
+   "subjects": [
+    "Any",
+    "Life Sciences"
+   ],
+   "title": "Administrative Officer (1), Technical Officer-II (1) & Junior Managerial Assistant (2)",
+   "type": "Central Govt",
+   "id": "cdfd-advt06-ao-to2-jma-2026"
   },
   {
    "added": "2026-11-26T10:40:00Z",
