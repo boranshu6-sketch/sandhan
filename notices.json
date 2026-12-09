@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T16:47:48+05:30",
+ "updated": "2026-12-09T17:51:35+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -6046,6 +6046,31 @@
    "id": "jsps-postdoc-2027"
   },
   {
+   "added": "2026-12-09T12:25:00Z",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-17",
+   "lastTime": "",
+   "notes": "Assistant Professor needs MMLT, Lecturer needs BMLT; apply by email with CV and documents; pay as per university rules, negotiable. From news reports; confirm on the official notice.",
+   "notice": "https://kav.ac.in",
+   "noticePdf": false,
+   "org": "Krishnaguru Adhyatmik Visvavidyalaya (KAV), Nasatra, Barpeta",
+   "posts": 2,
+   "quals": [
+    "grad",
+    "pg"
+   ],
+   "ref": "",
+   "state": "Assam",
+   "subjects": [
+    "Medical Lab Technology"
+   ],
+   "title": "Assistant Professor (MMLT) and Lecturer (BMLT), Medical Laboratory Technology",
+   "type": "Private",
+   "id": "kav-barpeta-mlt-faculty-2026"
+  },
+  {
    "added": "2026-12-02T23:05:00+05:30",
    "apply": "https://cetonline.karnataka.gov.in/kea/gpcfdasdarpc2026",
    "field": "Admin & Clerical",
@@ -8729,6 +8754,29 @@
    "type": "International",
    "verified": true,
    "id": "radboud-pd-relativity-2027"
+  },
+  {
+   "added": "2026-12-09T12:25:00Z",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lastDate": "2026-12-24",
+   "lastTime": "",
+   "notes": "Master's in English with 55% plus NET/SLET/SET (PhD per UGC 2009 rules exempt); applications by post to the Principal, Rangachahi College, Majuli 785104; fee Rs 1,500. From news reports; confirm on the official notice.",
+   "notice": "https://rangachahicollege.in/upload/docs/Situation_Vacant.pdf",
+   "noticePdf": true,
+   "org": "Rangachahi College, Majuli",
+   "posts": 1,
+   "quals": [
+    "pg"
+   ],
+   "ref": "",
+   "state": "Assam",
+   "subjects": [
+    "Arts & Humanities"
+   ],
+   "title": "Assistant Professor (English)",
+   "type": "State Govt",
+   "id": "rangachahi-college-ap-english-2026"
   },
   {
    "added": "2026-12-05T11:05:00+05:30",
