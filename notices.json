@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T12:52:15+05:30",
+ "updated": "2026-12-09T13:51:08+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -1512,6 +1512,25 @@
    "id": "bpsc-assoc-prof-pcm-23-2026"
   },
   {
+   "added": "2026-12-09T13:55:00+05:30",
+   "apply": "https://www.bpsc.bihar.gov.in",
+   "field": "Admin & Clerical",
+   "lastDate": "2027-01-22",
+   "notes": "Online applications open 23 Dec 2026; see the detailed advertisement for eligibility. From news reports; confirm on the official notice.",
+   "notice": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-262026-District-Art-Culture-Officer-Art-Culture-Dept_BPSC-20261207-h4xzt0.pdf",
+   "noticePdf": true,
+   "org": "Bihar Public Service Commission (BPSC)",
+   "posts": 4,
+   "quals": [
+    "grad"
+   ],
+   "ref": "Advt No. 26/2026",
+   "state": "Bihar",
+   "title": "District Art and Culture Officer",
+   "type": "State Govt",
+   "id": "bpsc-daco-26-2026"
+  },
+  {
    "added": "2026-11-23T18:55:00+05:30",
    "apply": "https://thsti.res.in/en/Jobs",
    "field": "Teaching & Research",
@@ -2779,6 +2798,32 @@
    "type": "State Govt",
    "verified": true,
    "id": "dispur-college-2026"
+  },
+  {
+   "added": "2026-12-09T13:55:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lastDate": "2026-12-24",
+   "notes": "Offline application in the DHE Assam format with a Rs 1500 bank draft; NET/SLET/SET or PhD (UGC 2009); age up to 38 as on 01.01.2026 with relaxation. From news reports; confirm on the official notice.",
+   "notice": "https://dkdcollege.ac.in/recruitment-notice-assistant-professor-vacancies-at-d-k-d-college-autonomous-dergaon/",
+   "noticePdf": false,
+   "org": "Dergaon Kamal Dowerah (DKD) College, Dergaon, Golaghat",
+   "posts": 4,
+   "quals": [
+    "pg",
+    "phd"
+   ],
+   "ref": "",
+   "state": "Assam",
+   "subjects": [
+    "Statistics",
+    "Zoology",
+    "Physics",
+    "Arts & Humanities"
+   ],
+   "title": "Assistant Professor (Statistics, Zoology, Physics, Philosophy; 1 each)",
+   "type": "State Govt",
+   "id": "dkd-college-dergaon-ap-dec-2026"
   },
   {
    "added": "2026-12-04T09:05:00+05:30",
@@ -9518,6 +9563,28 @@
    "id": "sonapur-college-2026"
   },
   {
+   "added": "2026-12-09T13:55:00+05:30",
+   "apply": "https://spsc.sikkim.gov.in/",
+   "field": "Agriculture",
+   "lastDate": "2027-01-31",
+   "notes": "B.E./B.Tech in Agricultural Engineering; age 21-40 as on 31.01.2027; fee Rs 500; open to local Sikkim candidates. From news reports; confirm on the official notice.",
+   "notice": "https://spsc.sikkim.gov.in/Advertisements/Assistant_Engineer_Agriculture_Add_05_12_2026.pdf",
+   "noticePdf": true,
+   "org": "Sikkim Public Service Commission (SPSC)",
+   "posts": 7,
+   "quals": [
+    "eng"
+   ],
+   "ref": "24/SPSC/EXAM/2026",
+   "state": "Sikkim",
+   "subjects": [
+    "Agriculture"
+   ],
+   "title": "Assistant Engineer (Agriculture), Junior Grade",
+   "type": "State Govt",
+   "id": "spsc-ae-agriculture-24-2026"
+  },
+  {
    "added": "2026-11-22T13:30:00Z",
    "apply": "https://ssc.gov.in",
    "field": "Admin & Clerical",
@@ -11029,6 +11096,29 @@
    "title": "Deputy Head of WHO Country Office (P6), New Delhi",
    "type": "International",
    "id": "who-india-deputy-head-p6-2605355"
+  },
+  {
+   "added": "2026-12-09T13:55:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lastDate": "2026-12-23",
+   "notes": "Offline application in the DHE Assam prescribed format with testimonials and a Rs 1500 demand draft to the Principal, Women's College, Silchar; Master's with 55% and NET/SLET/SET (or PhD per UGC 2009). From news reports; confirm on the official notice.",
+   "notice": "https://www.wesilchar.ac.in",
+   "noticePdf": false,
+   "org": "Women's College, Silchar",
+   "posts": 2,
+   "quals": [
+    "pg",
+    "phd"
+   ],
+   "ref": "",
+   "state": "Assam",
+   "subjects": [
+    "Arts & Humanities"
+   ],
+   "title": "Assistant Professor (History 1, Sanskrit 1)",
+   "type": "State Govt",
+   "id": "womens-college-silchar-ap-dec-2026"
   },
   {
    "added": "2026-11-22T06:30:03Z",
