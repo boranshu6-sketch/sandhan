@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T22:47:51+05:30",
+ "updated": "2026-12-09T23:48:37+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -2257,6 +2257,36 @@
    "title": "Security Assistant, Advt 02/2026",
    "type": "Central Govt",
    "id": "csir-cmeri-security-asst-02-2026"
+  },
+  {
+   "added": "2026-12-09T23:58:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-10",
+   "lastIST": "09:30",
+   "lastTime": "Walk-in reporting 9:30 AM IST (PA-II, SPA); 1:00 PM IST (PPA)",
+   "notes": "Temporary posts on RRTS noise and vibration and flyover load-testing projects; pay Rs 28,000-49,000 plus HRA; age limit 35 (PA-II) or 40 years. Walk-in on 10 Dec 2026 at CSIR-CRRI, Mathura Road, New Delhi with the Annexure-I form and original documents. From news reports; confirm on the official notice.",
+   "notice": "https://crridom.gov.in/sites/default/files/vacancy/22PC2026.pdf",
+   "noticePdf": true,
+   "org": "CSIR-Central Road Research Institute (CSIR-CRRI), New Delhi",
+   "posts": 3,
+   "quals": [
+    "grad",
+    "eng",
+    "pg",
+    "phd"
+   ],
+   "ref": "22/PC/2026",
+   "state": "Delhi",
+   "subjects": [
+    "Environmental Science",
+    "Computer Science",
+    "Civil Engineering"
+   ],
+   "title": "Project Associate-II (1), Senior Project Associate (1) & Principal Project Associate (1), walk-in",
+   "type": "Central Govt",
+   "id": "csir-crri-project-22pc-2026"
   },
   {
    "added": "2026-11-27T07:35:00Z",
