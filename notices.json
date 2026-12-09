@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T03:47:38+05:30",
+ "updated": "2026-12-10T04:46:36+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -7725,6 +7725,34 @@
    "title": "Temporary Faculty, Mechanical Engineering (Production / Industrial Engineering)",
    "type": "Central Govt",
    "id": "nit-sikkim-temp-faculty-me-2026"
+  },
+  {
+   "added": "2026-12-10T04:55:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": false,
+   "lastDate": "2026-12-10",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "First-class Master's in Engineering, Urban Planning, Geospatial Technologies, Remote Sensing or Geoinformatics with valid GATE/NET; Rs 37,000 + 20% HRA for 10 months. Apply by email as one PDF with subject 'Application for JRF - Cherthala Project'; interview 15 Dec 2026. From news reports; confirm on the official notice.",
+   "notice": "https://nitc.ac.in/imgserver/uploads/attachments/Ed__a3072b8a-7756-4345-a2ba-fc7dae5712dc_.pdf",
+   "noticePdf": true,
+   "org": "National Institute of Technology Calicut",
+   "posts": 1,
+   "quals": [
+    "pg",
+    "res"
+   ],
+   "ref": "",
+   "state": "Kerala",
+   "subjects": [
+    "Civil Engineering",
+    "Environmental Science",
+    "Geology"
+   ],
+   "title": "Junior Research Fellow, digital twin for climate resilience of Cherthala drainage (Architecture and Planning)",
+   "type": "Central Govt",
+   "id": "nitc-jrf-cherthala-digital-twin-2026"
   },
   {
    "added": "2026-12-04T11:05:00+05:30",
