@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T19:47:42+05:30",
+ "updated": "2026-12-09T20:47:17+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -3291,6 +3291,30 @@
    "id": "exim-mt-2026"
   },
   {
+   "added": "2026-12-09T20:55:00+05:30",
+   "apply": "",
+   "field": "Admin & Clerical",
+   "lastDate": "2026-12-29",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Commerce graduate with 5+ years accounts experience (Tally, income tax, GST preferred); age 18-40 as on 1 Oct 2026; pay Rs 5200-20100 + GP 3100. Plain-paper application to the Principal, Food Craft Institute, Ranagagora, Samaguri, Nagaon 782140. From news reports; confirm on the official notice.",
+   "notice": "https://foodcraftinstituteassam.in/wp-content/uploads/2026/12/accountent.jpeg",
+   "noticePdf": false,
+   "org": "Food Craft Institute, Nagaon",
+   "posts": 1,
+   "quals": [
+    "grad"
+   ],
+   "ref": "",
+   "state": "Assam",
+   "subjects": [
+    "Commerce & Accounts"
+   ],
+   "title": "Accountant",
+   "type": "State Govt",
+   "id": "fci-nagaon-accountant-2026"
+  },
+  {
    "added": "2026-11-22T04:00:07Z",
    "apply": "",
    "field": "Admin & Clerical",
@@ -5544,6 +5568,39 @@
    "id": "imcbio-phd-call-2027"
   },
   {
+   "added": "2026-12-09T20:55:00+05:30",
+   "apply": "https://application.imprs-gs.uni-goettingen.de/public",
+   "country": "Germany",
+   "field": "Teaching & Research",
+   "kind": [
+    "phd"
+   ],
+   "lab": true,
+   "lastDate": "2027-01-15",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Fully funded PhD positions with participating Göttingen, Max Planck, DZNE and German Primate Center groups, starting early summer or autumn 2027; apply online by 15 Jan 2027.",
+   "notice": "https://uni-goettingen.de/en/back+to+supervisors/558710.html",
+   "noticePdf": false,
+   "org": "University of Göttingen / IMPRS-GS",
+   "posts": null,
+   "quals": [
+    "pg"
+   ],
+   "ref": "",
+   "state": "International",
+   "subjects": [
+    "Life Sciences",
+    "Biochemistry",
+    "Biotechnology",
+    "Computer Science"
+   ],
+   "title": "PhD positions, International Max Planck Research School for Genome Science (start 2027)",
+   "type": "International",
+   "verified": true,
+   "id": "imprs-gs-goettingen-phd-2027"
+  },
+  {
    "added": "2026-11-25T11:05:00+05:30",
    "apply": "https://ibpsreg.ibps.in/inbraoct26/",
    "field": "Apprenticeship",
@@ -6511,6 +6568,36 @@
    "title": "Lecturer, Institute of Pharmacy (Government Medical Colleges)",
    "type": "State Govt",
    "id": "mhrb-lecturer-pharmacy-74-2026"
+  },
+  {
+   "added": "2026-12-09T20:55:00+05:30",
+   "apply": "",
+   "field": "Engineering & Technical",
+   "lastDate": "2027-01-08",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Offline application by post with documents and Rs 500 DD (SC/ST/PwD/ESM exempt) to Manager (HR), MIDHANI Corporate Office, Kanchanbagh, Hyderabad 500058; includes posts for the Armouring Unit, Rohtak. From news reports; confirm on the official notice.",
+   "notice": "https://midhani-india.in/WordPress-content/uploads/2018/11/Detailed-Advertisement_SRD_Final_English.pdf",
+   "noticePdf": true,
+   "org": "Mishra Dhatu Nigam Limited (MIDHANI)",
+   "posts": 17,
+   "quals": [
+    "10",
+    "iti",
+    "dip",
+    "eng"
+   ],
+   "ref": "",
+   "state": "All India",
+   "subjects": [
+    "Mechanical Engineering",
+    "Materials Science",
+    "Civil Engineering",
+    "Management"
+   ],
+   "title": "Senior Manager, Manager, Deputy/Assistant Manager, Forge Press Operator, Operative Trainees, Crane Operator & Refractory Mason",
+   "type": "PSU",
+   "id": "midhani-mgr-operative-17-2026"
   },
   {
    "added": "2026-11-22T15:30:00Z",
@@ -8159,6 +8246,31 @@
    "title": "Contractual Nurse (9), Paramedical Dialysis Technician (1) & Paramedical Hospital Technician (3), walk-in",
    "type": "PSU",
    "id": "oil-walkin-nurse-tech-26-321"
+  },
+  {
+   "added": "2026-12-09T20:55:00+05:30",
+   "apply": "",
+   "field": "Health",
+   "lastDate": "2026-12-23",
+   "lastIST": "09:00",
+   "lastTime": "Walk-in registration 7:00-9:00 AM IST",
+   "notes": "Walk-in on 23 Dec 2026 at Occupational Health Centre, OIL Hospital, Duliajan. Pharmacist Rs 24,960/month (D.Pharm, Assam Pharmacy Council registration, 2 yrs experience); PHA Rs 21,450/month. From news reports; confirm on the official notice.",
+   "notice": "https://www.oil-india.com/advertisement-list",
+   "noticePdf": false,
+   "org": "Oil India Limited, Duliajan",
+   "posts": 5,
+   "quals": [
+    "12",
+    "dip"
+   ],
+   "ref": "",
+   "state": "Assam",
+   "subjects": [
+    "Pharmacy"
+   ],
+   "title": "Contractual Pharmacist (4) & Public Health Assistant (1), walk-in",
+   "type": "PSU",
+   "id": "oil-walkin-pharmacist-pha-dec-2026"
   },
   {
    "added": "2026-11-22T22:55:00+05:30",
@@ -10039,6 +10151,30 @@
    "title": "Village Panchayat Secretary",
    "type": "State Govt",
    "id": "tnrd-panchayat-secretary-2026"
+  },
+  {
+   "added": "2026-12-09T20:55:00+05:30",
+   "apply": "",
+   "field": "Admin & Clerical",
+   "lastDate": "2026-12-31",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Graduate with 10+ years administrative experience; upper age 50. Hard-copy application in prescribed format to the Director, TRA, Tocklai Tea Research Institute, Cinnamara, Jorhat 785008. From news reports; confirm on the official notice.",
+   "notice": "https://tocklai.org/wp-content/uploads/2026/12/Administrative-Officer-Advertisement-and-Application-Form.pdf",
+   "noticePdf": true,
+   "org": "Tea Research Association, Tocklai Tea Research Institute, Jorhat",
+   "posts": 1,
+   "quals": [
+    "grad"
+   ],
+   "ref": "",
+   "state": "Assam",
+   "subjects": [
+    "Any"
+   ],
+   "title": "Administrative Officer",
+   "type": "Private",
+   "id": "tocklai-admin-officer-2026"
   },
   {
    "added": "2026-12-02T14:58:00+05:30",
