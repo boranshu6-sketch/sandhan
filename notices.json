@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T14:54:40+05:30",
+ "updated": "2026-12-09T07:46:54+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -52,6 +52,31 @@
    "title": "Medical Oncologist, Paediatric Oncologist, Radiologist, Onco Pathologist & other specialist posts",
    "type": "State Govt",
    "id": "accf-oncology-specialists-2026"
+  },
+  {
+   "added": "2026-12-09T07:55:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-16",
+   "lastTime": "16 Dec 2026",
+   "notes": "Rs 29,000 per month in year 1, Rs 31,900 in year 2. B.E./B.Tech in Electronics, Electrical, Instrumentation, Biomedical, Mechanical or CSE with 50%. Apply by email with resume. From news reports; confirm on the official notice.",
+   "notice": "https://web.dbuniversity.ac.in/job-available-project-associate-aicte-rps-project/",
+   "org": "Assam Don Bosco University, Guwahati",
+   "posts": 1,
+   "quals": [
+    "eng"
+   ],
+   "ref": "ADBU/Innocon/ADV/26/12/01",
+   "state": "Assam",
+   "subjects": [
+    "Electrical & Electronics",
+    "Mechanical Engineering",
+    "Computer Science"
+   ],
+   "title": "Project Associate, AICTE RPS portable ventilator project",
+   "type": "Private",
+   "id": "adbu-pa-aicte-ventilator-2026"
   },
   {
    "added": "2026-11-23T03:30:00Z",
@@ -5536,6 +5561,35 @@
    "id": "janata-college-kabuganj-2026"
   },
   {
+   "added": "2026-12-09T07:55:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lastDate": "2026-12-21",
+   "lastTime": "Applications must reach by 21 Dec 2026",
+   "notes": "Assistant Professor in Economics, Statistics, Political Science and Education (Master's 55% plus NET/SLET/SET or PhD); JA/LA need graduation, computer certificate and typing. Offline by post to the Principal with DD of Rs 1500 (AP) or Rs 500 (JA/LA). From news reports; confirm on the official notice.",
+   "notice": "https://jdsgcollege.edu.in/wp-content/uploads/2026/12/Advertisement-and-eligibility-with-terms-conditions-.pdf",
+   "noticePdf": true,
+   "org": "J.D.S.G. College, Bokakhat, Golaghat",
+   "posts": 7,
+   "quals": [
+    "grad",
+    "pg",
+    "phd"
+   ],
+   "ref": "",
+   "state": "Assam",
+   "subjects": [
+    "Economics",
+    "Statistics",
+    "Social Sciences",
+    "Education",
+    "Any"
+   ],
+   "title": "Assistant Professor (4), Junior Assistant (2) & Library Assistant (1)",
+   "type": "State Govt",
+   "id": "jdsg-college-bokakhat-ap-ja-la-2026"
+  },
+  {
    "added": "2026-11-22T07:45:00Z",
    "apply": "",
    "field": "Banking",
@@ -6295,6 +6349,32 @@
    "title": "Junior Project Associate (21) & Senior Project Associate (3)",
    "type": "Central Govt",
    "id": "nabard-jpa-spa-2026"
+  },
+  {
+   "added": "2026-12-09T07:55:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lastDate": "2026-12-20",
+   "lastTime": "Applications must reach by 20 Dec 2026",
+   "notes": "Assistant Professor needs Master's 55% plus NET/SLET/SET or PhD; Junior Assistant needs graduation with computer certificate and typing. A Grade-IV post is also mentioned. Offline to the Principal; fee Rs 2000 (AP), Rs 1000 (JA). From news reports; confirm on the official notice.",
+   "notice": "https://www.nccollege.ac.in/",
+   "org": "Nabinchandra College, Badarpur, Sribhumi",
+   "posts": 4,
+   "quals": [
+    "grad",
+    "pg",
+    "phd"
+   ],
+   "ref": "",
+   "state": "Assam",
+   "subjects": [
+    "Economics",
+    "Arts & Humanities",
+    "Any"
+   ],
+   "title": "Assistant Professor (Economics, Arabic) & Junior Assistant (2)",
+   "type": "State Govt",
+   "id": "nabinchandra-college-badarpur-2026"
   },
   {
    "added": "2026-11-22T04:00:03Z",
@@ -8064,6 +8144,34 @@
    "id": "presidency-kol-jrf-ihs-2026"
   },
   {
+   "added": "2026-12-09T07:55:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lastDate": "2026-12-22",
+   "lastTime": "Applications must reach by 22 Dec 2026",
+   "notes": "Assistant Professor in Political Science, Economics, History (2) and Bengali; Junior and Library Assistant (Grade-III). Offline to the Principal with DD of Rs 1500 (AP) or Rs 500 (JA/LA). From news reports; confirm on the official notice.",
+   "notice": "https://www.progaticollege.org/admin/uploads/5638Advertisement%20for%20the%20Post%20of%20Assistant%20Professor.pdf",
+   "noticePdf": true,
+   "org": "Progati College, Agomani, Dhubri",
+   "posts": 7,
+   "quals": [
+    "grad",
+    "pg",
+    "phd"
+   ],
+   "ref": "",
+   "state": "Assam",
+   "subjects": [
+    "Social Sciences",
+    "Economics",
+    "Arts & Humanities",
+    "Any"
+   ],
+   "title": "Assistant Professor (5), Junior Assistant (1) & Library Assistant (1)",
+   "type": "State Govt",
+   "id": "progati-college-agomani-ap-ja-la-2026"
+  },
+  {
    "added": "2026-12-02T10:55:00+05:30",
    "apply": "",
    "field": "Banking",
@@ -8114,6 +8222,30 @@
    "title": "Principal",
    "type": "State Govt",
    "id": "pub-kamrup-college-principal-2026"
+  },
+  {
+   "added": "2026-12-09T07:55:00+05:30",
+   "apply": "",
+   "field": "Engineering & Technical",
+   "lastDate": "2026-12-21",
+   "lastTime": "21 Dec 2026",
+   "notes": "Rs 80,000 per month. Master's in environmental engineering/planning or in sociology, anthropology or social work, with at least 5 years' experience. Apply by email with the prescribed form and signed ToR. From news reports; confirm on the official notice.",
+   "notice": "https://apwd.assam.gov.in/home-notifications",
+   "org": "Public Works Roads Department (PWRD), Assam, Office of the Chief Engineer (EAP)",
+   "posts": 2,
+   "quals": [
+    "pg"
+   ],
+   "ref": "",
+   "state": "Assam",
+   "subjects": [
+    "Environmental Science",
+    "Civil Engineering",
+    "Social Sciences"
+   ],
+   "title": "Environmental Expert (1) & Social Expert (1), contractual",
+   "type": "State Govt",
+   "id": "pwrd-eap-env-social-expert-2026"
   },
   {
    "added": "2026-11-23T03:30:00Z",
