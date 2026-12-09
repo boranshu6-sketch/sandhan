@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T23:48:37+05:30",
+ "updated": "2026-12-10T00:50:50+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -4102,6 +4102,25 @@
    "id": "humboldt-hrf-2027"
   },
   {
+   "added": "2026-12-10T00:55:00+05:30",
+   "apply": "https://hrms.hurl.net.in/",
+   "field": "Other",
+   "lastDate": "2026-12-18",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Online applications through the HURL HRMS portal; eligibility as per HURL norms in the detailed advertisement. From news reports; confirm on the official notice.",
+   "notice": "https://hrms.hurl.net.in/files/Advt%20E-06-26%20-%20final7d6ec1.pdf",
+   "noticePdf": true,
+   "org": "Hindustan Urvarak & Rasayan Limited (HURL)",
+   "posts": 80,
+   "quals": [],
+   "ref": "",
+   "state": "All India",
+   "title": "Executives (19), Non-Executives (40) and Fixed Term Contract posts (21)",
+   "type": "PSU",
+   "id": "hurl-e-06-26-80-posts-2026"
+  },
+  {
    "added": "2026-12-05T05:55:00+05:30",
    "apply": "",
    "field": "Teaching & Research",
@@ -7073,6 +7092,32 @@
    "title": "Officer (F&A), Officer (Company Secretary), Assistant Officer (Business Development)",
    "type": "PSU",
    "id": "negdcl-officers-nov-2026"
+  },
+  {
+   "added": "2026-12-10T00:55:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-11",
+   "lastIST": "09:00",
+   "lastTime": "Walk-in reporting 9:00 AM IST",
+   "notes": "Contractual ICMR project posts under Community Medicine; PRS-I needs a relevant PG degree (Rs 67,200/month), PTS-III a graduate degree with 3 years' experience or a Master's (Rs 33,600/month); max age 35. From news reports; confirm on the official notice.",
+   "notice": "https://neigrihms.gov.in/Latest%20News/Other/2026/Advertisiment%20for%20interview%20of%20various%20posts%20under%20ICMR%20project.pdf",
+   "noticePdf": true,
+   "org": "North Eastern Indira Gandhi Regional Institute of Health & Medical Sciences (NEIGRIHMS), Shillong",
+   "posts": 2,
+   "quals": [
+    "grad",
+    "pg"
+   ],
+   "ref": "NEIGR/PAN-SIM/2026/01",
+   "state": "Meghalaya",
+   "subjects": [
+    "Any"
+   ],
+   "title": "Project Research Scientist-I (Non-Medical) (1) & Project Technical Support-III (1), ICMR project (walk-in 11 Dec 2026)",
+   "type": "Central Govt",
+   "id": "neigrihms-prs1-pts3-icmr-walkin-2026"
   },
   {
    "added": "2026-11-22T15:50:00+05:30",
