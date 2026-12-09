@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T01:48:29+05:30",
+ "updated": "2026-12-10T02:47:30+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -4074,6 +4074,31 @@
    "id": "hocl-ed-unit-incharge-2026"
   },
   {
+   "added": "2026-12-10T03:05:00+05:30",
+   "apply": "https://www.hppsc.hp.gov.in/hppsc",
+   "field": "Health",
+   "lastDate": "2026-12-11",
+   "lastIST": "23:59",
+   "lastTime": "11:59 PM IST",
+   "notes": "Regular Class-I post; DM Cardiac Anaesthesia with 3 years' teaching experience, age up to 45, fee Rs 600, selection by personality test. From news reports; confirm on the official notice.",
+   "notice": "https://hppsc.hp.gov.in/CommonControls/ViewCMSFile?qs=KI3gZ53zz1wSGo29lXLTBfw1DHezN8KfEg%2BrikZhi%2FLLqiZME0%2BQRfdkGlH8WWhtuxP6%2F4K2nOe%2BD%2B2Cv88D1lOGb1tuuJwdTVT%2Bqo3ITq4%3D",
+   "noticePdf": true,
+   "org": "Himachal Pradesh Public Service Commission (for Dept. of Medical Education & Research, H.P.)",
+   "posts": 1,
+   "quals": [
+    "med",
+    "pg"
+   ],
+   "ref": "Advt. No. 69/12-2026",
+   "state": "Himachal Pradesh",
+   "subjects": [
+    "Nursing & Medicine"
+   ],
+   "title": "Assistant Professor (Super-Specialty), Cardiac Anaesthesia",
+   "type": "State Govt",
+   "id": "hppsc-ap-cardiac-anaesthesia-69-2026"
+  },
+  {
    "added": "2026-11-22T06:10:06Z",
    "apply": "",
    "country": "Germany",
@@ -4259,6 +4284,33 @@
    "title": "Senior Research Fellow (1) & Young Professional-I (1), CRP-CA project (walk-in, 1 Dec 2026)",
    "type": "Central Govt",
    "id": "icar-crida-srf-yp1-2026"
+  },
+  {
+   "added": "2026-12-10T03:05:00+05:30",
+   "apply": "",
+   "field": "Agriculture",
+   "lab": true,
+   "lastDate": "2026-12-17",
+   "lastIST": "10:00",
+   "lastTime": "Walk-in 17 Dec 2026, reporting 10:00 AM IST",
+   "notes": "Walk-in interview on 17 Dec 2026 at ICAR-CRRI, Cuttack; B.Sc. Agriculture or B.Sc. Biology/Botany/Bioinformatics, age 21-45, Rs 24,000 per month. From news reports; confirm on the official notice.",
+   "notice": "https://icar-crri.in/wp-content/uploads/2026/12/EAP-361-1.pdf",
+   "noticePdf": true,
+   "org": "ICAR-Central Rice Research Institute, Cuttack",
+   "posts": 1,
+   "quals": [
+    "grad"
+   ],
+   "ref": "Advt. No. 44/TA/2026-27",
+   "state": "Odisha",
+   "subjects": [
+    "Agriculture",
+    "Botany",
+    "Life Sciences"
+   ],
+   "title": "Technical Assistant (project), walk-in",
+   "type": "Central Govt",
+   "id": "icar-crri-ta-44-2026"
   },
   {
    "added": "2026-11-28T07:25:00Z",
