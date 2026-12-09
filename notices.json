@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T14:52:07+05:30",
+ "updated": "2026-12-09T15:53:39+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -2901,6 +2901,34 @@
    "type": "Central Govt",
    "verified": true,
    "id": "dos-deputation-groupab-2026"
+  },
+  {
+   "added": "2026-12-09T16:05:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2027-01-24",
+   "lastIST": "",
+   "lastTime": "Email willingness by 24 Jan 2027; walk-in 28–29 Jan 2027, reporting 8:45 AM IST",
+   "notes": "BE/B.Tech first division with valid GATE 2025/2026, or ME/M.Tech first division; age up to 28 as on 31 Dec 2026 (relaxable). Fellowship Rs 37,000 + HRA; email willingness to jrf.rectt.cabs@gov.in, then attend walk-in at CABS, Belur, Bengaluru. From news reports; confirm on the official notice.",
+   "notice": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtCABS_JRF27112026.pdf",
+   "noticePdf": true,
+   "org": "DRDO, Centre for Airborne Systems (CABS), Bengaluru",
+   "posts": 18,
+   "quals": [
+    "eng",
+    "res"
+   ],
+   "ref": "CABS/JRF/2027/01",
+   "state": "Karnataka",
+   "subjects": [
+    "Computer Science",
+    "Electrical & Electronics",
+    "Mechanical Engineering"
+   ],
+   "title": "Junior Research Fellow, 18 posts (Aeronautical, CSE, ECE, Electrical, Mechanical), walk-in 28–29 Jan 2027",
+   "type": "Central Govt",
+   "id": "drdo-cabs-jrf-18-2027"
   },
   {
    "added": "2026-12-09T12:05:00+05:30",
@@ -7252,6 +7280,33 @@
    "title": "Incubation Manager (Bio-NEST)",
    "type": "Central Govt",
    "id": "niperg-incubation-2026"
+  },
+  {
+   "added": "2026-12-09T16:05:00+05:30",
+   "apply": "https://forms.gle/8aEYgnN1QAkdH1dA8",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-22",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Sponsored by Numaligarh Refinery Ltd; needs a PhD in synthetic organic, medicinal, pharmaceutical or process chemistry with at least one SCI publication. Pay Rs 56,000 + 20% HRA; age up to 35 (relaxable); apply through the online Google Form; interview in hybrid mode.",
+   "notice": "https://niperguwahati.ac.in/DOC/RECRUITMENT/PROJECT-POSITONS/Advt_GAP-185-PS-I-English.pdf",
+   "noticePdf": true,
+   "org": "NIPER Guwahati",
+   "posts": 1,
+   "quals": [
+    "phd"
+   ],
+   "ref": "NIPERG/Project-Rectt./2026/07/Re/15",
+   "state": "Assam",
+   "subjects": [
+    "Chemistry",
+    "Pharmacy"
+   ],
+   "title": "Project Scientist-I, NRL project on APIs from biomass-derived furfural (GAP-185)",
+   "type": "Central Govt",
+   "verified": true,
+   "id": "niperg-ps1-gap185-nrl-2026"
   },
   {
    "added": "2026-12-02T07:55:00+05:30",
