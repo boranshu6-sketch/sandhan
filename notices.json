@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T13:51:08+05:30",
+ "updated": "2026-12-09T14:52:07+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -996,6 +996,39 @@
    "title": "Officer, Junior Officer, Assistant Manager, Deputy Manager & Chief Operating Officer (18 posts, various functions)",
    "type": "PSU",
    "id": "balmer-lawrie-18-posts-dec-2026"
+  },
+  {
+   "added": "2026-12-09T15:10:00+05:30",
+   "apply": "https://www.barcocesexam.in/",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2027-01-12",
+   "notes": "Tentative dates: online applications 15 Dec 2026 to 12 Jan 2027; online test 13-14 March 2027, or selection via GATE 2025/2026/2027 score. B.E./B.Tech in eight engineering branches or M.Sc in Physics, Chemistry, Biosciences or Geology with 60%; upper age 26 (General); stipend Rs 74,000 a month; fee Rs 500 (women, SC/ST, PwBD exempt). From news reports; confirm on the official notice.",
+   "notice": "https://www.barc.gov.in/",
+   "noticePdf": false,
+   "org": "Bhabha Atomic Research Centre, Department of Atomic Energy",
+   "posts": null,
+   "quals": [
+    "eng",
+    "pg"
+   ],
+   "ref": "",
+   "state": "All India",
+   "subjects": [
+    "Mechanical Engineering",
+    "Chemical Engineering",
+    "Electrical & Electronics",
+    "Computer Science",
+    "Civil Engineering",
+    "Materials Science",
+    "Physics",
+    "Chemistry",
+    "Life Sciences",
+    "Geology"
+   ],
+   "title": "Scientific Officer trainees (OCES-2027 and DGFS-2027), BARC Training Schools",
+   "type": "Central Govt",
+   "id": "barc-oces-dgfs-2027"
   },
   {
    "added": "2026-12-02T12:50:00+05:30",
@@ -3906,6 +3939,31 @@
    "title": "Degree and Diploma Apprentices (Engineering and Non-Engineering), 2026-27",
    "type": "PSU",
    "id": "hal-lucknow-degree-diploma-apprentice-2026"
+  },
+  {
+   "added": "2026-12-09T15:10:00+05:30",
+   "apply": "https://hoclindia.com/",
+   "field": "Engineering & Technical",
+   "lastDate": "2026-12-29",
+   "notes": "B.E./B.Tech (Chemical, Petrochemical, Petroleum, Mechanical, Electrical, Civil or Instrumentation) with at least 25 years' executive experience; pay Rs 1,20,000-2,80,000; maximum age 55. Online applications 9-29 Dec 2026. From news reports; confirm on the official notice.",
+   "notice": "https://hoclindia.com/",
+   "noticePdf": false,
+   "org": "Hindustan Organic Chemicals Limited (HOCL)",
+   "posts": 1,
+   "quals": [
+    "eng"
+   ],
+   "ref": "",
+   "state": "All India",
+   "subjects": [
+    "Chemical Engineering",
+    "Mechanical Engineering",
+    "Electrical & Electronics",
+    "Civil Engineering"
+   ],
+   "title": "Executive Director & Unit-In-Charge (Grade E8)",
+   "type": "PSU",
+   "id": "hocl-ed-unit-incharge-2026"
   },
   {
    "added": "2026-11-22T06:10:06Z",
@@ -8515,6 +8573,31 @@
    "title": "Principal",
    "type": "State Govt",
    "id": "pub-kamrup-college-principal-2026"
+  },
+  {
+   "added": "2026-12-09T15:10:00+05:30",
+   "apply": "https://recruitment.purabi.coop/jobs",
+   "field": "Engineering & Technical",
+   "lastDate": "2026-12-27",
+   "lastIST": "17:30",
+   "lastTime": "5:30 PM IST",
+   "notes": "ITI in Electrician, Fitter, Electronics Mechanic or Machinist trade (NCVT/SCVT) with at least 1 year of relevant full-time experience, preferably in FMCG or food industry. Apply online. From news reports; confirm on the official notice.",
+   "notice": "https://recruitment.purabi.coop/jobs",
+   "noticePdf": false,
+   "org": "West Assam Milk Producers' Co-operative Union Ltd (Purabi Dairy), Guwahati",
+   "posts": 4,
+   "quals": [
+    "iti"
+   ],
+   "ref": "",
+   "state": "Assam",
+   "subjects": [
+    "Electrical & Electronics",
+    "Mechanical Engineering"
+   ],
+   "title": "Assistant-I Dairy (Operator)",
+   "type": "State Govt",
+   "id": "purabi-asst1-dairy-operator-2026"
   },
   {
    "added": "2026-12-09T07:55:00+05:30",
