@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T08:46:55+05:30",
+ "updated": "2026-12-09T09:46:46+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -1984,6 +1984,41 @@
    "title": "Senior Project Associate, SRF, JRF, Project Associate & Project Assistant (project posts)",
    "type": "Central Govt",
    "id": "csir-ceeri-pf10-2026"
+  },
+  {
+   "added": "2026-12-09T09:55:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2027-01-05",
+   "lastIST": "10:30",
+   "lastTime": "Walk-in written test 5 Jan 2027; reporting 9:30 AM, gate closes 10:30 AM IST",
+   "notes": "Walk-in at Triple Helix Auditorium, CLRI, Adyar, Chennai with the prescribed form; interviews 6-7 Jan 2027. Pay Rs 25,000 (PAT-I) to Rs 58,000 (RA-I) plus HRA; age limit 28 (JRF) / 35 (others). From news reports; confirm on the official notice.",
+   "notice": "https://clri.org/WriteReadData/Opportunity/782094666Notification%20No.12-2026.pdf",
+   "noticePdf": true,
+   "org": "CSIR-Central Leather Research Institute (CLRI), Chennai",
+   "posts": 9,
+   "quals": [
+    "eng",
+    "pg",
+    "res",
+    "phd"
+   ],
+   "ref": "Notification No. 12/2026",
+   "state": "Tamil Nadu",
+   "subjects": [
+    "Civil Engineering",
+    "Electrical & Electronics",
+    "Chemistry",
+    "Biochemistry",
+    "Biotechnology",
+    "Life Sciences",
+    "Pharmacy",
+    "Materials Science"
+   ],
+   "title": "Project Associate-I/II, Research Associate-I, JRF (walk-in)",
+   "type": "Central Govt",
+   "id": "csir-clri-project-12-2026"
   },
   {
    "added": "2026-12-04T17:05:00+05:30",
@@ -9218,6 +9253,32 @@
    "title": "Sub-Inspector of Police: SCT SI (Civil), SCT RSI (AR), SI (SPF)",
    "type": "State Govt",
    "id": "slprb-ap-si-2026"
+  },
+  {
+   "added": "2026-12-09T09:55:00+05:30",
+   "apply": "https://smha.assam.gov.in",
+   "field": "Health",
+   "lastDate": "2026-12-31",
+   "lastIST": "23:59",
+   "lastTime": "Midnight, 31 Dec 2026 (IST)",
+   "notes": "Online applications; professional member categories need 15+ years' experience; maximum age 67 years as on 1 Jan 2027; no fee stated. From news reports; confirm on the official notice.",
+   "notice": "https://nhmssd.assam.gov.in/eHRMIS_latest/uploadAdmin/uploads/job229-doc-1.pdf",
+   "noticePdf": true,
+   "org": "State Mental Health Authority (SMHA), Assam",
+   "posts": 12,
+   "quals": [
+    "med",
+    "pg"
+   ],
+   "ref": "ECF No. 117516/I/1841676/2026",
+   "state": "Assam",
+   "subjects": [
+    "Nursing & Medicine",
+    "Social Sciences"
+   ],
+   "title": "Member, State Mental Health Authority (9 categories incl. psychiatrist, clinical psychologist, PSW, mental health nurse, caregiver/NGO representatives)",
+   "type": "State Govt",
+   "id": "smha-assam-member-12-2026"
   },
   {
    "added": "2026-11-23T03:30:00Z",
