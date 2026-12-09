@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T09:46:46+05:30",
+ "updated": "2026-12-09T10:52:43+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -240,6 +240,30 @@
    "title": "Project Research Scientist-I, Laboratory Technician (PTS-III), Research Assistant/Staff Nurse & Data Entry Operator (VRDL project)",
    "type": "Central Govt",
    "id": "aiims-rajkot-vrdl-316-2026"
+  },
+  {
+   "added": "2026-12-09T11:05:00+05:30",
+   "apply": "",
+   "field": "Health",
+   "lastDate": "2026-12-15",
+   "lastIST": "09:30",
+   "lastTime": "Walk-in reporting 8:30–9:30 AM IST",
+   "notes": "MBBS with completed internship and valid Medical Council registration; temporary posts. Walk-in at Medical College, AIIMS Guwahati, with filled form and documents; fee Rs 500 paid online. From news reports; confirm on the official notice.",
+   "notice": "https://aiimsguwahati.in/viewfile.aspx?fname=0d91de7e.pdf&ftype=pdf&rdoctype=cms",
+   "noticePdf": true,
+   "org": "AIIMS Guwahati",
+   "posts": 15,
+   "quals": [
+    "med"
+   ],
+   "ref": "",
+   "state": "Assam",
+   "subjects": [
+    "Nursing & Medicine"
+   ],
+   "title": "Junior Resident (Non-Academic), 15 posts (walk-in 15 Dec 2026)",
+   "type": "Central Govt",
+   "id": "aiimsg-jr-nonacad-15-dec-2026"
   },
   {
    "added": "2026-11-22T07:00:03Z",
@@ -5353,6 +5377,31 @@
    "id": "inst-jrf-anrf-neuromod-14-10-2026"
   },
   {
+   "added": "2026-12-09T11:05:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2027-01-04",
+   "notes": "M.Sc. Chemistry with 55% and valid CSIR/UGC NET (LS) or GATE; age up to 28 as on 4 Jan 2027. Rs 37,000 + HRA; email a single PDF application to kamal@inst.ac.in.",
+   "notice": "https://inst.ac.in/userpics/1714_1796276864.pdf",
+   "noticePdf": true,
+   "org": "Institute of Nano Science and Technology (INST), Mohali",
+   "posts": 1,
+   "quals": [
+    "pg",
+    "res"
+   ],
+   "ref": "14(15)/2026-INST",
+   "state": "Punjab",
+   "subjects": [
+    "Chemistry"
+   ],
+   "title": "Junior Research Fellow, BRNS project on biomass-assisted hydrogen and chemical production",
+   "type": "Central Govt",
+   "verified": true,
+   "id": "inst-jrf-brns-biomass-h2-2027"
+  },
+  {
    "added": "2026-12-05T13:55:00+05:30",
    "apply": "",
    "field": "Teaching & Research",
@@ -5409,6 +5458,26 @@
    "title": "Junior Research Fellow, DST-funded project (walk-in 1 Dec 2026)",
    "type": "Central Govt",
    "id": "inst-jrf-dst-dec-2026"
+  },
+  {
+   "added": "2026-12-09T11:05:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-14",
+   "notes": "Advert posted 8 Dec 2026; full eligibility and application details are in the Project JRF/SRF tab of the INST careers page.",
+   "notice": "https://inst.ac.in/1724-advertisement-for-position-of-project-research-scientist-i-non-medical-under-the-icmr-funded-project-at-institute-of-nano-science-and-technology",
+   "org": "Institute of Nano Science and Technology (INST), Mohali",
+   "posts": null,
+   "quals": [
+    "pg"
+   ],
+   "ref": "",
+   "state": "Punjab",
+   "title": "Project Research Scientist-I (Non-Medical), ICMR-funded project",
+   "type": "Central Govt",
+   "verified": true,
+   "id": "inst-prs1-icmr-dec-2026"
   },
   {
    "added": "2026-11-25T06:30:00Z",
