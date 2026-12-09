@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T02:47:30+05:30",
+ "updated": "2026-12-10T03:47:38+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -10356,6 +10356,36 @@
    "title": "Administrative Officer",
    "type": "Private",
    "id": "tocklai-admin-officer-2026"
+  },
+  {
+   "added": "2026-12-10T03:55:00+05:30",
+   "apply": "",
+   "field": "Admin & Clerical",
+   "lastDate": "2027-01-10",
+   "lastIST": "23:30",
+   "lastTime": "11:30 PM IST",
+   "notes": "Online applications only through the university's SAMARTH portal, open from 10 Dec 2026, 11:00 AM; fee Rs 1,000 (UR). One post each; age limits differ by post. From news reports; confirm on the official notice.",
+   "notice": "https://tripurauniv.ac.in/site//images/contentpdf/1796823391_employment_notification_for_non_teaching_positions_of_tripura_university.pdf",
+   "noticePdf": true,
+   "org": "Tripura University (Central University)",
+   "posts": 4,
+   "quals": [
+    "10",
+    "grad",
+    "eng",
+    "pg"
+   ],
+   "ref": "F.TU/REG/ADVT/NT/2026/2",
+   "state": "Tripura",
+   "subjects": [
+    "Commerce & Accounts",
+    "Civil Engineering",
+    "Arts & Humanities",
+    "Any"
+   ],
+   "title": "Finance Officer, Assistant Engineer (Civil), Hindi Translation Officer, Security Inspector",
+   "type": "Central Govt",
+   "id": "tripura-univ-nonteaching-nt2-2026"
   },
   {
    "added": "2026-12-02T14:58:00+05:30",
