@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T11:51:40+05:30",
+ "updated": "2026-12-09T12:52:15+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -332,6 +332,66 @@
    "title": "Teacher (Philosophy), leave vacancy",
    "type": "Private",
    "id": "ajb-teacher-philosophy-dec-2026"
+  },
+  {
+   "added": "2026-12-09T12:55:00+05:30",
+   "apply": "",
+   "field": "Health",
+   "lab": false,
+   "lastDate": "2026-12-22",
+   "lastIST": "10:00",
+   "lastTime": "Walk-in 22 Dec 2026, from 10:00 AM IST",
+   "notes": "ICMR-linked project; PTS-III needs a graduate degree in Statistics/Social Science with 3 years' experience or a PG degree (Rs 28,000 + 10% HRA); CHW needs 12th Science plus MLT/DMLT/ITI and 5 years' experience (Rs 12,000). Age up to 35. From news reports; confirm on the official notice.",
+   "notice": "https://amch-dibrugarh.assam.gov.in/sites/default/files/public_utility/Enable%202.pdf",
+   "noticePdf": true,
+   "org": "Assam Medical College, Dibrugarh (Department of Community Medicine)",
+   "posts": 4,
+   "quals": [
+    "12",
+    "dip",
+    "iti",
+    "grad",
+    "pg"
+   ],
+   "ref": "2026/AMC/14826",
+   "state": "Assam",
+   "subjects": [
+    "Statistics",
+    "Social Sciences",
+    "Medical Lab Technology"
+   ],
+   "title": "Project Technical Support-III (2) & Community Health Worker (2), ENABLE-2 project (walk-in 22 Dec)",
+   "type": "State Govt",
+   "id": "amc-enable2-pts3-chw-2026"
+  },
+  {
+   "added": "2026-12-09T12:55:00+05:30",
+   "apply": "",
+   "field": "Health",
+   "lastDate": "2026-12-16",
+   "lastIST": "11:00",
+   "lastTime": "Walk-in 16 Dec 2026, reporting 11:00 AM IST",
+   "notes": "Walk-in at the Office of the Principal, AMCH Dibrugarh; temporary engagement to 5 Apr 2027. Pay Rs 15,647–26,400 per month; Staff Nurse needs B.Sc Nursing/GNM, Radiology Technician a radiology diploma with CT experience, Driver an HMV licence. From news reports; confirm on the official notice.",
+   "notice": "https://amch-dibrugarh.assam.gov.in/sites/default/files/public_utility/Mobile%20Stroke%20Unit.pdf",
+   "noticePdf": true,
+   "org": "Assam Medical College & Hospital, Dibrugarh",
+   "posts": 13,
+   "quals": [
+    "iti",
+    "dip",
+    "grad",
+    "pg"
+   ],
+   "ref": "2026/AMC/14881",
+   "state": "Assam",
+   "subjects": [
+    "Nursing & Medicine",
+    "Social Sciences",
+    "Any"
+   ],
+   "title": "Research Assistant/Project Officer (1), Staff Nurse (4), Radiology Technician (4) & Driver (4), Mobile Stroke Unit (walk-in 16 Dec)",
+   "type": "State Govt",
+   "id": "amch-msu-walkin-13-dec-2026"
   },
   {
    "added": "2026-12-04T11:05:00+05:30",
@@ -1294,6 +1354,60 @@
    "title": "Assistant Professor (History 1) and Junior Assistant (1)",
    "type": "State Govt",
    "id": "bkm-bongaigaon-ap-ja-2026"
+  },
+  {
+   "added": "2026-12-09T12:55:00+05:30",
+   "apply": "https://www.bankofbaroda.bank.in/Career.htm",
+   "field": "Banking",
+   "lastDate": "2026-12-28",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "AI Engineer (MMG/S-II) needs BE/BTech/ME/MTech in CS/IT/AI/Data Science or MCA with 3 years' experience; Company Secretariat posts need ACS. Fee Rs 850 (Rs 175 for SC/ST/PwD/ESM/Women); apply online 8–28 Dec 2026. From news reports; confirm on the official notice.",
+   "notice": "https://www.bankofbaroda.bank.in/Career.htm",
+   "noticePdf": false,
+   "org": "Bank of Baroda",
+   "posts": 105,
+   "quals": [
+    "eng",
+    "pg"
+   ],
+   "ref": "BOB/HRM/REC/ADVT/2026/22",
+   "state": "All India",
+   "subjects": [
+    "Computer Science",
+    "Commerce & Accounts"
+   ],
+   "title": "Manager – AI Engineer (103) and Officer/Manager, Company Secretariat (2)",
+   "type": "PSU",
+   "id": "bob-ai-engineer-cs-105-advt22-2026"
+  },
+  {
+   "added": "2026-12-09T12:55:00+05:30",
+   "apply": "https://www.bankofbaroda.bank.in/Career.htm",
+   "field": "Banking",
+   "lastDate": "2026-12-28",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Contract posts for 5 years with 2–12 years' experience depending on role. Fee Rs 850 (Rs 175 for SC/ST/PwD/ESM/Women); apply online 8–28 Dec 2026. From news reports; confirm on the official notice.",
+   "notice": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-12/Detailed-Advertisement-07-25.pdf",
+   "noticePdf": true,
+   "org": "Bank of Baroda",
+   "posts": 138,
+   "quals": [
+    "grad",
+    "eng",
+    "pg"
+   ],
+   "ref": "BOB/HRM/REC/ADVT/2026/21",
+   "state": "All India",
+   "subjects": [
+    "Computer Science",
+    "Any",
+    "Management"
+   ],
+   "title": "Deputy Manager, AVP & Deputy VP (digital, IT, cybersecurity, AI) on contract, 27 roles",
+   "type": "PSU",
+   "id": "bob-digital-it-138-advt21-2026"
   },
   {
    "added": "2026-11-22T15:30:00Z",
