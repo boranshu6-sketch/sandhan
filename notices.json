@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T00:50:50+05:30",
+ "updated": "2026-12-10T01:48:29+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -9763,6 +9763,34 @@
    "title": "Regional Climate Expert (Karbi Anglong)",
    "type": "Private",
    "id": "sesta-climate-expert-2026"
+  },
+  {
+   "added": "2026-12-10T02:10:00+05:30",
+   "apply": "https://sesta.org/careers",
+   "field": "Engineering & Technical",
+   "lastDate": "2026-12-12",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Executive needs B.Tech (CS/IT) or MSc/MCA/PG in Economics or Statistics (Rs 5.4 lakh a year); Apprentice needs BE (CS), BCA, BSc IT, or BA Economics/BA with analytics certification with 50% marks (Rs 2.4 lakh a year). Apply online on the SESTA careers page. From news reports; confirm on the official notice.",
+   "notice": "https://sesta.org/careers",
+   "noticePdf": false,
+   "org": "Seven Sisters Development Assistance (SESTA), Guwahati",
+   "posts": 2,
+   "quals": [
+    "grad",
+    "eng",
+    "pg"
+   ],
+   "ref": "",
+   "state": "Assam",
+   "subjects": [
+    "Computer Science",
+    "Economics",
+    "Statistics"
+   ],
+   "title": "Executive (1) & Apprentice (1), IT, MIS & MEL",
+   "type": "Private",
+   "id": "sesta-it-mis-mel-exec-apprentice-2026"
   },
   {
    "added": "2026-12-03T05:55:00+05:30",
