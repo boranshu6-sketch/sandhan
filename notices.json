@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T06:47:34+05:30",
+ "updated": "2026-12-10T07:52:37+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -1196,6 +1196,30 @@
    "title": "Technician-C (Biochemistry), project",
    "type": "Central Govt",
    "id": "bbci-technician-c-biochem-adv62-2026"
+  },
+  {
+   "added": "2026-12-10T08:05:00+05:30",
+   "apply": "https://bel-india.in/job-notifications/",
+   "field": "Engineering & Technical",
+   "lastDate": "2026-12-29",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "BE/BTech in Electronics/Telecom/ECE with 55% (pass class for SC/ST/PwBD) and 1 year post-qualification experience; maximum age 28 (UR) as on 1 Dec 2026. Fee Rs 472 for GEN/OBC/EWS; pay Rs 30,000–1,20,000, 5-year tenure. From news reports; confirm on the official notice.",
+   "notice": "https://bel-india.in/wp-content/uploads/2026/12/CS-FTE-Web-Advt-Final.pdf",
+   "noticePdf": true,
+   "org": "Bharat Electronics Limited (BEL), Military Communication SBU, Bengaluru",
+   "posts": 33,
+   "quals": [
+    "eng"
+   ],
+   "ref": "383/HR/MIL.COM.&NWCS",
+   "state": "All India",
+   "subjects": [
+    "Electrical & Electronics"
+   ],
+   "title": "Senior Assistant Engineer (E-I, fixed tenure), Electronics & Communication",
+   "type": "PSU",
+   "id": "bel-milcom-sae-383-2026"
   },
   {
    "added": "2026-12-03T03:55:00+05:30",
@@ -3357,6 +3381,30 @@
    "id": "embo-postdoc-jan-2027"
   },
   {
+   "added": "2026-12-10T08:05:00+05:30",
+   "apply": "",
+   "field": "Health",
+   "lastDate": "2027-02-01",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Only for MBBS candidates listed on UPSC's Pratibha Setu from CMSE-2025; maximum age 35 as on 1 Aug 2025; no fee. Application by Speed Post to Joint Director (Recruitment), ESIC, Panchdeep Bhawan, New Delhi; last date 8 Feb 2027 for North-East states. From news reports; confirm on the official notice.",
+   "notice": "https://esic.gov.in/attachments/recruitmentfile/Advertisement_for_Recruitment_of_Insurance_Medical_Officers_Grade_II_IMO_Gr_II_in_ESI_Corporation_quot_and_quot_Details_of_candidates_of_Combined_Medical_Services_Examination_2025_on_the_PRATIBHA_Setu_portal_of_UPSC_1796709134.pdf",
+   "noticePdf": true,
+   "org": "Employees' State Insurance Corporation (ESIC)",
+   "posts": 871,
+   "quals": [
+    "med"
+   ],
+   "ref": "",
+   "state": "All India",
+   "subjects": [
+    "Nursing & Medicine"
+   ],
+   "title": "Insurance Medical Officer Grade-II (from UPSC CMSE-2025 Pratibha Setu list)",
+   "type": "Central Govt",
+   "id": "esic-imo-gr2-cmse2025"
+  },
+  {
    "added": "2026-11-26T19:10:00+05:30",
    "apply": "",
    "field": "Health",
@@ -3729,6 +3777,31 @@
    "title": "Chief Accounts Officer (contract, walk-in 8 Dec 2026)",
    "type": "State Govt",
    "id": "gmdwsb-cao-walkin-2026"
+  },
+  {
+   "added": "2026-12-10T08:05:00+05:30",
+   "apply": "https://gmdwsb.assam.gov.in",
+   "field": "Other",
+   "lastDate": "2026-12-18",
+   "lastIST": "18:00",
+   "lastTime": "6:00 PM IST",
+   "notes": "HS pass plus a diploma or certificate course and 3 years' relevant experience; maximum age 45 as on 1 Jan 2026. Rs 20,000 per month plus incentives; apply online via the link on the GMDWSB website. From news reports; confirm on the official notice.",
+   "notice": "https://gmdwsb.assam.gov.in/sites/default/files/public_utility/Detailed%20Advertisement.pdf",
+   "noticePdf": true,
+   "org": "Guwahati Metropolitan Drinking Water & Sewerage Board (GMDWSB)",
+   "posts": 3,
+   "quals": [
+    "12",
+    "dip"
+   ],
+   "ref": "",
+   "state": "Assam",
+   "subjects": [
+    "Any"
+   ],
+   "title": "IEC Assistant (contract)",
+   "type": "State Govt",
+   "id": "gmdwsb-iec-assistant-2026"
   },
   {
    "added": "2026-12-04T04:00:00+05:30",
@@ -7122,6 +7195,34 @@
    "title": "Principal Library and Information Officer (on deputation)",
    "type": "Central Govt",
    "id": "national-library-plio-deputation-2027"
+  },
+  {
+   "added": "2026-12-10T08:05:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lastDate": "2026-12-24",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Offline application with three sets of testimonials to the Principal/Secretary, Nazira College, Nazira, Sivasagar 785685, with a DD of Rs 1,500 (Assistant Professor) or Rs 500 (Junior Assistant). Junior Assistant needs graduation, a 6-month computer course and PRC. From news reports; confirm on the official notice.",
+   "notice": "https://naziracollege.in",
+   "noticePdf": false,
+   "org": "Nazira College, Nazira, Sivasagar",
+   "posts": 11,
+   "quals": [
+    "grad",
+    "pg"
+   ],
+   "ref": "",
+   "state": "Assam",
+   "subjects": [
+    "Education",
+    "Social Sciences",
+    "Economics",
+    "Arts & Humanities"
+   ],
+   "title": "Assistant Professor (10: Education, Political Science, Economics, Sociology, Assamese, English) & Junior Assistant (1)",
+   "type": "State Govt",
+   "id": "nazira-college-ap-ja-2026"
   },
   {
    "added": "2026-12-03T10:58:00+05:30",
