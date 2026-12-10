@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T15:52:42+05:30",
+ "updated": "2026-12-10T16:53:31+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -2405,6 +2405,45 @@
    "id": "csir-clri-project-12-2026"
   },
   {
+   "added": "2026-12-10T17:20:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-22",
+   "lastIST": "09:30",
+   "lastTime": "Walk-in 21 Dec (PA-II) and 22 Dec (others), reporting 9:30–11:30 AM IST",
+   "notes": "Walk-in at CSIR-CMERI, M.G. Avenue, Durgapur; pay Rs 20,000 (PA-II) to Rs 42,000 (SRF); age limit 35 (JRF 28, SRF 32) with usual relaxations. From news reports; confirm on the official notice.",
+   "notice": "https://cmeri.res.in/sites/default/files/vacancy/Walk-In-Interview-Advertisement-PRCT062026.pdf",
+   "noticePdf": true,
+   "org": "CSIR-Central Mechanical Engineering Research Institute (CMERI), Durgapur",
+   "posts": 19,
+   "quals": [
+    "dip",
+    "grad",
+    "eng",
+    "pg",
+    "res"
+   ],
+   "ref": "PRCT/06/2026",
+   "state": "West Bengal",
+   "subjects": [
+    "Mechanical Engineering",
+    "Chemistry",
+    "Physics",
+    "Mathematics",
+    "Life Sciences",
+    "Biotechnology",
+    "Environmental Science",
+    "Computer Science",
+    "Electrical & Electronics",
+    "Chemical Engineering",
+    "Agriculture"
+   ],
+   "title": "Project Assistant-II, Project Associate-I/II and Project JRF/SRF (19 posts, walk-in 21–22 Dec)",
+   "type": "Central Govt",
+   "id": "csir-cmeri-prct06-walkin-2026"
+  },
+  {
    "added": "2026-12-04T17:05:00+05:30",
    "apply": "",
    "field": "Defence & Police",
@@ -2895,6 +2934,38 @@
    "title": "Administrative Officer and Revenue Sheristadar",
    "type": "State Govt",
    "id": "dc-hojai-2026"
+  },
+  {
+   "added": "2026-12-10T17:20:00+05:30",
+   "apply": "",
+   "field": "Other",
+   "lastDate": "2026-12-24",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Offline applications by post or hand to the District Child Protection Officer, DCPU Sribhumi, Azad Sagar Road; pay Rs 7,944 to Rs 23,170 per month; 11-month contract. From news reports; confirm on the official notice.",
+   "notice": "https://scps.assam.gov.in/",
+   "noticePdf": false,
+   "org": "District Child Protection Unit (DCPU), Sribhumi, under Assam State Child Protection Society",
+   "posts": 16,
+   "quals": [
+    "8",
+    "12",
+    "dip",
+    "grad",
+    "pg"
+   ],
+   "ref": "SCPS(R)44/2026-27/28",
+   "state": "Assam",
+   "subjects": [
+    "Any",
+    "Commerce & Accounts",
+    "Statistics",
+    "Social Sciences",
+    "Nursing & Medicine"
+   ],
+   "title": "Accountant, Social Worker, Data Analyst, Counsellor, Assistant cum DEO, Outreach Worker, SAA Manager, Nurse, Ayah & Chowkidar (16 posts, contractual)",
+   "type": "State Govt",
+   "id": "dcpu-sribhumi-16-posts-2026"
   },
   {
    "added": "2026-11-22T21:53:15+05:30",
@@ -9820,18 +9891,18 @@
    "added": "2026-11-28T03:55:00+05:30",
    "apply": "",
    "field": "Engineering & Technical",
-   "lastDate": "2026-12-02",
+   "lastDate": "2027-01-16",
    "lastIST": "",
    "lastTime": "",
-   "notes": "Open to SAG/NFSAG/SG level IRSE officers aged up to 57; apply online via the RITES Career section and send the signed form through proper channel with APARs and vigilance clearance. From news reports; confirm on the official notice.",
-   "notice": "https://www.rites.com/",
-   "noticePdf": false,
+   "notes": "Open to SAG/NFSAG/SG level IRSE officers aged up to 57; last date extended to 16 Jan 2027 by notice of 2 Dec 2026. Apply online via the RITES Career section and send the signed form through proper channel. From news reports; confirm on the official notice.",
+   "notice": "https://rites.com/Upload/Career/VC_No_2426_pdf-2026-Dec-02-15-7-41.pdf",
+   "noticePdf": true,
    "org": "RITES Limited",
    "posts": 1,
    "quals": [
     "eng"
    ],
-   "ref": "",
+   "ref": "24/26 (D)",
    "state": "Assam",
    "subjects": [
     "Civil Engineering"
