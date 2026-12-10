@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T05:52:50+05:30",
+ "updated": "2026-12-10T06:47:34+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -286,6 +286,34 @@
    "title": "Project Research Scientist-I (Non-Medical)",
    "type": "Central Govt",
    "id": "aiimsg-prs1-2026"
+  },
+  {
+   "added": "2026-12-10T07:05:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-15",
+   "lastIST": "09:30",
+   "lastTime": "Walk-in 15 Dec 2026, 10:00 AM IST (form by 9:30 AM)",
+   "notes": "Walk-in on 15 Dec 2026 at the Dean (Research) cell, AIISH; virtual-interview applications by email by 14 Dec, 4 PM. JRF needs M.Sc (Audiology) with 55% (Rs 37,000 + HRA); maximum age 40; fee Rs 140 (Rs 60 SC/ST, women and PwBD exempt). From news reports; confirm on the official notice.",
+   "notice": "https://aiishmysore.in/storage/files/advt-25.pdf",
+   "noticePdf": true,
+   "org": "All India Institute of Speech and Hearing (AIISH), Mysuru",
+   "posts": 5,
+   "quals": [
+    "dip",
+    "grad",
+    "pg",
+    "res"
+   ],
+   "ref": "Advt. No. 25/2026",
+   "state": "Karnataka",
+   "subjects": [
+    "Nursing & Medicine"
+   ],
+   "title": "Junior Research Fellow (2), Research Officer (Audiologist), Project Associate-I & Speech and Hearing Assistant/Technician, walk-in",
+   "type": "Central Govt",
+   "id": "aiish-jrf-pa1-advt25-2026"
   },
   {
    "added": "2026-11-23T22:45:00+05:30",
@@ -2137,6 +2165,35 @@
    "title": "Specialist Medical Officer (contract), walk-in 15 Dec 2026",
    "type": "Central Govt",
    "id": "crpf-smo-walkin-dec-2026"
+  },
+  {
+   "added": "2026-12-10T07:05:00+05:30",
+   "apply": "",
+   "field": "Agriculture",
+   "lab": true,
+   "lastDate": "2026-12-21",
+   "lastIST": "09:30",
+   "lastTime": "Walk-in 21 Dec 2026, reporting 9:30 AM IST",
+   "notes": "Walk-in only on 21 Dec 2026 at ISTR, Kodathi, Bengaluru. JRF (PPF09009MNC) needs M.Sc in Life Sciences with 60% (Rs 31,000 + HRA with NET/GATE); other posts need B.Sc in Life Sciences or PG Diploma in Sericulture; age limit 30-35 by post. From news reports; confirm on the official notice.",
+   "notice": "https://csb.gov.in/sites/default/files/2026-12/Advertisement%20of%20JRF.pdf",
+   "noticePdf": true,
+   "org": "Central Silk Board – Institute for Silkworm Seed Technology Research (ISTR), Bengaluru",
+   "posts": 4,
+   "quals": [
+    "grad",
+    "pg",
+    "res"
+   ],
+   "ref": "CSB/NSSO/ISTR/JRF/SA-ADVT/2026-27",
+   "state": "Karnataka",
+   "subjects": [
+    "Life Sciences",
+    "Zoology",
+    "Agriculture"
+   ],
+   "title": "Junior Research Fellow (2), Project Assistant & Sericulture Assistant, walk-in",
+   "type": "Central Govt",
+   "id": "csb-istr-jrf-pa-sa-walkin-2026"
   },
   {
    "added": "2026-11-22T18:40:00Z",
