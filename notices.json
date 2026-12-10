@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T10:52:12+05:30",
+ "updated": "2026-12-10T11:52:13+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -5744,6 +5744,43 @@
    "id": "iith-pa-2026"
   },
   {
+   "added": "2026-12-10T12:05:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "kind": [
+    "phd"
+   ],
+   "lab": true,
+   "lastDate": "2027-01-15",
+   "lastIST": "",
+   "lastTime": "Rolling; next cut-off 15 Jan 2027",
+   "notes": "PG in basic sciences, engineering, pharmacy or technology with 60% (55% reserved); NET/GATE/GPAT desirable; age up to 32 on 1 Jan 2027; Rs 37,000 + HRA. Applications through a Google form linked in the notice, reviewed on a rolling basis. From news reports; confirm on the official notice.",
+   "notice": "https://iiitbhopal.ac.in/Media/Notice/N26120003/61210.pdf",
+   "noticePdf": true,
+   "org": "IIT Indore (hub) and IIIT Bhopal (spoke)",
+   "posts": 4,
+   "quals": [
+    "pg",
+    "res"
+   ],
+   "ref": "",
+   "state": "Madhya Pradesh",
+   "subjects": [
+    "Physics",
+    "Chemistry",
+    "Mathematics",
+    "Life Sciences",
+    "Pharmacy",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electrical & Electronics",
+    "Computer Science"
+   ],
+   "title": "Junior Research Fellow (4), ANRF PAIR project SAKSHAM",
+   "type": "Central Govt",
+   "id": "iiti-iiitb-jrf-saksham-pair-2026"
+  },
+  {
    "added": "2026-12-05T13:55:00+05:30",
    "apply": "https://forms.gle/J1CNCkRw6hSQjRkV7",
    "field": "Teaching & Research",
@@ -7050,6 +7087,33 @@
    "type": "International",
    "verified": true,
    "id": "mpic-phd-postdoc-aimodel-2026"
+  },
+  {
+   "added": "2026-12-10T12:05:00+05:30",
+   "apply": "https://www.mponline.gov.in/portal/",
+   "field": "Engineering & Technical",
+   "lastDate": "2027-01-03",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "News reports give 36 posts in total (post-wise figures differ); one-year contract. Online via MP Online from 4 Dec 2026, fee Rs 250, interview around 20 Jan 2027. From news reports; confirm on the official notice.",
+   "notice": "https://www.mprdc.gov.in",
+   "noticePdf": false,
+   "org": "M.P. Road Development Corporation Ltd. (MPRDC), Bhopal",
+   "posts": null,
+   "quals": [
+    "eng",
+    "grad"
+   ],
+   "ref": "MPRDC/HR/377/26",
+   "state": "Madhya Pradesh",
+   "subjects": [
+    "Civil Engineering",
+    "Electrical & Electronics",
+    "Computer Science"
+   ],
+   "title": "Assistant General Manager (Tech./Electrical), Manager (Technical/Electrical) & Computer Technician (contract)",
+   "type": "State Govt",
+   "id": "mprdc-agm-manager-377-2026"
   },
   {
    "added": "2026-11-22T04:01:04Z",
