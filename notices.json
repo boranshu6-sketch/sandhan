@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T23:48:24+05:30",
+ "updated": "2026-12-11T00:46:56+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -3310,6 +3310,38 @@
    "type": "Central Govt",
    "verified": true,
    "id": "dos-deputation-groupab-2026"
+  },
+  {
+   "added": "2026-12-11T00:55:00+05:30",
+   "apply": "",
+   "field": "Engineering & Technical",
+   "lab": true,
+   "lastDate": "2026-12-31",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Deputation (including short-term contract) open only to regular Central/State Govt, PSU and autonomous-body employees; offline through proper channel to the Administrative Officer, DPCC, Shastri Park, Delhi. Rolling advertisement with cut-off dates 31 Dec 2026, 15 Jan 2027 and 31 Jan 2027; includes 5 Senior Lab Assistant and 4 Scientific Assistant posts. From news reports; confirm on the official notice.",
+   "notice": "https://dpcc.delhigovt.nic.in/",
+   "noticePdf": false,
+   "org": "Delhi Pollution Control Committee (DPCC), Govt of NCT of Delhi",
+   "posts": 60,
+   "quals": [
+    "grad",
+    "eng",
+    "pg"
+   ],
+   "ref": "DPCC/(3)(2)(46)/Admn-19/6197",
+   "state": "Delhi",
+   "subjects": [
+    "Environmental Science",
+    "Civil Engineering",
+    "Chemical Engineering",
+    "Chemistry",
+    "Law",
+    "Computer Science"
+   ],
+   "title": "Environmental Engineers, Scientists, Scientific Assistant, Senior Lab Assistant, Legal & System Analyst posts (deputation)",
+   "type": "State Govt",
+   "id": "dpcc-deputation-60-2026"
   },
   {
    "added": "2026-12-09T16:05:00+05:30",
