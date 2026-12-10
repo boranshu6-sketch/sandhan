@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T21:47:49+05:30",
+ "updated": "2026-12-10T22:53:15+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -811,9 +811,9 @@
    "lastIST": "16:00",
    "lastTime": "4:00 PM IST",
    "link": "https://aau.ac.in",
-   "notes": "Contractual posts; apply online on the AAU recruitment portal by 4 PM on the last date. Compiled from news listings, so confirm on the official notice.",
-   "notice": "https://www.aau.ac.in",
-   "noticePdf": false,
+   "notes": "Posts: Deputy Project Director 7, Accountant cum Clerk 4, Computer Programmer 9, Block Technology Manager 33, Assistant Technology Manager 257. Fee Rs 250 (reserved Rs 125; BPL/PwD nil); apply online by 4 PM on 11 Dec 2026. From news reports; confirm on the official notice.",
+   "notice": "https://cdms.aau.ac.in/data/recruitment/AAU-CSS-ATMA-Advt-05-2026.pdf",
+   "noticePdf": true,
    "org": "Directorate of Agriculture, Assam (via Assam Agricultural University)",
    "posts": 310,
    "quals": [
@@ -825,7 +825,7 @@
    "subjects": [
     "Agriculture"
    ],
-   "title": "Non-teaching posts under CSS-ATMA (contractual)",
+   "title": "Deputy Project Director, Block/Assistant Technology Manager & other posts under CSS-ATMA (contractual)",
    "type": "State Govt",
    "id": "assam-agri-atma-2026"
   },
