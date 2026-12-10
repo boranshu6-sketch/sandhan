@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T14:51:33+05:30",
+ "updated": "2026-12-10T15:52:42+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -955,6 +955,32 @@
    "id": "aus-casual-mts-pharma-dec-2026"
   },
   {
+   "added": "2026-12-10T10:40:00Z",
+   "apply": "https://aus.ac.in/wp-content/uploads/2018/05/Application-form-for-Guest-Faculty.pdf",
+   "field": "Teaching & Research",
+   "lastDate": "2026-12-21",
+   "lastIST": "12:00",
+   "lastTime": "Walk-in reporting 10:00 AM to 12:00 PM IST",
+   "notes": "Walk-in interview on 21 Dec 2026 at the Department of Life Science & Bioinformatics, Diphu Campus; Master's with 55% plus NET/SLET/SET or PhD. Pay Rs 1,500 per lecture, up to Rs 50,000 a month. From news reports; confirm on the official notice.",
+   "notice": "https://www.aus.ac.in/wp-content/uploads/2026/12/Guest-Faculty-Deptt-of-Life-Science-Bioinformatics-AUDC-1.pdf",
+   "noticePdf": true,
+   "org": "Assam University, Diphu Campus",
+   "posts": 1,
+   "quals": [
+    "pg",
+    "phd"
+   ],
+   "ref": "",
+   "state": "Assam",
+   "subjects": [
+    "Life Sciences",
+    "Biotechnology"
+   ],
+   "title": "Guest Faculty, Life Sciences & Bioinformatics (walk-in)",
+   "type": "Central Govt",
+   "id": "aus-diphu-gf-lifesci-bioinfo-2026"
+  },
+  {
    "added": "2026-11-25T10:05:00+05:30",
    "apply": "",
    "field": "Teaching & Research",
@@ -1629,6 +1655,33 @@
    "title": "Associate Professor (Physics 5, Chemistry 4, Mathematics 3)",
    "type": "State Govt",
    "id": "bpsc-assoc-prof-pcm-23-2026"
+  },
+  {
+   "added": "2026-12-10T10:40:00Z",
+   "apply": "https://bpsc.bihar.gov.in",
+   "field": "Engineering & Technical",
+   "lab": true,
+   "lastDate": "2027-01-14",
+   "lastIST": null,
+   "lastTime": "",
+   "notes": "Online applications 15 Dec 2026 to 14 Jan 2027 (fee by 13 Jan); degree in Chemistry, Physics, Mathematics or Forensic Science; age 21-37 as on 1 Aug 2026, Pay Level 8. From news reports; confirm on the official notice.",
+   "notice": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Advertisement-222026-Assistant-Govt.-Sandigdha-lekhya-Parikshak_BPSC-20261127-5vos9t.pdf",
+   "noticePdf": true,
+   "org": "Bihar Public Service Commission",
+   "posts": 6,
+   "quals": [
+    "grad"
+   ],
+   "ref": "Advt. 22/2026",
+   "state": "Bihar",
+   "subjects": [
+    "Chemistry",
+    "Physics",
+    "Mathematics"
+   ],
+   "title": "Assistant Government Examiner of Questioned Documents (Sandigdha Lekhya Parikshak)",
+   "type": "State Govt",
+   "id": "bpsc-asst-qd-examiner-22-2026"
   },
   {
    "added": "2026-12-09T13:55:00+05:30",
