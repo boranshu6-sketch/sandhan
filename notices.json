@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T22:53:15+05:30",
+ "updated": "2026-12-10T23:48:24+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -10175,6 +10175,64 @@
    "title": "Junior Engineer (Civil, Mechanical, Electrical) Combined Recruitment 2026",
    "type": "State Govt",
    "id": "rssb-je-combined-1909-2026"
+  },
+  {
+   "added": "2026-12-10T23:58:00+05:30",
+   "apply": "https://www.academictransfer.com/en/jobs/366105/phd-position-in-responsible-ai/apply/",
+   "country": "Netherlands",
+   "field": "Teaching & Research",
+   "kind": [
+    "phd"
+   ],
+   "lastDate": "2027-01-15",
+   "lastIST": "04:29",
+   "lastTime": "4:29 AM IST, 15 Jan (14 Jan 23:59 Amsterdam time)",
+   "notes": "Master's (completed or near completion) in AI, computer science, HCI, computational cognitive science, information systems or a related field, with strong Python, statistics and machine learning. Fully funded 4-year post, salary EUR 3,204-4,051 per month.",
+   "notice": "https://www.academictransfer.com/en/jobs/366105/phd-position-in-responsible-ai/",
+   "noticePdf": false,
+   "org": "University of Groningen, Faculty of Science and Engineering (Artificial Intelligence Department)",
+   "posts": 1,
+   "quals": [
+    "pg"
+   ],
+   "ref": "V26.2649-EN",
+   "state": "International",
+   "subjects": [
+    "Computer Science"
+   ],
+   "title": "PhD Position in Responsible AI (4 years), Multi-Agent Systems Group",
+   "type": "International",
+   "id": "rug-phd-responsible-ai-2027"
+  },
+  {
+   "added": "2026-12-10T23:58:00+05:30",
+   "apply": "https://www.academictransfer.com/en/jobs/366006/phd-position-in-sticky-under-flow/apply/",
+   "country": "Netherlands",
+   "field": "Teaching & Research",
+   "kind": [
+    "phd"
+   ],
+   "lab": true,
+   "lastDate": "2027-01-12",
+   "lastIST": "04:29",
+   "lastTime": "4:29 AM IST, 12 Jan (11 Jan 23:59 Amsterdam time)",
+   "notes": "Needs an MSc in chemistry or equivalent with experience in synthesis, polymer chemistry, materials fabrication, robotics or biomedical engineering; MSCA mobility rule applies (no more than 12 months in the Netherlands in the last 36). Salary EUR 3,204-4,051 per month; funded by Horizon Europe MSCA COFUND (Grant 101339025).",
+   "notice": "https://www.academictransfer.com/en/jobs/366006/phd-position-in-sticky-under-flow/",
+   "noticePdf": false,
+   "org": "University of Groningen, Faculty of Science and Engineering (Stratingh Institute)",
+   "posts": null,
+   "quals": [
+    "pg"
+   ],
+   "ref": "V26.2670-EN",
+   "state": "International",
+   "subjects": [
+    "Chemistry",
+    "Materials Science"
+   ],
+   "title": "PhD Position: Sticky under Flow (materials chemistry for vascular stents), HTRIC-NEXTGEN MSCA COFUND",
+   "type": "International",
+   "id": "rug-phd-sticky-under-flow-2027"
   },
   {
    "added": "2026-11-22T03:00:02Z",
