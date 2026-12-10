@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T08:53:11+05:30",
+ "updated": "2026-12-10T09:47:10+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -520,6 +520,40 @@
    "title": "Assistant Manager (Business Development) (1) & Deputy Engineer (Tech.-Sales & Marketing) (1)",
    "type": "PSU",
    "id": "andrew-yule-am-bd-dy-engr-2026"
+  },
+  {
+   "added": "2026-12-10T10:05:00+05:30",
+   "apply": "",
+   "field": "Health",
+   "lab": false,
+   "lastDate": "2026-12-30",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Offline application in the prescribed form must be received by 30 Dec 2026; online interview on 7 Jan 2027. Pay Rs 67,000 (PRS-II, PRS-I), Rs 28,000 (PTS-III) and Rs 18,000 (PTS-I) plus 10% HRA. From news reports; confirm on the official notice.",
+   "notice": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-896-Advertisement_TAFinal.pdf",
+   "noticePdf": true,
+   "org": "Andaman & Nicobar Islands Institute of Medical Sciences (ANIIMS), Sri Vijaya Puram",
+   "posts": 4,
+   "quals": [
+    "10",
+    "dip",
+    "grad",
+    "eng",
+    "med",
+    "pg"
+   ],
+   "ref": "1-505/ANIIMS/PSM/ICMR/Tarang-AI/2026",
+   "state": "Andaman and Nicobar Islands",
+   "subjects": [
+    "Computer Science",
+    "Nursing & Medicine",
+    "Statistics",
+    "Life Sciences",
+    "Medical Lab Technology"
+   ],
+   "title": "Project Research Scientist-II (Non-Medical), Project Research Scientist-I (Medical), Project Technical Support-III and Project Technical Support-I, ICMR TARANG-AI project",
+   "type": "State Govt",
+   "id": "aniims-tarang-ai-prs-pts-2026"
   },
   {
    "added": "2026-11-22T13:30:00Z",
