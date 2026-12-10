@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T16:53:31+05:30",
+ "updated": "2026-12-10T17:52:14+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -1256,6 +1256,35 @@
    "title": "Technician-C (Biochemistry), project",
    "type": "Central Govt",
    "id": "bbci-technician-c-biochem-adv62-2026"
+  },
+  {
+   "added": "2026-12-10T17:58:00+05:30",
+   "apply": "",
+   "field": "Engineering & Technical",
+   "lastDate": "2026-12-20",
+   "lastTime": "20 Dec 2026",
+   "notes": "Trainee Engineer-I: B.E./B.Tech (Electronics 110, Mechanical 32, CS 2, Electrical 2); Trainee Officer-I: MBA Finance/HR, MA Hindi or MSW. Age up to 28 (General/EWS) as on 1 Dec 2026, pay Rs 40,000 per month, fee Rs 150 + GST (SC/ST/PwBD exempt); online application via the link in the notice. From news reports; confirm on the official notice.",
+   "notice": "https://bel-india.in/wp-content/uploads/2026/12/DETAIL-ADVERTISEMENT-1.pdf",
+   "noticePdf": true,
+   "org": "Bharat Electronics Limited (BEL)",
+   "posts": 155,
+   "quals": [
+    "eng",
+    "pg"
+   ],
+   "ref": "",
+   "state": "All India",
+   "subjects": [
+    "Electrical & Electronics",
+    "Computer Science",
+    "Mechanical Engineering",
+    "Management",
+    "Arts & Humanities",
+    "Social Sciences"
+   ],
+   "title": "Trainee Engineer-I (146) & Trainee Officer-I (9), Ghaziabad",
+   "type": "PSU",
+   "id": "bel-gzb-te-to-155-2026"
   },
   {
    "added": "2026-12-10T08:05:00+05:30",
