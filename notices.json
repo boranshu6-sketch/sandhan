@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T01:48:48+05:30",
+ "updated": "2026-12-11T02:51:51+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -11438,6 +11438,32 @@
    "type": "International",
    "verified": true,
    "id": "unicef-nyc-d1-2026"
+  },
+  {
+   "added": "2026-12-11T02:55:00+05:30",
+   "apply": "https://jobs.unicef.org/jobs/education-specialist-no-3-ta-00139137-364-days-ranchi-india-apr-open-for-nationals-of-india-only-india",
+   "field": "Teaching & Research",
+   "lastDate": "2026-12-21",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Open to Indian nationals only; needs an advanced degree in education, economics, psychology or a related field and at least five years of experience in education planning, management or research. No application fee. From news reports; confirm on the official notice.",
+   "notice": "https://jobs.unicef.org/jobs/education-specialist-no-3-ta-00139137-364-days-ranchi-india-apr-open-for-nationals-of-india-only-india",
+   "noticePdf": false,
+   "org": "UNICEF India, Jharkhand Field Office",
+   "posts": null,
+   "quals": [
+    "pg"
+   ],
+   "ref": "#00139137",
+   "state": "Jharkhand",
+   "subjects": [
+    "Education",
+    "Economics",
+    "Social Sciences"
+   ],
+   "title": "Education Specialist (NO-3), temporary appointment 364 days, Ranchi",
+   "type": "International",
+   "id": "unicef-ranchi-education-specialist-no3-2026"
   },
   {
    "added": "2026-12-03T15:53:00+05:30",
