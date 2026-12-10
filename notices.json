@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T09:47:20+05:30",
+ "updated": "2026-12-10T10:52:12+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -2463,6 +2463,32 @@
    "id": "csir-iict-ps10-walkin-2026"
   },
   {
+   "added": "2026-12-10T11:05:00+05:30",
+   "apply": "",
+   "field": "Engineering & Technical",
+   "lab": true,
+   "lastDate": "2026-12-15",
+   "lastIST": "",
+   "lastTime": "Walk-in interview on 15 Dec 2026",
+   "notes": "Graduation or 3-year diploma in engineering/technology; upper age 50 years; Rs 20,000 per month plus HRA; bring filled Annexure-I to the walk-in at CSIR-IIIM, Canal Road, Jammu. From news reports; confirm on the official notice.",
+   "notice": "https://iiim.res.in/wp-content/uploads/2026/12/advt-46-2026.pdf",
+   "noticePdf": true,
+   "org": "CSIR-Indian Institute of Integrative Medicine (CSIR-IIIM), Jammu",
+   "posts": 1,
+   "quals": [
+    "grad",
+    "dip"
+   ],
+   "ref": "Project Advt. No. 46/2026 (GAP-3192)",
+   "state": "Jammu and Kashmir",
+   "subjects": [
+    "Any"
+   ],
+   "title": "Lab Technician (project, walk-in 15 Dec 2026)",
+   "type": "Central Govt",
+   "id": "csir-iiim-lab-tech-46-2026"
+  },
+  {
    "added": "2026-12-02T10:30:00+05:30",
    "apply": "",
    "field": "Teaching & Research",
@@ -4388,6 +4414,33 @@
    "title": "Associate Professor-II (Life Sciences, Bioinformatics, Pharmacy/Pharmacology)",
    "type": "Central Govt",
    "id": "iasst-assoc-prof2-2026"
+  },
+  {
+   "added": "2026-12-10T11:05:00+05:30",
+   "apply": "",
+   "field": "Agriculture",
+   "lab": true,
+   "lastDate": "2026-12-31",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Only for serving ICAR/government employees holding analogous or feeder posts; Annexure-I to be sent through proper channel to the Director, ICAR-CICFR, Bhimtal. From news reports; confirm on the official notice.",
+   "notice": "https://cicfr.res.in/wp-content/uploads/2026/12/Recruitment-Revised.pdf",
+   "noticePdf": true,
+   "org": "ICAR-Central Institute of Coldwater Fisheries Research (ICAR-CICFR), Bhimtal",
+   "posts": 17,
+   "quals": [
+    "10",
+    "12",
+    "grad"
+   ],
+   "ref": "F. No. 3-1(14)/88-Estt./1618-21",
+   "state": "Uttarakhand",
+   "subjects": [
+    "Any"
+   ],
+   "title": "Technician T-1 & T-3 (Lab Tech), Assistant, UDC, LDC & Skilled Supporting Staff (deputation/transfer, 17 posts)",
+   "type": "Central Govt",
+   "id": "icar-cicfr-deputation-17-2026"
   },
   {
    "added": "2026-12-03T15:05:00+05:30",
