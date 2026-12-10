@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T17:52:14+05:30",
+ "updated": "2026-12-10T18:47:03+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -1475,6 +1475,38 @@
    "title": "Nursing Officer, Medical Officer, Lab Assistant, Lab Attendant & other medical-sector posts",
    "type": "Central Govt",
    "id": "bhu-medical-2026"
+  },
+  {
+   "added": "2026-12-10T18:55:00+05:30",
+   "apply": "https://biada1.bihar.gov.in/Recruitment.aspx",
+   "field": "Admin & Clerical",
+   "lastDate": "2026-12-31",
+   "lastIST": "17:00",
+   "lastTime": "5:00 PM IST",
+   "notes": "60 Area Officer posts and 32 manager/technical posts on contract; online application from 10 Dec 2026 (10 AM) to 31 Dec 2026 (5 PM); 3 to 6 years' experience required depending on post. From news reports; confirm on the official notice.",
+   "notice": "https://biada1.bihar.gov.in/UploadFile/LatestNews/2026/Dec/09-Dec-2026/IMG_c740dc4e-4cf1-4d54-831e-3c78c0174d4e.pdf",
+   "noticePdf": true,
+   "org": "Bihar Industrial Area Development Authority (BIADA), Patna",
+   "posts": 92,
+   "quals": [
+    "dip",
+    "grad",
+    "eng",
+    "pg"
+   ],
+   "ref": "",
+   "state": "Bihar",
+   "subjects": [
+    "Management",
+    "Commerce & Accounts",
+    "Law",
+    "Civil Engineering",
+    "Electrical & Electronics",
+    "Computer Science"
+   ],
+   "title": "Manager (various), Area Officer, Land Surveyor, GIS Expert, Draftsman & 3D Visualizer (contract)",
+   "type": "State Govt",
+   "id": "biada-manager-area-officer-92-2026"
   },
   {
    "added": "2026-11-23T03:30:00Z",
@@ -6769,6 +6801,31 @@
    "id": "kkhsou-asst-prof-2026"
   },
   {
+   "added": "2026-12-10T18:55:00+05:30",
+   "apply": "https://kpesrb.kerala.gov.in",
+   "field": "Engineering & Technical",
+   "lastDate": "2027-01-10",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "B.E./B.Tech (ECE, CS, EEE, E&I, AEIE or EE) with 60% and 6 years' marketing/business development experience; maximum age 45; fee Rs 1,000 (Rs 250 SC/ST); online 10 Dec 2026 to 10 Jan 2027. From news reports; confirm on the official notice.",
+   "notice": "https://kpesrb.kerala.gov.in/wp-content/uploads/2026/11/042-2026-Assistant-Manager-Keltron-Marketing-Office-Mumbai-Kerala-State-Electronics-Development-Corporation-Limited.pdf",
+   "noticePdf": true,
+   "org": "Kerala Public Enterprises (Selection & Recruitment) Board, for KELTRON",
+   "posts": 1,
+   "quals": [
+    "eng"
+   ],
+   "ref": "Category No. 042/2026",
+   "state": "Kerala",
+   "subjects": [
+    "Electrical & Electronics",
+    "Computer Science"
+   ],
+   "title": "Assistant Manager (Keltron Marketing Office, Mumbai)",
+   "type": "State Govt",
+   "id": "kpesrb-keltron-asst-manager-042-2026"
+  },
+  {
    "added": "2026-11-22T04:01:08Z",
    "apply": "https://www.keralapsc.gov.in",
    "field": "Other",
@@ -6865,6 +6922,35 @@
    "title": "Placement Officer (1) and Admissions & Outreach Executive (1)",
    "type": "State Govt",
    "id": "kudsit-placement-outreach-568-2026"
+  },
+  {
+   "added": "2026-12-10T18:55:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lastDate": "2026-12-16",
+   "lastIST": "09:00",
+   "lastTime": "Walk-in reporting 9:00 AM IST",
+   "notes": "Walk-in interview on 16 Dec 2026 at PM SHRI KV Khanapara, Guwahati 781022; PGT needs Master's plus B.Ed, TGT needs graduation plus B.Ed (CTET), bring originals and self-attested copies. From news reports; confirm on the official notice.",
+   "notice": "https://cdnbbsr.s3waas.gov.in/s3kv01802cfddf6161c6b89b053798dba9/uploads/2026/12/2026121061.pdf",
+   "noticePdf": true,
+   "org": "PM SHRI Kendriya Vidyalaya Khanapara, Guwahati",
+   "posts": null,
+   "quals": [
+    "grad",
+    "pg",
+    "bed",
+    "eng"
+   ],
+   "ref": "",
+   "state": "Assam",
+   "subjects": [
+    "Arts & Humanities",
+    "Commerce & Accounts",
+    "Education"
+   ],
+   "title": "PGT (Geography, Commerce), TGT (English, Science), Special Educator, Vocational & ATL Instructor (contractual), walk-in",
+   "type": "Central Govt",
+   "id": "kv-khanapara-pgt-tgt-walkin-dec-2026"
   },
   {
    "added": "2026-11-26T06:25:00Z",
@@ -11316,6 +11402,30 @@
    "title": "Senior Research Fellow / Junior Research Fellow (1), CSIR project on rare-earth-free permanent magnets",
    "type": "Central Govt",
    "id": "uoh-srf-jrf-physics-magnets-2026"
+  },
+  {
+   "added": "2026-12-10T18:55:00+05:30",
+   "apply": "https://uppbpb.gov.in/",
+   "field": "Defence & Police",
+   "lastDate": "2027-01-10",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "2,060 Civil Police and 894 SSF posts; online application (OTR required) from 11 Dec 2026 to 10 Jan 2027; age 18-22 for men, 18-25 for women as on 1 July 2026; fee Rs 500 (Rs 400 SC/ST). From news reports; confirm on the official notice.",
+   "notice": "https://uppbpb.gov.in/FilesUploaded/Notice/Notice_Constable_2026eb1b9005-fc79-4111-bc25-4b935dc60727.pdf",
+   "noticePdf": true,
+   "org": "Uttar Pradesh Police Recruitment and Promotion Board (UPPRPB)",
+   "posts": 2954,
+   "quals": [
+    "12"
+   ],
+   "ref": "PRPB-B (Constable Cadre)-18/2026",
+   "state": "Uttar Pradesh",
+   "subjects": [
+    "Any"
+   ],
+   "title": "Constable Civil Police (Male/Female) & Constable Special Security Force (Male)",
+   "type": "State Govt",
+   "id": "upprpb-constable-2954-2026"
   },
   {
    "added": "2026-12-05T04:55:00+05:30",
