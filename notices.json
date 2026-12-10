@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T04:46:36+05:30",
+ "updated": "2026-12-10T05:52:50+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -4144,6 +4144,31 @@
    "title": "Executives (19), Non-Executives (40) and Fixed Term Contract posts (21)",
    "type": "PSU",
    "id": "hurl-e-06-26-80-posts-2026"
+  },
+  {
+   "added": "2026-12-10T06:00:00+05:30",
+   "apply": "",
+   "field": "Agriculture",
+   "lab": true,
+   "lastDate": "2026-12-23",
+   "lastIST": "09:30",
+   "lastTime": "Walk-in, report by 9:30 AM IST",
+   "notes": "B.Sc in Agricultural Sciences (crop protection, horticulture, crop sciences or allied); experience with insect pest and pollinator lab work is desirable. Rs 30,000 per month consolidated for a 2-year project; walk-in on 23 Dec 2026 with Annexure I form and documents. From news reports; confirm on the official notice.",
+   "notice": "https://iari.res.in/files/jobs/Walk_in_Interview_yp_I_07122026.pdf",
+   "noticePdf": true,
+   "org": "ICAR-Indian Agricultural Research Institute, Regional Station Pusa, Samastipur (Bihar)",
+   "posts": 1,
+   "quals": [
+    "grad"
+   ],
+   "ref": "",
+   "state": "Bihar",
+   "subjects": [
+    "Agriculture"
+   ],
+   "title": "Young Professional-I (walk-in, 23 Dec 2026)",
+   "type": "Central Govt",
+   "id": "iari-pusa-yp1-walkin-dec-2026"
   },
   {
    "added": "2026-12-05T05:55:00+05:30",
