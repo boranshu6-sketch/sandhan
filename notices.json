@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T11:52:13+05:30",
+ "updated": "2026-12-10T12:48:08+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -11080,6 +11080,33 @@
    "title": "Chief Risk Officer (contract)",
    "type": "PSU",
    "id": "union-bank-cro-2026"
+  },
+  {
+   "added": "2026-12-10T12:55:00+05:30",
+   "apply": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/38375",
+   "field": "Other",
+   "lab": false,
+   "lastDate": "2026-12-16",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "National Personnel Service Agreement post in New Delhi, open to Indian nationals and holders of a valid work permit; needs a Master's in Social Sciences, Economics, Social Work, Gender Studies, Public Administration, Policy or a related field. Apply online on the UN Women careers portal. From news reports; confirm on the official notice.",
+   "notice": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/38375",
+   "noticePdf": false,
+   "org": "UN Women India Country Office",
+   "posts": 1,
+   "quals": [
+    "pg"
+   ],
+   "ref": "Job ID 38375",
+   "state": "Delhi",
+   "subjects": [
+    "Social Sciences",
+    "Economics",
+    "Management"
+   ],
+   "title": "Programme Analyst (NPSA 9) – Gender Responsive Budgeting",
+   "type": "International",
+   "id": "unwomen-delhi-pa-grb-npsa9-2026"
   },
   {
    "added": "2026-12-03T14:05:00+05:30",
