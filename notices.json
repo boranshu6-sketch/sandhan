@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T19:51:57+05:30",
+ "updated": "2026-12-10T20:46:56+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -2836,6 +2836,33 @@
    "title": "Assistant Engineer (PS1), Civil & Mechanical, Kolkata Ship Repair Unit",
    "type": "PSU",
    "id": "csl-kolkata-ae-2026"
+  },
+  {
+   "added": "2026-12-10T21:00:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-30",
+   "lastTime": "Walk-in: Pharmacognosy 29 Dec, Chemistry 30 Dec 2026",
+   "notes": "M.Sc. Botany/M.Pharm (Pharmacognosy) or M.Sc. Chemistry/M.Pharm (Pharma Chemistry/Analysis); maximum age 28; Rs 37,000 plus 30% HRA per month; walk-in at Arumbakkam, Chennai. From news reports; confirm on the official notice.",
+   "notice": "https://ccras.nic.in/wp-content/uploads/2026/12/07122026-CSM-JRF-vaccancy.pdf",
+   "noticePdf": true,
+   "org": "Captain Srinivasamurthy Central Ayurveda Research Institute (CCRAS), Chennai",
+   "posts": 2,
+   "quals": [
+    "pg",
+    "res"
+   ],
+   "ref": "Advt No. 04/2026",
+   "state": "Tamil Nadu",
+   "subjects": [
+    "Botany",
+    "Chemistry",
+    "Pharmacy"
+   ],
+   "title": "Junior Research Fellow (Pharmacognosy 1, Chemistry 1), walk-in",
+   "type": "Central Govt",
+   "id": "csmcari-jrf-04-2026"
   },
   {
    "added": "2026-11-26T13:50:00+05:30",
@@ -6846,6 +6873,33 @@
    "title": "Various posts: Category No. 175/2026 to 192/2026",
    "type": "State Govt",
    "id": "kpsc-175-192"
+  },
+  {
+   "added": "2026-12-10T21:00:00+05:30",
+   "apply": "https://thulasi.psc.kerala.gov.in/thulasi/",
+   "field": "Other",
+   "lastDate": "2026-12-30",
+   "lastIST": "23:59",
+   "lastTime": "12:00 midnight IST",
+   "notes": "62 vacancies across posts such as Electrician Grade II, Fitter, Welder, Veterinary Surgeon, Pharmacist (Homoeo/Ayurveda), Peon/Watchman and Beat Forest Officer; apply online through One Time Registration, no fee. From news reports; confirm on the official notice.",
+   "notice": "https://www.keralapsc.gov.in/extra-ordinary-gazette-date-30112026",
+   "noticePdf": false,
+   "org": "Kerala Public Service Commission",
+   "posts": 62,
+   "quals": [
+    "8",
+    "10",
+    "12",
+    "iti",
+    "grad",
+    "pg",
+    "med"
+   ],
+   "ref": "Extraordinary Gazette dated 30 Nov 2026",
+   "state": "Kerala",
+   "title": "Various posts: Category No. 193/2026 to 220/2026 (Electrician Gr II, Beat Forest Officer, Public Prosecutor, Assistant Professor & others)",
+   "type": "State Govt",
+   "id": "kpsc-193-220-2026"
   },
   {
    "added": "2026-11-28T08:20:00Z",
