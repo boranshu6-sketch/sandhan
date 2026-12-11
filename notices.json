@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T04:49:42+05:30",
+ "updated": "2026-12-11T05:53:56+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -7917,6 +7917,33 @@
    "title": "Senior Executive (Marketing-Retail)",
    "type": "PSU",
    "id": "neramac-sr-exec-retail-2026"
+  },
+  {
+   "added": "2026-12-11T05:53:00+05:30",
+   "apply": "",
+   "field": "Engineering & Technical",
+   "lab": true,
+   "lastDate": "2026-12-21",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "School of Cyber Security & Digital Forensics; Master's plus 3 years' or B.E./B.Tech plus 5 years' experience in digital forensics or cyber security; age up to 35; Rs 60,000 per month; apply through the Google form in the notice with a Rs 500 fee. From news reports; confirm on the official notice.",
+   "notice": "https://beta.nfsu.ac.in/data/pdfs/Contarctual_Recruitment/Recruitment%20for%20Engagement%20in%20Scientific%20Position%20(Contractual)%20at%20NFSU%20Guwahati%20Campus.pdf",
+   "noticePdf": true,
+   "org": "National Forensic Sciences University (NFSU), Guwahati Campus",
+   "posts": 1,
+   "quals": [
+    "eng",
+    "pg"
+   ],
+   "ref": "",
+   "state": "Assam",
+   "subjects": [
+    "Computer Science",
+    "Electrical & Electronics"
+   ],
+   "title": "Junior Scientific Officer (Cyber Security), contractual",
+   "type": "Central Govt",
+   "id": "nfsu-ghy-jso-cyber-2026"
   },
   {
    "added": "2026-11-22T21:53:15+05:30",
