@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T19:53:23+05:30",
+ "updated": "2026-12-11T20:52:51+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -3619,6 +3619,34 @@
    "id": "dsssb-mts-06-2026"
   },
   {
+   "added": "2026-12-11T21:05:00+05:30",
+   "apply": "https://www.du.ac.in/",
+   "field": "Engineering & Technical",
+   "lab": true,
+   "lastDate": "2026-12-22",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Online application. Listed posts: Senior Technical Assistant 1, Technical Assistant 3, Laboratory Assistant 5, Laboratory Attendant 10; news reports give a total of 55, so check the notice for the final count. Posts need a B.E./B.Tech, a 3-year diploma or 10th with ITI, plus relevant experience. From news reports; confirm on the official notice.",
+   "notice": "https://www.du.ac.in/uploads/new-web/01122026-FOT-2Advt.%20327%20%20NT%20Vacancy.pdf",
+   "noticePdf": true,
+   "org": "University of Delhi, Faculty of Technology",
+   "posts": null,
+   "quals": [
+    "10",
+    "iti",
+    "dip",
+    "eng"
+   ],
+   "ref": "Advt. 327",
+   "state": "Delhi",
+   "subjects": [
+    "Any"
+   ],
+   "title": "Senior Technical Assistant, Technical Assistant, Laboratory Assistant & Laboratory Attendant (Faculty of Technology)",
+   "type": "Central Govt",
+   "id": "du-fot-advt327-tech-lab-2026"
+  },
+  {
    "added": "2026-12-03T12:20:00Z",
    "apply": "https://www.du.ac.in/",
    "field": "Engineering & Technical",
@@ -6817,6 +6845,41 @@
    "title": "Various posts",
    "type": "Central Govt",
    "id": "isro-sac-2026"
+  },
+  {
+   "added": "2026-12-11T21:05:00+05:30",
+   "apply": "https://phd.pages.ista.ac.at/phd-application-admission/",
+   "country": "Austria",
+   "field": "Teaching & Research",
+   "kind": [
+    "phd"
+   ],
+   "lastDate": "2027-01-08",
+   "lastIST": "19:30",
+   "lastTime": "7:30 PM IST (3:00 PM CET)",
+   "notes": "Open to bachelor's or master's graduates in astronomy, biology, computer science, chemistry and materials, data science, earth science, mathematics, neuroscience and physics; 5-year funded contracts. Apply online with CV, statement of purpose, transcripts and three referees. From news reports; confirm on the official notice.",
+   "notice": "https://phd.ista.ac.at/phd-application-admission/",
+   "noticePdf": false,
+   "org": "Institute of Science and Technology Austria (ISTA)",
+   "posts": null,
+   "quals": [
+    "grad",
+    "pg"
+   ],
+   "ref": "",
+   "state": "International",
+   "subjects": [
+    "Physics",
+    "Chemistry",
+    "Mathematics",
+    "Computer Science",
+    "Life Sciences",
+    "Materials Science",
+    "Geology"
+   ],
+   "title": "Fully funded PhD positions (Graduate School, September 2027 intake)",
+   "type": "International",
+   "id": "ista-phd-sept-2027"
   },
   {
    "added": "2026-11-23T07:35:00Z",
