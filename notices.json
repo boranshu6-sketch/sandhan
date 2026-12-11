@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T06:47:07+05:30",
+ "updated": "2026-12-11T07:47:40+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -5600,6 +5600,32 @@
    "title": "Lab/Field Assistant, Department of Biological Sciences (Dr Radhika Venkatesan)",
    "type": "Central Govt",
    "id": "iiserk-lab-field-asst-rv-2026"
+  },
+  {
+   "added": "2026-12-11T07:58:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-25",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "M.Sc. in Physics, Applied Physics, Biophysics, Computational Physics or a related field with valid CSIR-UGC NET and/or GATE. Apply by email to the PI (Dr. Anil Kumar Dasanna) with one combined PDF; tenure 1 year, extendable. From news reports; confirm on the official notice.",
+   "notice": "https://web.iisermohali.ac.in/noticeportal/iiserm-project-openings/application-for-the-position-of-junior-research-fellow-jrf-in-an-anrf-funded-research-project",
+   "noticePdf": false,
+   "org": "IISER Mohali, Department of Physical Sciences",
+   "posts": 1,
+   "quals": [
+    "pg",
+    "res"
+   ],
+   "ref": "",
+   "state": "Punjab",
+   "subjects": [
+    "Physics"
+   ],
+   "title": "Junior Research Fellow, ANRF project on mechanics of multicellular spheroids (Physical Sciences)",
+   "type": "Central Govt",
+   "id": "iiserm-jrf-anrf-spheroids-2026"
   },
   {
    "added": "2026-11-27T07:05:00+05:30",
