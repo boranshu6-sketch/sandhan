@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T07:47:40+05:30",
+ "updated": "2026-12-11T08:48:23+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -5602,7 +5602,7 @@
    "id": "iiserk-lab-field-asst-rv-2026"
   },
   {
-   "added": "2026-12-11T07:58:00+05:30",
+   "added": "2026-12-11T07:46:00+05:30",
    "apply": "",
    "field": "Teaching & Research",
    "lab": true,
@@ -11381,6 +11381,28 @@
    "title": "Doctoral Researcher, Technical Chemistry (CRC/TRR 247, project C05)",
    "type": "International",
    "id": "ude-phd-techchem-571-26"
+  },
+  {
+   "added": "2026-12-11T08:55:00+05:30",
+   "apply": "https://career.uidai.gov.in",
+   "field": "Admin & Clerical",
+   "lastDate": "2026-12-22",
+   "lastIST": "",
+   "lastTime": "Application to reach UIDAI HQ by 22 Dec 2026 (through proper channel)",
+   "notes": "Deputation (foreign service terms) for serving Central/State/PSU officers at Pay Level 12 or above; Level 13 pay, age below 56, apply online then send the forwarded copy via the parent cadre. Reports also mention 4 Jan 2027 as the online closing date. From news reports; confirm on the official notice.",
+   "notice": "https://career.uidai.gov.in",
+   "noticePdf": false,
+   "org": "Unique Identification Authority of India (UIDAI)",
+   "posts": 1,
+   "quals": [],
+   "ref": "Notification No. 112/2026",
+   "state": "Assam",
+   "subjects": [
+    "Any"
+   ],
+   "title": "Director (deputation), UIDAI Regional Office Guwahati",
+   "type": "Central Govt",
+   "id": "uidai-director-ro-guwahati-112-2026"
   },
   {
    "added": "2026-11-22T22:55:00+05:30",
