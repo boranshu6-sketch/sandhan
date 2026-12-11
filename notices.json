@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T03:49:13+05:30",
+ "updated": "2026-12-12T04:51:40+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -3721,6 +3721,32 @@
    "title": "Multi Tasking Staff (MTS), Post Code 810/26",
    "type": "State Govt",
    "id": "dsssb-mts-06-2026"
+  },
+  {
+   "added": "2026-12-12T04:58:00+05:30",
+   "apply": "https://upms.meity.gov.in/schemes",
+   "field": "Teaching & Research",
+   "kind": [
+    "postdoc"
+   ],
+   "lastDate": "2026-12-31",
+   "notes": "Two-year fellowship of Rs 67,000 per month plus HRA and Rs 2 lakh a year contingency, for PhD holders (or thesis submitted) in science, engineering or allied areas working on interdisciplinary cognitive science; age limit 40, no permanent post holders. Proposals online through the UPMS portal only. From news reports; confirm on the official notice.",
+   "notice": "https://www.dst.gov.in/offerings/initiative/details/csri-post-doctoral-fellowship-csri-pdf-UjNxIDNtQWa",
+   "noticePdf": false,
+   "org": "Department of Science and Technology (CSRI Division)",
+   "posts": null,
+   "quals": [
+    "phd",
+    "pdf"
+   ],
+   "ref": "",
+   "state": "All India",
+   "subjects": [
+    "Any"
+   ],
+   "title": "CSRI Post-Doctoral Fellowship (CSRI-PDF) in Cognitive Science",
+   "type": "Central Govt",
+   "id": "dst-csri-pdf-2026"
   },
   {
    "added": "2026-12-11T21:05:00+05:30",
@@ -9824,6 +9850,37 @@
    "title": "DPhil studentship: Organic Luminescent Materials (Dr Daniel G. Congrave)",
    "type": "International",
    "id": "oxford-dphil-congrave-2027"
+  },
+  {
+   "added": "2026-12-12T04:58:00+05:30",
+   "apply": "https://www.ox.ac.uk/admissions/graduate/application-guide",
+   "country": "United Kingdom",
+   "field": "Teaching & Research",
+   "kind": [
+    "phd"
+   ],
+   "lab": true,
+   "lastDate": "2027-01-06",
+   "lastIST": "17:30",
+   "lastTime": "5:30 PM IST (12 noon UK time)",
+   "notes": "3.5-year studentship from 1 October 2027 at the Physical and Theoretical Chemistry Laboratory, with stipend at least the UKRI rate and fees at Home rate; first or strong 2:1 in Chemistry or related subject. Apply under Departmental Studentship Applications quoting the reference. From news reports; confirm on the official notice.",
+   "notice": "https://www.ox.ac.uk/admissions/graduate/courses/dphil-chemistry",
+   "noticePdf": false,
+   "org": "University of Oxford, Department of Chemistry",
+   "posts": 1,
+   "quals": [
+    "grad",
+    "pg"
+   ],
+   "ref": "JD1/Chem/2027",
+   "state": "International",
+   "subjects": [
+    "Chemistry",
+    "Materials Science"
+   ],
+   "title": "DPhil studentship: Clinically and Environmentally-responsive Hybrid Nanoparticles (Prof Jason Davis)",
+   "type": "International",
+   "id": "oxford-dphil-davis-2027"
   },
   {
    "added": "2026-11-25T07:55:00+05:30",
