@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T15:54:20+05:30",
+ "updated": "2026-12-11T16:46:55+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -158,6 +158,33 @@
    "title": "AFCAT 01/2027: Commissioned Officers (Flying, Ground Duty)",
    "type": "Central Govt",
    "id": "afcat-01-2027"
+  },
+  {
+   "added": "2026-12-11T16:58:00+05:30",
+   "apply": "",
+   "field": "Admin & Clerical",
+   "lastDate": "2026-12-31",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Needs an engineering degree, CA, ICWA or MBA with 20 years' senior experience (at least 7 years at DGM level or above in a PSU, or Joint Secretary rank in state government); fixed pay Rs 1,30,000 per month. Apply in a sealed envelope to the Secretary, Industries, Commerce and Public Enterprise Department, Janata Bhawan, Dispur, or by email. From news reports; confirm on the official notice.",
+   "notice": "https://assamgas.org/agcl/public/uploads/event/1796974090.pdf",
+   "noticePdf": true,
+   "org": "Assam Gas Company Limited (AGCL)",
+   "posts": 1,
+   "quals": [
+    "eng",
+    "grad",
+    "pg"
+   ],
+   "ref": "",
+   "state": "Assam",
+   "subjects": [
+    "Management",
+    "Commerce & Accounts"
+   ],
+   "title": "Managing Director",
+   "type": "State Govt",
+   "id": "agcl-managing-director-2026"
   },
   {
    "added": "2026-11-22T04:02:00Z",
