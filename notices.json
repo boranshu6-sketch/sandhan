@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T00:48:10+05:30",
+ "updated": "2026-12-12T01:48:40+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -1035,6 +1035,30 @@
    "title": "Guest Educator (Hindi, Assamese, IT, PE, Fine Arts, Physics, Music, Geography, Biology)",
    "type": "State Govt",
    "id": "av-pub-mangaldai-guest-2026"
+  },
+  {
+   "added": "2026-12-12T02:10:00+05:30",
+   "apply": "",
+   "field": "Agriculture",
+   "lastDate": "2026-12-19",
+   "lastIST": "15:00",
+   "lastTime": "Walk-in 19 Dec 2026, reporting 3:00 PM IST",
+   "notes": "HSLC pass; Rs 13,380 per month consolidated. Walk-in at the Directorate of Research, AVFU, Khanapara with the Annexure-I form; no TA/DA. From news reports; confirm on the official notice.",
+   "notice": "https://avfu.ac.in/notices/recruitment/ss_rgm.pdf",
+   "noticePdf": true,
+   "org": "Assam Veterinary and Fishery University (AVFU), Directorate of Research",
+   "posts": 1,
+   "quals": [
+    "10"
+   ],
+   "ref": "99/DR V/361/26/2024-25/87-95",
+   "state": "Assam",
+   "subjects": [
+    "Any"
+   ],
+   "title": "Semi-Skilled Worker (daily wage), RGM project, CVSc Khanapara (walk-in 19 Dec)",
+   "type": "State Govt",
+   "id": "avfu-semi-skilled-rgm-walkin-19-dec-2026"
   },
   {
    "added": "2026-11-25T06:30:00Z",
@@ -5049,6 +5073,28 @@
    "id": "icar-crri-yp2-41-2026"
   },
   {
+   "added": "2026-12-12T02:10:00+05:30",
+   "apply": "",
+   "field": "Agriculture",
+   "lab": true,
+   "lastDate": "2026-12-18",
+   "lastIST": "09:30",
+   "lastTime": "Walk-in 18 Dec 2026, reporting 9:30 AM IST",
+   "notes": "B.Sc. with at least 2 years of agricultural research experience; age 21-45; Rs 30,000 per month until 31 Mar 2027. Registration by 10:30 AM; a written test may be held if more than 20 candidates attend. From news reports; confirm on the official notice.",
+   "notice": "https://api.icar-iior.org.in/uploads/image-1796275043641-432047206.pdf",
+   "noticePdf": true,
+   "org": "ICAR-Indian Institute of Oilseeds Research (IIOR), Hyderabad",
+   "posts": 1,
+   "quals": [
+    "grad"
+   ],
+   "ref": "",
+   "state": "Telangana",
+   "title": "Young Professional-I (walk-in 18 Dec 2026)",
+   "type": "Central Govt",
+   "id": "icar-iior-yp1-walkin-18-dec-2026"
+  },
+  {
    "added": "2026-12-05T04:05:00+05:30",
    "apply": "",
    "field": "Agriculture",
@@ -6088,6 +6134,32 @@
    "title": "Project Associate-I (Electronics), SWASTH foot-health assistive product project",
    "type": "Central Govt",
    "id": "iitg-pa1-electronics-swasth-2026"
+  },
+  {
+   "added": "2026-12-12T02:10:00+05:30",
+   "apply": "https://iitg.ac.in/rndproj/recruitment",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-16",
+   "lastIST": "17:00",
+   "lastTime": "5:00 PM IST",
+   "notes": "PhD in Engineering; 3-month tenure, Rs 47,000 plus 18% HRA. Apply online on the R&D portal by 16 Dec, then walk-in interview on 17 Dec 2026 at 3:15 PM. From news reports; confirm on the official notice.",
+   "notice": "https://www.iitg.ac.in/pdf/2fe2c17261d4abb048d00c078b8012c5.pdf",
+   "noticePdf": true,
+   "org": "IIT Guwahati, School of Interdisciplinary Studies and Sustainability",
+   "posts": 1,
+   "quals": [
+    "phd"
+   ],
+   "ref": "IITG/II&SI/Project Staff Rectt-2026/169",
+   "state": "Assam",
+   "subjects": [
+    "Mechanical Engineering",
+    "Electrical & Electronics"
+   ],
+   "title": "Project Officer, Brahmaputra aquatic ecosystem project (AUV development)",
+   "type": "Central Govt",
+   "id": "iitg-project-officer-auv-169-2026"
   },
   {
    "added": "2026-11-22T21:53:15+05:30",
