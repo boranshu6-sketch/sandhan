@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T21:47:59+05:30",
+ "updated": "2026-12-11T22:51:07+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -3163,6 +3163,32 @@
    "title": "Mouzadar, Pachim Borigog Mouza",
    "type": "State Govt",
    "id": "dc-kamrup-mouzadar-pachim-borigog-2026"
+  },
+  {
+   "added": "2026-12-11T22:55:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-25",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Qualification as per Govt. of Assam norms plus a computer course of at least 6 months. Apply offline in the Assam Gazette Part-IX form to the Principal, DCB Girls' College, KK Barooah Road, Jorhat 785001 with a Rs 500 demand draft. From news reports; confirm on the official notice.",
+   "notice": "https://dcbgirlscollegejorhat.ac.in/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-10-at-1.31.06-PM.jpeg",
+   "noticePdf": false,
+   "org": "Devicharan Barua (DCB) Girls' College, Jorhat",
+   "posts": 1,
+   "quals": [
+    "12",
+    "grad"
+   ],
+   "ref": "",
+   "state": "Assam",
+   "subjects": [
+    "Any"
+   ],
+   "title": "Laboratory Assistant (Grade-III)",
+   "type": "State Govt",
+   "id": "dcb-girls-college-jorhat-lab-asst-2026"
   },
   {
    "added": "2026-12-10T17:20:00+05:30",
@@ -6906,6 +6932,30 @@
    "title": "Assistant Professor, Bengali (1) & Junior Assistant (2)",
    "type": "State Govt",
    "id": "janata-college-kabuganj-2026"
+  },
+  {
+   "added": "2026-12-11T22:55:00+05:30",
+   "apply": "",
+   "field": "Admin & Clerical",
+   "lastDate": "2026-12-15",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Bachelor's degree with drafting skills in English and Assamese on computer; 6-month MS Office course desirable. Walk-in interview on 15 Dec 2026 in the Seminar Hall, JBU, Jorhat; deposit Rs 100 at the university cash counter that day; remuneration negotiable. From news reports; confirm on the official notice.",
+   "notice": "https://jbu.ac.in/images/e-notice/JBU_OP_2026_1112_110_355_Interview.pdf",
+   "noticePdf": true,
+   "org": "Jagannath Barooah University (JBU), Jorhat",
+   "posts": 1,
+   "quals": [
+    "grad"
+   ],
+   "ref": "",
+   "state": "Assam",
+   "subjects": [
+    "Any"
+   ],
+   "title": "Office Assistant (Research Advisory Council & IQAC), walk-in 15 Dec",
+   "type": "State Govt",
+   "id": "jbu-office-asst-rac-iqac-walkin-2026"
   },
   {
    "added": "2026-12-09T07:55:00+05:30",
