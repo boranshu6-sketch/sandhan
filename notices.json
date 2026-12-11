@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T17:47:11+05:30",
+ "updated": "2026-12-11T18:52:59+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -8027,6 +8027,33 @@
    "title": "Officer (F&A), Officer (Company Secretary), Assistant Officer (Business Development)",
    "type": "PSU",
    "id": "negdcl-officers-nov-2026"
+  },
+  {
+   "added": "2026-12-11T19:05:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-16",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "M.Sc. in Life Sciences with Microbiology; GATE/NET preferred. Send hard-copy application with certificates to Prof. S.R. Joshi, PI, Dept. of Biotechnology & Bioinformatics, NEHU, Shillong 793022; stipend as per DBT norms. From news reports; confirm on the official notice.",
+   "notice": "https://nehu.ac.in/public/assets/files/advertisements/20261202112452_Advertisement-Project-SRJoshi.pdf",
+   "noticePdf": true,
+   "org": "North-Eastern Hill University (NEHU), Shillong",
+   "posts": 1,
+   "quals": [
+    "pg",
+    "res"
+   ],
+   "ref": "",
+   "state": "Meghalaya",
+   "subjects": [
+    "Life Sciences",
+    "Microbiology"
+   ],
+   "title": "Junior Research Fellow, DBT project on microalgal biostimulants (Dept. of Biotechnology & Bioinformatics)",
+   "type": "Central Govt",
+   "id": "nehu-jrf-microalgal-biostimulant-2026"
   },
   {
    "added": "2026-12-10T00:55:00+05:30",
