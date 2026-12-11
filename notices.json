@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T18:52:59+05:30",
+ "updated": "2026-12-11T19:53:23+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -2184,6 +2184,45 @@
    "title": "Librarian, Deputy Registrar, Assistant Librarian, LDC, UDC, Steno Typist, Staff Car Driver & other non-teaching posts",
    "type": "Central Govt",
    "id": "cihts-nonteaching-03-2026"
+  },
+  {
+   "added": "2026-12-11T20:10:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-23",
+   "lastIST": "11:30",
+   "lastTime": "11:30 AM IST (reporting 9:30-11:30 AM)",
+   "notes": "Walk-in at Sugandh Sandesh Auditorium, CSIR-CIMAP Lucknow: posts 1-14 on 22 Dec and posts 15-27 on 23 Dec 2026, reporting 9:30-11:30 AM; Jr. Research Assistant-I (CSTUP) posts need UP domicile and age up to 28. Bring originals, copies and the registration form. From news reports; confirm on the official notice.",
+   "notice": "https://cimap.res.in/CimapAdmin/Data/Vacancy/PADEClko2026.pdf",
+   "noticePdf": true,
+   "org": "CSIR-Central Institute of Medicinal and Aromatic Plants (CIMAP), Lucknow",
+   "posts": 27,
+   "quals": [
+    "grad",
+    "eng",
+    "pg",
+    "phd"
+   ],
+   "ref": "",
+   "state": "Uttar Pradesh",
+   "subjects": [
+    "Chemistry",
+    "Botany",
+    "Life Sciences",
+    "Biotechnology",
+    "Microbiology",
+    "Biochemistry",
+    "Pharmacy",
+    "Agriculture",
+    "Environmental Science",
+    "Computer Science",
+    "Chemical Engineering",
+    "Mechanical Engineering"
+   ],
+   "title": "Project Associate-I/II, Senior Project Associate, Project Assistant-II & Jr. Research Assistant-I (27 posts), walk-in 22-23 Dec",
+   "type": "Central Govt",
+   "id": "cimap-lucknow-27-project-walkin-dec-2026"
   },
   {
    "added": "2026-11-25T10:30:00Z",
@@ -7925,6 +7964,36 @@
    "id": "nazira-college-ap-ja-2026"
   },
   {
+   "added": "2026-12-11T20:10:00+05:30",
+   "apply": "",
+   "field": "Agriculture",
+   "lab": true,
+   "lastDate": "2026-12-26",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Sr. Project Associate needs a PG in agricultural/basic sciences, RS & GIS, geography, geology, geo-informatics or computer science with 3 years' experience (Rs 45,000 pm); Project Associate needs a B.Sc/BA with soil analysis and GIS skills (Rs 25,000 pm). Apply by email in the prescribed format by 26 Dec 2026; interview 28 Dec 2026 from 9:30 AM. From news reports; confirm on the official notice.",
+   "notice": "https://icar-nbsslup.org.in/wp-content/uploads/2026/Recruitment/Recruit_RC_Jorhat_11122026.pdf",
+   "noticePdf": true,
+   "org": "ICAR-NBSSLUP Regional Centre, Jorhat",
+   "posts": 2,
+   "quals": [
+    "grad",
+    "pg"
+   ],
+   "ref": "",
+   "state": "Assam",
+   "subjects": [
+    "Agriculture",
+    "Geology",
+    "Computer Science",
+    "Environmental Science",
+    "Arts & Humanities"
+   ],
+   "title": "Senior Project Associate (RS & GIS) (1) & Project Associate (Laboratory-cum-GIS) (1), NSMP project",
+   "type": "Central Govt",
+   "id": "nbsslup-jorhat-spa-pa-nsmp-2026"
+  },
+  {
    "added": "2026-12-03T10:58:00+05:30",
    "apply": "",
    "field": "Teaching & Research",
@@ -8029,7 +8098,7 @@
    "id": "negdcl-officers-nov-2026"
   },
   {
-   "added": "2026-12-11T19:05:00+05:30",
+   "added": "2026-12-11T18:50:00+05:30",
    "apply": "",
    "field": "Teaching & Research",
    "lab": true,
@@ -11117,6 +11186,33 @@
    "title": "Assistant Engineer (Agriculture), Junior Grade",
    "type": "State Govt",
    "id": "spsc-ae-agriculture-24-2026"
+  },
+  {
+   "added": "2026-12-11T20:10:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lastDate": "2026-12-19",
+   "lastIST": "",
+   "lastTime": "Office hours",
+   "notes": "Teacher post needs a Master's in the subject with B.Ed and HS TET (Rs 23,000 pm; Rs 21,000 without TET); Peon cum Matron needs HSLC (Rs 13,000 pm); Assistant Cook needs Class VIII (Rs 11,000 pm). Submit the prescribed form from biswanath.assam.gov.in to the DMC office, DC Office Building, Biswanath by 19 Dec 2026. From news reports; confirm on the official notice.",
+   "notice": "https://biswanath.assam.gov.in/sites/default/files/public_utility/Advertisement_4.pdf",
+   "noticePdf": true,
+   "org": "Samagra Shiksha, Biswanath (District Mission Co-ordinator)",
+   "posts": 3,
+   "quals": [
+    "8",
+    "10",
+    "pg",
+    "bed"
+   ],
+   "ref": "",
+   "state": "Assam",
+   "subjects": [
+    "Any"
+   ],
+   "title": "Full Time Assistant Teacher (1), Peon cum Matron (1) & Assistant Cook (1)",
+   "type": "State Govt",
+   "id": "ss-biswanath-ftat-peon-cook-2026"
   },
   {
    "added": "2026-11-22T13:30:00Z",
