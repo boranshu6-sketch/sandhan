@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T05:53:56+05:30",
+ "updated": "2026-12-11T06:46:58+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -10665,6 +10665,38 @@
    "title": "Trainer (NoDe), Guwahati",
    "type": "Private",
    "id": "sesta-trainer-node-2026"
+  },
+  {
+   "added": "2026-12-11T07:05:00+05:30",
+   "apply": "https://form.jotform.com/212924702681152",
+   "country": "United States",
+   "field": "Teaching & Research",
+   "kind": [
+    "postdoc"
+   ],
+   "lab": false,
+   "lastDate": "2027-01-15",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Online application with research proposal (up to 4 pages), cover letter, CV, a writing sample and two referees; recommendation letters due 31 January 2027. Closing time not stated; apply before 15 January (US time).",
+   "notice": "https://www.sciencehistory.org/research/fellowships/apply/postdoctoral/",
+   "noticePdf": false,
+   "org": "Science History Institute, Philadelphia",
+   "posts": null,
+   "quals": [
+    "phd",
+    "pdf"
+   ],
+   "ref": "",
+   "state": "International",
+   "subjects": [
+    "Arts & Humanities",
+    "Social Sciences"
+   ],
+   "title": "Postdoctoral Fellowship (history of science)",
+   "type": "International",
+   "verified": true,
+   "id": "shi-postdoc-fellowship-2027"
   },
   {
    "added": "2026-12-05T07:20:00+05:30",
