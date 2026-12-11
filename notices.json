@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T09:54:58+05:30",
+ "updated": "2026-12-11T10:48:13+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -7191,6 +7191,71 @@
    "title": "Assistant Professor (3 posts)",
    "type": "State Govt",
    "id": "lgc-lakhimpur-ap-2026"
+  },
+  {
+   "added": "2026-12-11T10:55:00+05:30",
+   "apply": "https://theuniversityofliverpool.my.site.com/",
+   "country": "United Kingdom",
+   "field": "Teaching & Research",
+   "kind": [
+    "phd"
+   ],
+   "lab": true,
+   "lastDate": null,
+   "lastTime": "Open year round until filled",
+   "notes": "UKRI studentship covering full fees and a maintenance grant for 3.5 years; needs a 2:1 master's or equivalent in a physical science. Contact the supervisors before applying.",
+   "notice": "https://www.liverpool.ac.uk/courses/discovery-of-inorganic-cathode-materials",
+   "noticePdf": false,
+   "org": "University of Liverpool",
+   "posts": 1,
+   "quals": [
+    "pg"
+   ],
+   "ref": "CCPR171",
+   "state": "International",
+   "subjects": [
+    "Chemistry",
+    "Physics",
+    "Materials Science"
+   ],
+   "title": "PhD studentship: Inorganic cathode materials and solid electrolytes for next-generation batteries",
+   "type": "International",
+   "verified": true,
+   "id": "liverpool-phd-cathode-ccpr171"
+  },
+  {
+   "added": "2026-12-11T10:55:00+05:30",
+   "apply": "https://www.liverpool.ac.uk/postgraduate-research/how-to-apply/",
+   "country": "United Kingdom",
+   "field": "Teaching & Research",
+   "kind": [
+    "phd"
+   ],
+   "lab": true,
+   "lastDate": "2027-01-25",
+   "lastIST": null,
+   "lastTime": "Deadline 25 Jan 2027 (UK); may close early",
+   "notes": "Four-year EPSRC/UKRI studentship covering home-rate fees and a UKRI-rate stipend, starting 1 Oct 2027; experimental solid-state chemistry experience is essential and IELTS 6.5 is required. Limited scholarships cover international fee differences.",
+   "notice": "https://www.liverpool.ac.uk/courses/digital-diffraction-driven-materials-discovery",
+   "noticePdf": false,
+   "org": "University of Liverpool",
+   "posts": 1,
+   "quals": [
+    "pg"
+   ],
+   "ref": "CCPR213",
+   "state": "International",
+   "subjects": [
+    "Chemistry",
+    "Materials Science",
+    "Physics",
+    "Computer Science",
+    "Mathematics"
+   ],
+   "title": "PhD studentship: Digital diffraction-driven materials discovery (EPSRC CDT, Digital and Automated Materials Chemistry)",
+   "type": "International",
+   "verified": true,
+   "id": "liverpool-phd-diffraction-ccpr213-2027"
   },
   {
    "added": "2026-11-22T04:00:04Z",
