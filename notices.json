@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T14:48:14+05:30",
+ "updated": "2026-12-11T15:54:20+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -5278,6 +5278,37 @@
    "type": "Central Govt",
    "verified": true,
    "id": "icmr-nihr-bbsr-jr-consultant-2026"
+  },
+  {
+   "added": "2026-12-11T16:05:00+05:30",
+   "apply": "https://gad-hrms.frevo.co.in/careers",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-13",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "PA-I: Master's in natural/agricultural sciences, MVSc, BE/BTech or medical degree with NET/GATE, age up to 35, Rs 39,370 (NET/GATE) or Rs 31,750; SAA: science graduate (DMLT desirable), age up to 50, Rs 22,860; one-year contract, apply online via the outsourcing agency portal. From news reports; confirm on the official notice.",
+   "notice": "https://nirwoh.icmr.gov.in/wp-content/uploads/2026/12/Final-Requisition-11-Dr-SP.pdf",
+   "noticePdf": true,
+   "org": "ICMR-National Institute for Research on Women's Health (NIRWoH), Mumbai",
+   "posts": 4,
+   "quals": [
+    "grad",
+    "pg",
+    "eng",
+    "med"
+   ],
+   "ref": "",
+   "state": "Maharashtra",
+   "subjects": [
+    "Life Sciences",
+    "Agriculture",
+    "Nursing & Medicine",
+    "Medical Lab Technology"
+   ],
+   "title": "Project Associate-I (2) & Scientific Administrative Assistant/Field Worker (2), DBT project",
+   "type": "Central Govt",
+   "id": "icmr-nirwoh-pa1-saa-req11-2026"
   },
   {
    "added": "2026-12-03T09:53:00+05:30",
