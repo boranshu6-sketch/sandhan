@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T22:51:07+05:30",
+ "updated": "2026-12-11T23:52:49+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -1231,6 +1231,33 @@
    "title": "Bayer Foundation Scientific Fellowships 2027 (MSc, PhD and medical students)",
    "type": "International",
    "id": "bayer-foundation-fellowships-2027"
+  },
+  {
+   "added": "2026-12-11T18:35:00Z",
+   "apply": "",
+   "field": "Health",
+   "lab": true,
+   "lastDate": "2026-12-16",
+   "lastIST": "10:00",
+   "lastTime": "Walk-in reporting 9:00–10:00 AM IST",
+   "notes": "Walk-in interview on 16 Dec 2026 at the Conference Room, Administrative Block, BBCI; M.Sc. in Biological Sciences (Molecular Biology, Biotechnology, Biochemistry, Cancer Biology or Genetics), age up to 35, pay Rs 28,000 + 20% HRA. From news reports; confirm on the official notice.",
+   "notice": "https://bbci.in/Content/uploads/advertisement/Project%20Technical%20Support%20-%20III%20DHR%20and%20Scale%20up%20project%20(Advt%20no.%2066).pdf",
+   "noticePdf": true,
+   "org": "Dr. B. Borooah Cancer Institute (BBCI), Guwahati (Tata Memorial Centre)",
+   "posts": 3,
+   "quals": [
+    "pg"
+   ],
+   "ref": "BBCI-TMC/HRD/Project/Adv.66/2026",
+   "state": "Assam",
+   "subjects": [
+    "Life Sciences",
+    "Biotechnology",
+    "Biochemistry"
+   ],
+   "title": "Project Technical Support-III (3 posts), DHR gastric cancer screening and potentiostat scale-up projects (walk-in 16 Dec 2026)",
+   "type": "Central Govt",
+   "id": "bbci-pts3-adv66-walkin-2026"
   },
   {
    "added": "2026-11-27T14:51:37+05:30",
