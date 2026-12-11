@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T11:52:36+05:30",
+ "updated": "2026-12-11T12:52:29+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -2927,6 +2927,34 @@
    "title": "PhD position: sustainable organic photocatalysts",
    "type": "International",
    "id": "ctc-leipzig-phd-photocat-2026"
+  },
+  {
+   "added": "2026-12-11T13:05:00+05:30",
+   "apply": "https://cupnt.samarth.edu.in/index.php/site/login",
+   "field": "Admin & Clerical",
+   "lab": true,
+   "lastDate": "2027-01-09",
+   "lastIST": "17:00",
+   "lastTime": "5:00 PM IST",
+   "notes": "Online application via Samarth portal; fee Rs 600 for Gen/OBC/EWS, nil for SC/ST/PwD/women; age limits counted as on 9 Jan 2027. From news reports; confirm on the official notice.",
+   "notice": "https://www.cup.edu.in/sites/default/files/Advt%20details%2026_27_017%20Dec%2026.pdf",
+   "noticePdf": true,
+   "org": "Central University of Punjab, Bathinda",
+   "posts": 11,
+   "quals": [
+    "10",
+    "12",
+    "iti",
+    "grad"
+   ],
+   "ref": "CUPB/26-27/017",
+   "state": "All India",
+   "subjects": [
+    "Any"
+   ],
+   "title": "Technical Assistant (2), UDC (1), LDC (6) & Cook (2), non-teaching",
+   "type": "Central Govt",
+   "id": "cup-bathinda-nonteaching-017-2026"
   },
   {
    "added": "2026-11-22T15:30:00Z",
