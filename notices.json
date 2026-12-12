@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T20:52:56+05:30",
+ "updated": "2026-12-12T21:53:47+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -8409,7 +8409,7 @@
    "lastDate": "2026-12-12",
    "lastIST": "17:00",
    "lastTime": "5:00 PM IST",
-   "notes": "Online applications close 5 PM on the last date. From news listings; confirm on the official notice.",
+   "notes": "Online applications for Assistant Engineer (Mechanical) and Journalist closed 5 PM on 12 Dec 2026. Assistant Research Officer (to 12 Jan 2027) and the coach posts (to 26 Dec 2026) were extended and are listed separately. From news listings; confirm on the official notice.",
    "notice": "https://mpsc.meghalaya.gov.in",
    "org": "Meghalaya Public Service Commission",
    "posts": 20,
@@ -8426,6 +8426,59 @@
    "title": "Assistant Engineer (Mechanical), Journalist, Coach & other posts",
    "type": "State Govt",
    "id": "mpsc-meg-2026"
+  },
+  {
+   "added": "2026-12-12T21:58:00+05:30",
+   "apply": "https://mpsc.meghalaya.gov.in",
+   "field": "Admin & Clerical",
+   "lastDate": "2027-01-12",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Master's in Economics, Statistics, Commerce or Mathematics, or Honours in these with five years' relevant experience; age 18-32 as on 1 Jan 2026; fee Rs 460 (Rs 230 for SC/ST of Meghalaya). Last date extended to 12 Jan 2027 by a public notice of 9 Dec 2026. From news reports; confirm on the official notice.",
+   "notice": "https://mpsc.meghalaya.gov.in/coradd.html",
+   "noticePdf": false,
+   "org": "Meghalaya Public Service Commission",
+   "posts": 5,
+   "quals": [
+    "pg",
+    "grad"
+   ],
+   "ref": "01/2026-2027",
+   "state": "Meghalaya",
+   "subjects": [
+    "Economics",
+    "Statistics",
+    "Commerce & Accounts",
+    "Mathematics"
+   ],
+   "title": "Assistant Research Officer (5 posts), Advt 01/2026-2027 (last date extended)",
+   "type": "State Govt",
+   "id": "mpsc-meg-aro-5-2027"
+  },
+  {
+   "added": "2026-12-12T21:58:00+05:30",
+   "apply": "https://mpsc.meghalaya.gov.in",
+   "field": "Other",
+   "lastDate": "2026-12-26",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Graduate with a sports coaching diploma, four-year B.Sc. Sports Coaching, or 10+2 with a coaching diploma; age 18-32 as on 1 Jan 2026; fee Rs 350 (Rs 175 for SC/ST of Meghalaya). Last date extended to 26 Dec 2026 by a public notice of 11 Dec 2026. From news reports; confirm on the official notice.",
+   "notice": "https://mpsc.meghalaya.gov.in/coradd.html",
+   "noticePdf": false,
+   "org": "Meghalaya Public Service Commission",
+   "posts": 3,
+   "quals": [
+    "12",
+    "grad"
+   ],
+   "ref": "01/2026-2027",
+   "state": "Meghalaya",
+   "subjects": [
+    "Any"
+   ],
+   "title": "Junior Athletic Coach (2) and Junior Archery Coach (1), Advt 01/2026-2027 (last date extended)",
+   "type": "State Govt",
+   "id": "mpsc-meg-coaches-3-2026"
   },
   {
    "added": "2026-12-03T03:55:00+05:30",
@@ -8721,6 +8774,39 @@
    "title": "CALIBRE AI in Biology Postdoctoral Fellowship (2027 call)",
    "type": "Central Govt",
    "id": "ncbs-calibre-ai-bio-pdf-2027"
+  },
+  {
+   "added": "2026-12-12T21:58:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-24",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Temporary extramural project posts (JRF Rs 37,000, SPA Rs 42,000, PA-I Rs 25,000-31,000, Lab Assistant Rs 20,000, PTS-I and Field Worker Rs 18,000, plus HRA); apply through the separate Google Form for each post linked in the advertisement. From news reports; confirm on the official notice.",
+   "notice": "https://www.nccs.res.in",
+   "noticePdf": false,
+   "org": "BRIC-National Centre for Cell Science (NCCS), Pune",
+   "posts": 7,
+   "quals": [
+    "dip",
+    "grad",
+    "pg",
+    "res",
+    "phd"
+   ],
+   "ref": "",
+   "state": "Maharashtra",
+   "subjects": [
+    "Life Sciences",
+    "Biotechnology",
+    "Biochemistry",
+    "Microbiology",
+    "Agriculture"
+   ],
+   "title": "Senior Project Associate, Lab Assistant, Project Technical Support-I, JRF (2), Project Associate-I, Field Worker (7 project posts)",
+   "type": "Central Govt",
+   "id": "nccs-pune-7-project-posts-dec-2026"
   },
   {
    "added": "2026-12-03T23:58:00+05:30",
