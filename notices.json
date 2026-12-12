@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T06:47:35+05:30",
+ "updated": "2026-12-12T07:51:54+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -7419,6 +7419,30 @@
    "id": "krb-girls-college-ap-2026"
   },
   {
+   "added": "2026-12-12T08:05:00+05:30",
+   "apply": "",
+   "field": "Railway",
+   "lastDate": "2027-01-10",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "For IRSE officers in Pay Level 14 (or Level 13 with 16 years' experience) or engineering executives of other PSUs in IDA E8/E7; posting at Corporate Office, Belapur, Navi Mumbai. Apply offline in Annexure-A through the Railway Board to the Chief Personnel Officer, KRCL. From news reports; confirm on the official notice.",
+   "notice": "https://konkanrailway.com/sites/default/files/2026-12/Chief%20Engineer%20KRCL%20Notification_0.pdf",
+   "noticePdf": true,
+   "org": "Konkan Railway Corporation Limited (KRCL)",
+   "posts": 1,
+   "quals": [
+    "eng"
+   ],
+   "ref": "DE/14/2026",
+   "state": "Maharashtra",
+   "subjects": [
+    "Civil Engineering"
+   ],
+   "title": "Chief Engineer (SAG/SG), deputation or absorption",
+   "type": "PSU",
+   "id": "krcl-chief-engineer-de14-2026"
+  },
+  {
    "added": "2026-11-22T06:30:08Z",
    "apply": "",
    "country": "Sweden",
@@ -11723,6 +11747,30 @@
    "title": "MPSO / Assistant Section Officer",
    "type": "State Govt",
    "id": "tgpsc-aso-2026"
+  },
+  {
+   "added": "2026-12-12T08:05:00+05:30",
+   "apply": "",
+   "field": "Engineering & Technical",
+   "lastDate": "2026-12-31",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "B.E./B.Tech in Computer Science, IT or Software Engineering with 1-3 years' experience in web application development and database management; contract/outsourcing basis. Apply online through the Google Form given on the notice. From news reports; confirm on the official notice.",
+   "notice": "https://forests.tn.gov.in/frontend/gos/Software_Engineer83.pdf",
+   "noticePdf": true,
+   "org": "Tamil Nadu Forest Department",
+   "posts": 1,
+   "quals": [
+    "eng"
+   ],
+   "ref": "",
+   "state": "Tamil Nadu",
+   "subjects": [
+    "Computer Science"
+   ],
+   "title": "Software Engineer (contract), IT Wing",
+   "type": "State Govt",
+   "id": "tn-forest-software-engineer-2026"
   },
   {
    "added": "2026-12-04T20:10:00+05:30",
