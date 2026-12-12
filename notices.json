@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T17:47:35+05:30",
+ "updated": "2026-12-12T18:46:53+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -5995,6 +5995,31 @@
    "title": "Junior Research Fellow / Project Associate-I, ANRF project on magnetospheric transients",
    "type": "Central Govt",
    "id": "iig-jrf-pa1-anrf-2026"
+  },
+  {
+   "added": "2026-12-12T18:55:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lastDate": "2026-12-22",
+   "lastIST": "23:59",
+   "lastTime": "11:59 PM IST",
+   "notes": "Graduate or postgraduate in any social science with at least 55% marks; English and Hindi required, local languages of Assam, Arunachal or Nagaland an advantage. Rs 20,000 per month consolidated; apply through the online form linked in the advertisement. From news reports; confirm on the official notice.",
+   "notice": "https://www.iiitg.ac.in/vacancy-for-field-investigator-positions",
+   "noticePdf": false,
+   "org": "Indian Institute of Information Technology (IIIT) Guwahati",
+   "posts": 3,
+   "quals": [
+    "grad",
+    "pg"
+   ],
+   "ref": "",
+   "state": "Assam",
+   "subjects": [
+    "Social Sciences"
+   ],
+   "title": "Field Investigator (3 posts), ICSSR project on Vivekananda Kendra and indigenous knowledge in tribal areas",
+   "type": "Central Govt",
+   "id": "iiitg-field-investigator-icssr-vk-2026"
   },
   {
    "added": "2026-12-02T18:55:00+05:30",
