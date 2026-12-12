@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T14:51:43+05:30",
+ "updated": "2026-12-12T15:48:05+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -700,8 +700,10 @@
    "added": "2026-11-22T04:01:06Z",
    "apply": "https://psc.ap.gov.in",
    "field": "Admin & Clerical",
-   "lastDate": "2026-12-11",
-   "notes": "Posts raised to 720 and deadline extended to 11 Dec. From news listings; confirm on the official notice.",
+   "lastDate": "2026-12-21",
+   "lastIST": "23:59",
+   "lastTime": "11:59 PM IST",
+   "notes": "720 posts (471 Executive, 249 Non-Executive). Online last date reported extended from 11 Dec to 21 Dec 2026, 11:59 PM; apply via OTPR on psc.ap.gov.in. From news reports; confirm on the official notice.",
    "notice": "https://psc.ap.gov.in",
    "org": "Andhra Pradesh Public Service Commission",
    "posts": 720,
@@ -6320,6 +6322,33 @@
    "title": "Junior Project Fellow, Himalayan ecohydrology project",
    "type": "Central Govt",
    "id": "iitg-jpf-ecohydrology-2026"
+  },
+  {
+   "added": "2026-12-12T15:55:00+05:30",
+   "apply": "https://iitg.ac.in/rndproj/recruitment",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-18",
+   "lastIST": "17:00",
+   "lastTime": "5:00 PM IST",
+   "notes": "Master's in Mechanical Engineering (Thermal Fluid) with valid GATE; Rs 37,000 plus HRA for 3 months; online interview on 21 Dec 2026 at 11 AM. From news reports; confirm on the official notice.",
+   "notice": "https://www.iitg.ac.in/pdf/ba7453ae47accd14b39136202834094d.pdf",
+   "noticePdf": true,
+   "org": "IIT Guwahati, Research and Development Section",
+   "posts": 1,
+   "quals": [
+    "pg",
+    "eng",
+    "res"
+   ],
+   "ref": "IITG/II&SI/Project Staff Rectt-2026/168",
+   "state": "Assam",
+   "subjects": [
+    "Mechanical Engineering"
+   ],
+   "title": "Junior Research Fellow (GATE), flow-induced vibration underwater energy device project (Mechanical Engineering)",
+   "type": "Central Govt",
+   "id": "iitg-jrf-fiv-underwater-168-2026"
   },
   {
    "added": "2026-11-22T07:00:02Z",
@@ -12476,6 +12505,30 @@
    "title": "Sub-Inspector (Civil Police, Intelligence), Platoon Commander, Fire Station Second Officer & Deputy Excise Inspector",
    "type": "State Govt",
    "id": "uksssc-police-si-2026"
+  },
+  {
+   "added": "2026-12-12T15:55:00+05:30",
+   "apply": "https://www.sssc.uk.gov.in/",
+   "field": "Defence & Police",
+   "lastDate": "2026-12-30",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Dates revised by corrigendum of 4 Dec 2026: online form 8 to 30 Dec 2026, correction window 31 Dec to 2 Jan 2027; Uttarakhand domicile and employment-exchange registration required; age limits vary by post (e.g. Constable and Fireman 18-25). From news reports; confirm on the official notice.",
+   "notice": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/20261117947374675.pdf",
+   "noticePdf": true,
+   "org": "Uttarakhand Subordinate Service Selection Commission (UKSSSC)",
+   "posts": 1694,
+   "quals": [
+    "12"
+   ],
+   "ref": "Advt No. 84/2026",
+   "state": "Uttarakhand",
+   "subjects": [
+    "Any"
+   ],
+   "title": "Uniformed Group C: Police Constable, PAC/IRB, Fireman, Forest Guard, Jail Warder & others",
+   "type": "State Govt",
+   "id": "uksssc-uniformed-group-c-84-2026"
   },
   {
    "added": "2026-11-23T17:05:00+05:30",
