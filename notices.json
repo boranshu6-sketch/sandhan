@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T12:47:48+05:30",
+ "updated": "2026-12-12T13:53:53+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -12816,6 +12816,31 @@
    "type": "Central Govt",
    "verified": true,
    "id": "upsc-14-2026"
+  },
+  {
+   "added": "2026-12-12T14:20:00+05:30",
+   "apply": "https://upsconline.nic.in/",
+   "field": "Admin & Clerical",
+   "lastDate": "2027-01-01",
+   "lastIST": "18:00",
+   "lastTime": "6:00 PM IST",
+   "notes": "Pay Level 11; needs a law degree plus 7 years' qualifying legal experience (or LLM with 5 years' teaching/research); age limit 40 for UR. Fee Rs 25 (nil for SC/ST/PwBD/women); replaces the cancelled Advt. 12/2026 item. From news reports; confirm on the official notice.",
+   "notice": "https://upsc.gov.in/advertisements/",
+   "noticePdf": false,
+   "org": "Union Public Service Commission (for Legislative Department, Ministry of Law and Justice)",
+   "posts": 8,
+   "quals": [
+    "grad",
+    "pg"
+   ],
+   "ref": "Advt. No. 15/2026 (Vacancy No. 26121501212)",
+   "state": "All India",
+   "subjects": [
+    "Law"
+   ],
+   "title": "Assistant Legislative Counsel (Grade IV, Indian Legal Service)",
+   "type": "Central Govt",
+   "id": "upsc-15-2026-alc"
   },
   {
    "added": "2026-12-02T13:55:00+05:30",
