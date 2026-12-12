@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T08:53:33+05:30",
+ "updated": "2026-12-12T09:47:51+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -387,6 +387,34 @@
    "title": "Teacher (Philosophy), leave vacancy",
    "type": "Private",
    "id": "ajb-teacher-philosophy-dec-2026"
+  },
+  {
+   "added": "2026-12-12T10:05:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2027-01-06",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "M.Sc. Physics/Nanotechnology/Materials Science or B.E./B.Tech. with first division; upper age 28; UP domicile required; Rs 25,000 a month. Apply by email or post to the PI, Dr. Manish Kumar Singh. From news reports; confirm on the official notice.",
+   "notice": "https://www.allduniv.ac.in/upload/file_collection/Advertisement%20of%20JRA%20post%20for%20UPCST.pdf",
+   "noticePdf": true,
+   "org": "University of Allahabad, Prayagraj",
+   "posts": 1,
+   "quals": [
+    "pg",
+    "eng",
+    "res"
+   ],
+   "ref": "PHY/MKS/CSTUP/8398/01",
+   "state": "Uttar Pradesh",
+   "subjects": [
+    "Physics",
+    "Materials Science"
+   ],
+   "title": "Junior Research Assistant (1 post), CST-UP SERS sensor project, Department of Physics",
+   "type": "State Govt",
+   "id": "allduniv-jra-cstup-physics-2027"
   },
   {
    "added": "2026-12-09T12:55:00+05:30",
@@ -1932,6 +1960,35 @@
    "id": "bristol-gw4-dltp-phd-2027"
   },
   {
+   "added": "2026-12-12T10:05:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2027-01-05",
+   "lastIST": "17:00",
+   "lastTime": "5:00 PM IST",
+   "notes": "PG in Pharmacy, Agriculture, Life Sciences or Veterinary Science, or B.E./B.Tech., with first division; maximum age 28; UP residents only; Rs 25,000 a month. Apply by email to the PI; interview 15 January 2027 at 11 AM. From news reports; confirm on the official notice.",
+   "notice": "https://bujhansi.ac.in/media/w3sjfneg/bu-jhansi-advertisement-and-application-form_up-cst-funded-project-2026.pdf",
+   "noticePdf": true,
+   "org": "Bundelkhand University, Jhansi",
+   "posts": 1,
+   "quals": [
+    "pg",
+    "eng",
+    "res"
+   ],
+   "ref": "",
+   "state": "Uttar Pradesh",
+   "subjects": [
+    "Pharmacy",
+    "Agriculture",
+    "Life Sciences"
+   ],
+   "title": "Junior Research Assistant (1 post), UP-CST wound-repair scaffold project, Institute of Pharmacy",
+   "type": "State Govt",
+   "id": "bujhansi-jra-upcst-pharmacy-2027"
+  },
+  {
    "added": "2026-11-23T18:30:00Z",
    "apply": "",
    "field": "Other",
@@ -2216,6 +2273,68 @@
    "id": "cgcri-pa-ra-walkin-2026"
   },
   {
+   "added": "2026-12-12T10:05:00+05:30",
+   "apply": "",
+   "country": "United Kingdom",
+   "field": "Teaching & Research",
+   "kind": [
+    "postdoc"
+   ],
+   "lab": true,
+   "lastDate": "2027-01-11",
+   "lastIST": "17:30",
+   "lastTime": "5:30 PM IST (12 noon UK time)",
+   "notes": "Up to two four-year fellowships from 1 October 2027 in Computer Science, Geology (including Earth and Environmental Sciences), Engineering and Physics; stipend GBP 41,290 a year. Eligibility and application method are in the Further Particulars on the college page.",
+   "notice": "https://www.chch.ox.ac.uk/vacancies/junior-research-fellowships-sciences-0",
+   "noticePdf": false,
+   "org": "Christ Church, University of Oxford",
+   "posts": 2,
+   "quals": [
+    "phd",
+    "pdf"
+   ],
+   "ref": "MT26 006",
+   "state": "International",
+   "subjects": [
+    "Computer Science",
+    "Geology",
+    "Environmental Science",
+    "Physics",
+    "Mechanical Engineering",
+    "Electrical & Electronics",
+    "Civil Engineering",
+    "Chemical Engineering"
+   ],
+   "title": "Junior Research Fellowships (Sciences), up to 2 posts",
+   "type": "International",
+   "verified": true,
+   "id": "chch-oxford-jrf-sciences-2027"
+  },
+  {
+   "added": "2026-12-12T10:05:00+05:30",
+   "apply": "https://onlinevacancy.shipmin.nic.in",
+   "field": "Other",
+   "lastDate": "2027-01-23",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Open only to eligible officers of Major Port Authorities (except KPL); maximum age 40; pay Rs 60,000-1,80,000. Apply online on the Ministry of Ports portal and send the printout through proper channel to reach the Secretary by the last date. From news reports; confirm on the official notice.",
+   "notice": "https://onlinevacancy.shipmin.nic.in/home/dwnld_advt/686",
+   "noticePdf": true,
+   "org": "Chennai Port Authority",
+   "posts": 2,
+   "quals": [
+    "grad"
+   ],
+   "ref": "RC2/2595/DTM/2026/GA",
+   "state": "Tamil Nadu",
+   "subjects": [
+    "Any"
+   ],
+   "title": "Deputy Traffic Manager (Class I), absorption/deputation",
+   "type": "Central Govt",
+   "id": "chpa-dtm-class1-2026"
+  },
+  {
    "added": "2026-12-11T18:05:00+05:30",
    "apply": "https://onlinevacancy.shipmin.nic.in",
    "field": "Other",
@@ -2327,6 +2446,27 @@
    "title": "Project Assistant, project GAP-595 (walk-in 10 Dec 2026)",
    "type": "Central Govt",
    "id": "cimap-pantnagar-pa-2026"
+  },
+  {
+   "added": "2026-12-12T10:05:00+05:30",
+   "apply": "",
+   "field": "Admin & Clerical",
+   "lastDate": "2027-01-01",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Online applications from 12 December 2026; consolidated pay Rs 70,000 a month. Qualifications and the application link are in the detailed advertisement on cipet.gov.in. From news reports; confirm on the official notice.",
+   "notice": "https://www.cipet.gov.in/job-opportunities/downloads/11-12-2026-001/Advertisement.pdf",
+   "noticePdf": true,
+   "org": "Central Institute of Petrochemicals Engineering & Technology (CIPET), Head Office, Chennai",
+   "posts": 1,
+   "quals": [
+    "grad"
+   ],
+   "ref": "CIPET/HO/CONSULTANT/2026",
+   "state": "Tamil Nadu",
+   "title": "Consultant (Administration), contract",
+   "type": "Central Govt",
+   "id": "cipet-ho-consultant-admin-2026"
   },
   {
    "added": "2026-11-22T16:55:00+05:30",
