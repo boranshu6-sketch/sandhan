@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T01:05:00+05:30",
+ "updated": "2026-12-13T01:51:23+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -720,6 +720,32 @@
    "title": "Assistant Motor Vehicle Inspector, Technical Assistant, Assistant Chemical Examiner, Royalty Inspector, AD (Mines) & Lab Assistant",
    "type": "State Govt",
    "id": "appsc-amvi-mines-2026"
+  },
+  {
+   "added": "2026-12-13T02:00:00+05:30",
+   "apply": "https://psc.ap.gov.in",
+   "field": "Teaching & Research",
+   "lastDate": "2026-12-31",
+   "lastIST": "23:55",
+   "lastTime": "11:55 PM IST",
+   "notes": "46 Senior Lecturer (DIET), 10 Lecturer (SCERT) and 104 Lecturer (DIET) posts; PG in the subject with 55% plus M.Ed (SCERT also needs NET/APSET or PhD); age 18-44 as on 01.07.2026. Fee Rs 250 processing plus Rs 120 exam fee (exam fee exempt for reserved categories). From news reports; confirm on the official notice.",
+   "notice": "https://psc.ap.gov.in/Documents/NotificationDocuments/DIET_DetailedNotification_07122026.pdf",
+   "noticePdf": true,
+   "org": "Andhra Pradesh Public Service Commission (APPSC)",
+   "posts": 160,
+   "quals": [
+    "pg",
+    "bed"
+   ],
+   "ref": "Notification No. 30/2026",
+   "state": "Andhra Pradesh",
+   "subjects": [
+    "Education",
+    "Any"
+   ],
+   "title": "Senior Lecturer & Lecturer in DIET, Lecturer in SCERT",
+   "type": "State Govt",
+   "id": "appsc-diet-scert-lecturer-30-2026"
   },
   {
    "added": "2026-12-03T20:55:00+05:30",
