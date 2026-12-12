@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T21:53:47+05:30",
+ "updated": "2026-12-12T22:51:51+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -880,6 +880,30 @@
    "title": "Rural Finance Specialist, Livelihood Coordinator, Hydrology Specialist, GIS & MIS Executive, Financial Management Specialist, Junior Engineer (Civil), Accountant (walk-in)",
    "type": "State Govt",
    "id": "arias-swift-walkin-2026"
+  },
+  {
+   "added": "2026-12-12T23:00:00+05:30",
+   "apply": "",
+   "field": "Defence & Police",
+   "lastDate": "2026-12-31",
+   "lastIST": "17:00",
+   "lastTime": "5:00 PM IST",
+   "notes": "Class 10 pass with prescribed sports achievements on or after 1 Oct 2024; age 17.5 to 25. Offline application by Registered Post to reach ASCB by 31 Dec 2026, 5 PM; no fee mentioned. From news reports; confirm on the official notice.",
+   "notice": "https://www.joinindianarmy.nic.in/writereaddata/Portal/Images/pdf/DIRECT_ENTRY_HAVILDAR_AND_NAIB_SUBEDAR_(SPORTS)_INTAKE_SER_NO_07_2026.pdf",
+   "noticePdf": true,
+   "org": "Indian Army (Army Sports Control Board)",
+   "posts": null,
+   "quals": [
+    "10"
+   ],
+   "ref": "Intake Ser No 07/2026",
+   "state": "All India",
+   "subjects": [
+    "Any"
+   ],
+   "title": "Direct Entry Havildar & Naib Subedar (Sports), Intake 07/2026",
+   "type": "Central Govt",
+   "id": "army-sports-havildar-nsub-07-2026"
   },
   {
    "added": "2026-11-22T04:00:11Z",
@@ -4896,6 +4920,32 @@
    "title": "Junior Research Fellow (2) & Research Associate-III (2), Monsoon Mission-III project",
    "type": "State Govt",
    "id": "gu-monsoon-jrf-ra-2026"
+  },
+  {
+   "added": "2026-12-12T23:00:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lastDate": "2026-12-26",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Postgraduate in Social Sciences or Humanities with NET/SLET, or good academic record with research experience; age up to 45; Rs 30,000 per month. Apply by email with bio-data and testimonials. From news reports; confirm on the official notice.",
+   "notice": "https://drive.google.com/file/d/138nBEcZbwTKJnNq1FEfvdzUC3kjTRZAP/view",
+   "noticePdf": false,
+   "org": "Gauhati University",
+   "posts": 1,
+   "quals": [
+    "pg",
+    "res"
+   ],
+   "ref": "",
+   "state": "Assam",
+   "subjects": [
+    "Social Sciences",
+    "Arts & Humanities"
+   ],
+   "title": "Research Associate, Centre for South East Asian Studies",
+   "type": "State Govt",
+   "id": "gu-ra-cseas-dec-2026"
   },
   {
    "added": "2026-12-04T02:55:00+05:30",
