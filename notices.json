@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T11:53:29+05:30",
+ "updated": "2026-12-12T12:47:39+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -8050,6 +8050,33 @@
    "title": "Teaching & non-teaching posts",
    "type": "State Govt",
    "id": "mbspsu-2026"
+  },
+  {
+   "added": "2026-12-12T13:05:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lastDate": "2026-12-23",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Offline application in prescribed form to the Principal & Secretary, M.C. Das College, Sonai, Cachar 788119, to reach by 23 Dec 2026; DD fee Rs 1500 (Asst Prof) / Rs 1000 (Asst Librarian); age up to 38 with relaxation; Asst Prof needs Master's 55% + NET/SLET or UGC PhD. From news reports; confirm on the official notice.",
+   "notice": "https://www.mcdcollege.org.in/Notification/Advertisement%202026%20dated%2008-12-2026.pdf",
+   "noticePdf": true,
+   "org": "M.C. Das College, Sonai (Cachar)",
+   "posts": 3,
+   "quals": [
+    "grad",
+    "pg"
+   ],
+   "ref": "",
+   "state": "Assam",
+   "subjects": [
+    "Social Sciences",
+    "Economics",
+    "Arts & Humanities"
+   ],
+   "title": "Assistant Professor (Political Science 1, Economics 1) & Assistant Librarian Grade-III (1)",
+   "type": "State Govt",
+   "id": "mc-das-college-sonai-ap-alib-2026"
   },
   {
    "added": "2026-11-28T06:52:00+05:30",
