@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T13:53:53+05:30",
+ "updated": "2026-12-12T14:51:43+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -1895,6 +1895,34 @@
    "title": "District Art and Culture Officer",
    "type": "State Govt",
    "id": "bpsc-daco-26-2026"
+  },
+  {
+   "added": "2026-12-12T15:05:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-15",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Master's in any branch of science; upper age 30; Rs 28,000 per month plus 20% HRA. Online application via the link on ils.res.in; shortlist on 17 Dec and tentative hybrid interview on 22 Dec 2026. From news reports; confirm on the official notice.",
+   "notice": "https://www.ils.res.in/wp-content/uploads/2026/11/Advt-42-2026.pdf",
+   "noticePdf": true,
+   "org": "BRIC-Institute of Life Sciences (ILS), Bhubaneswar",
+   "posts": 1,
+   "quals": [
+    "pg"
+   ],
+   "ref": "Advt. No. 42/2026",
+   "state": "Odisha",
+   "subjects": [
+    "Life Sciences",
+    "Zoology",
+    "Botany",
+    "Biotechnology"
+   ],
+   "title": "Project Technical Support-III, ICMR-funded project",
+   "type": "Central Govt",
+   "id": "bric-ils-pts3-icmr-adv42-2026"
   },
   {
    "added": "2026-11-23T18:55:00+05:30",
