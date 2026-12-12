@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T19:52:47+05:30",
+ "updated": "2026-12-12T20:52:56+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -316,6 +316,30 @@
    "title": "Junior Resident (Non-Academic), 15 posts (walk-in 15 Dec 2026)",
    "type": "Central Govt",
    "id": "aiimsg-jr-nonacad-15-dec-2026"
+  },
+  {
+   "added": "2026-12-12T21:05:00+05:30",
+   "apply": "",
+   "field": "Health",
+   "lastDate": "2026-12-20",
+   "notes": "Apply by email with the Annexure-I form and self-attested documents; MSW needs a Master's in Social Work (Rs 54,100/month), PMAM a B.Sc (preferably Biology) with computer skills and Assamese (Rs 23,868/month). From news reports; confirm on the official notice.",
+   "notice": "https://aiimsguwahati.in/viewfile.aspx?fname=7390f335.pdf&ftype=pdf&rdoctype=cms",
+   "noticePdf": true,
+   "org": "All India Institute of Medical Sciences (AIIMS) Guwahati",
+   "posts": 7,
+   "quals": [
+    "grad",
+    "pg"
+   ],
+   "ref": "",
+   "state": "Assam",
+   "subjects": [
+    "Social Sciences",
+    "Life Sciences"
+   ],
+   "title": "Medical Social Worker (1) & Pradhan Mantri Arogya Mitra (6)",
+   "type": "Central Govt",
+   "id": "aiimsg-msw-pmam-2026"
   },
   {
    "added": "2026-11-22T07:00:03Z",
