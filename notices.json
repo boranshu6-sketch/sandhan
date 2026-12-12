@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T07:51:54+05:30",
+ "updated": "2026-12-12T08:53:33+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -7216,6 +7216,37 @@
    "id": "jsps-postdoc-2027"
   },
   {
+   "added": "2026-12-12T09:10:00+05:30",
+   "apply": "",
+   "country": "Japan",
+   "field": "Teaching & Research",
+   "kind": [
+    "postdoc"
+   ],
+   "lastDate": "2027-01-31",
+   "lastIST": "20:29",
+   "lastTime": "8:29 PM IST (23:59 Japan time)",
+   "notes": "PhD awarded on or after 2 April 2021 or due by July 2027; JPY 362,000 monthly maintenance plus airfare and settling-in allowance. From news reports; confirm on the official notice.",
+   "notice": "https://unu.edu/ias/postdoctoral-fellowship-programme#applications",
+   "noticePdf": false,
+   "org": "United Nations University Institute for the Advanced Study of Sustainability (UNU-IAS), Tokyo",
+   "posts": null,
+   "quals": [
+    "phd",
+    "pdf"
+   ],
+   "ref": "",
+   "state": "International",
+   "subjects": [
+    "Environmental Science",
+    "Social Sciences",
+    "Any"
+   ],
+   "title": "JSPS-UNU Postdoctoral Fellowship Programme 2027",
+   "type": "International",
+   "id": "jsps-unu-postdoc-2027"
+  },
+  {
    "added": "2026-12-09T12:25:00Z",
    "apply": "",
    "field": "Teaching & Research",
@@ -9240,6 +9271,33 @@
    "id": "nits-pa1-ee-anrf-2026"
   },
   {
+   "added": "2026-12-12T09:10:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-24",
+   "lastIST": "17:00",
+   "lastTime": "5:00 PM IST",
+   "notes": "B.E./B.Tech first class in Civil Engineering (GATE for JRF); Rs 37,000 (JRF) or Rs 30,000 (PA-I) per month for 4 months; age below 32. Apply by post with Form No. 7 to Dr. Greegar George, Dept. of Civil Engineering, NIT Tiruchirappalli 620015.",
+   "notice": "https://nitt.edu/home/other/jobs/CIV_JRF_DEC_2026.pdf",
+   "noticePdf": true,
+   "org": "National Institute of Technology, Tiruchirappalli (Dept. of Civil Engineering)",
+   "posts": 1,
+   "quals": [
+    "eng",
+    "res"
+   ],
+   "ref": "",
+   "state": "Tamil Nadu",
+   "subjects": [
+    "Civil Engineering"
+   ],
+   "title": "JRF / Project Associate-I (1 post), limestone mine overburden as cementitious material",
+   "type": "Central Govt",
+   "verified": true,
+   "id": "nitt-jrf-pa1-civil-limestone-2026"
+  },
+  {
    "added": "2026-11-22T14:40:00Z",
    "apply": "https://forms.gle/jjkh5FkhG4kpz6ax9",
    "field": "Teaching & Research",
@@ -11175,6 +11233,35 @@
    "title": "Junior Research Fellow, silkworm genetic resources project (walk-in, 4 Dec 2026)",
    "type": "Central Govt",
    "id": "sbrl-jrf-silkworm-2026"
+  },
+  {
+   "added": "2026-12-12T09:10:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-24",
+   "lastIST": "10:00",
+   "lastTime": "Walk-in, report by 10:00 AM IST",
+   "notes": "M.Sc in Life Sciences, Biotechnology, Biochemistry, Zoology, Molecular Biology, Genetics or allied (not Botany) with GATE/NET; Rs 37,000 + 18% HRA; age up to 35. Walk-in at AMCHSS Building, Medical College Campus. From news reports; confirm on the official notice.",
+   "notice": "https://www.sctimst.ac.in/Recruitment/RESOURCES/H_2026-27_2969.pdf",
+   "noticePdf": true,
+   "org": "Sree Chitra Tirunal Institute for Medical Sciences and Technology (SCTIMST), Thiruvananthapuram",
+   "posts": 1,
+   "quals": [
+    "pg",
+    "res"
+   ],
+   "ref": "R&P Cell/50/5526/SCTIMST/2026",
+   "state": "Kerala",
+   "subjects": [
+    "Life Sciences",
+    "Biotechnology",
+    "Biochemistry",
+    "Zoology"
+   ],
+   "title": "Junior Research Fellow (1 post, ST backlog), DBT heart disease project, walk-in 24 Dec",
+   "type": "Central Govt",
+   "id": "sctimst-jrf-dbt-heart-5526-2026"
   },
   {
    "added": "2026-11-28T11:55:00+05:30",
