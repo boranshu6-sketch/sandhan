@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T10:48:30+05:30",
+ "updated": "2026-12-12T11:53:29+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -4972,6 +4972,31 @@
    "id": "hppsc-ap-cardiac-anaesthesia-69-2026"
   },
   {
+   "added": "2026-12-12T12:05:00+05:30",
+   "apply": "https://hppsc.hp.gov.in/",
+   "field": "Defence & Police",
+   "lastDate": "2027-01-06",
+   "lastIST": "23:59",
+   "lastTime": "11:59 PM IST",
+   "notes": "Regular post (UR), pay Level-18 Rs 56,100-1,77,500. Apply only through HPPSC online recruitment application; eligibility, age and fee are in the detailed advertisement. From news reports; confirm on the official notice.",
+   "notice": "https://hppsc.hp.gov.in/CommonControls/ViewCMSFile?qs=KI3gZ53zz1wSGo29lXLTBfw1DHezN8KfEg%2BrikZhi%2FLLqiZME0%2BQRfdkGlH8WWhtalQtfp3DXZ4MU84n%2FWm9oe7C%2Fuj0CnUuo259DfS5ax8%3D",
+   "noticePdf": true,
+   "org": "Himachal Pradesh Public Service Commission (HPPSC), for Home Department",
+   "posts": 1,
+   "quals": [
+    "grad",
+    "eng"
+   ],
+   "ref": "Advt. No. 70/12-2026",
+   "state": "Himachal Pradesh",
+   "subjects": [
+    "Electrical & Electronics"
+   ],
+   "title": "Deputy Superintendent of Police (Wireless), Class-I Gazetted (1 post)",
+   "type": "State Govt",
+   "id": "hppsc-dsp-wireless-70-2026"
+  },
+  {
    "added": "2026-11-22T06:10:06Z",
    "apply": "",
    "country": "Germany",
@@ -5264,6 +5289,32 @@
    "title": "Young Professional-II (EAP-488 project), walk-in",
    "type": "Central Govt",
    "id": "icar-crri-yp2-41-2026"
+  },
+  {
+   "added": "2026-12-12T12:05:00+05:30",
+   "apply": "",
+   "field": "Agriculture",
+   "lab": true,
+   "lastDate": "2026-12-18",
+   "lastIST": "10:00",
+   "lastTime": "Walk-in written test and interview, 10:00 AM IST",
+   "notes": "M.Sc in Agricultural Biotechnology, Biotechnology, Plant Biotechnology or Plant Molecular Biology; experience in gene cloning, protoplast work or genome editing desirable. Rs 42,000 per month consolidated until 31 Mar 2027; age 21-45 with ICAR relaxation; no TA/DA. From news reports; confirm on the official notice.",
+   "notice": "https://www.ctcri.org/public/pdf/2026-11/notification-of-recruitment-of-young-professional-ii-under-genome-editing-project.pdf",
+   "noticePdf": true,
+   "org": "ICAR-Central Tuber Crops Research Institute (CTCRI), Thiruvananthapuram",
+   "posts": 1,
+   "quals": [
+    "pg"
+   ],
+   "ref": "F.No. 53/2024-GeneEdtg (E 294522)",
+   "state": "Kerala",
+   "subjects": [
+    "Biotechnology",
+    "Agriculture"
+   ],
+   "title": "Young Professional-II (1 post), genome editing project (walk-in 18 Dec 2026)",
+   "type": "Central Govt",
+   "id": "icar-ctcri-yp2-genome-editing-2026"
   },
   {
    "added": "2026-12-12T02:10:00+05:30",
