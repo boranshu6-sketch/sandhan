@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T07:48:39+05:30",
+ "updated": "2026-12-13T08:53:34+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -4000,6 +4000,30 @@
    "id": "dshm-mo-pharmacist-mphw-800-2026"
   },
   {
+   "added": "2026-12-13T09:05:00+05:30",
+   "apply": "",
+   "field": "Other",
+   "lastDate": "2026-12-19",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Open to practising advocates of Guwahati with at least 7 years' practice and experience in criminal trials; offline application with practice certificate to the District & Sessions Judge, Kamrup (Metro), Panbazar, Guwahati-781001, to be received by 19 Dec 2026. From news reports; confirm on the official notice.",
+   "notice": "https://kamrupmetro.dcourts.gov.in/past-notices/recruitments",
+   "noticePdf": false,
+   "org": "Office of the District & Sessions Judge, Kamrup (Metro), Guwahati",
+   "posts": 3,
+   "quals": [
+    "grad"
+   ],
+   "ref": "DJK/13543-49",
+   "state": "Assam",
+   "subjects": [
+    "Law"
+   ],
+   "title": "Additional Special Public Prosecutor (3 posts), Court of the Special Judge (POCSO), Kamrup (Metro)",
+   "type": "State Govt",
+   "id": "dsj-kamrup-metro-addl-spp-pocso-2026"
+  },
+  {
    "added": "2026-11-25T23:05:00+05:30",
    "apply": "https://dsssbonline.nic.in",
    "field": "Engineering & Technical",
@@ -5660,6 +5684,33 @@
    "title": "Technical Assistant (1), Lower Division Clerk (3) & Multi Tasking Staff (6)",
    "type": "Central Govt",
    "id": "icfre-iwst-ta-ldc-mts-2026"
+  },
+  {
+   "added": "2026-12-13T09:05:00+05:30",
+   "apply": "https://joinindiancoastguard.cdac.in",
+   "field": "Defence & Police",
+   "lastDate": "2026-12-27",
+   "lastIST": "23:30",
+   "lastTime": "11:30 PM IST",
+   "notes": "GD: any degree with Mathematics and Physics up to 10+2; Tech: engineering degree; age 21-25 as on 1 Jul 2027. Online 14-27 Dec 2026, fee Rs 550 (SC/ST exempt); CGCAT reported for 16 Jan 2027. From news reports; confirm on the official notice.",
+   "notice": "https://joinindiancoastguard.cdac.in",
+   "noticePdf": false,
+   "org": "Indian Coast Guard (Ministry of Defence)",
+   "posts": 119,
+   "quals": [
+    "grad",
+    "eng"
+   ],
+   "ref": "",
+   "state": "All India",
+   "subjects": [
+    "Any",
+    "Mechanical Engineering",
+    "Electrical & Electronics"
+   ],
+   "title": "Assistant Commandant (General Duty and Technical), 2028 batch",
+   "type": "Central Govt",
+   "id": "icg-assistant-commandant-2028-batch"
   },
   {
    "added": "2026-11-27T13:55:00+05:30",
@@ -9158,7 +9209,7 @@
    "lastDate": "2026-12-21",
    "lastIST": "",
    "lastTime": "",
-   "notes": "School of Cyber Security & Digital Forensics; Master's plus 3 years' or B.E./B.Tech plus 5 years' experience in digital forensics or cyber security; age up to 35; Rs 60,000 per month; apply through the Google form in the notice with a Rs 500 fee. From news reports; confirm on the official notice.",
+   "notes": "School of Cyber Security & Digital Forensics; Master's plus 3 years' or B.E./B.Tech plus 5 years' experience in digital forensics or cyber security; age up to 35; Rs 60,000 per month; apply through the Google form in the notice with a Rs 500 fee by 21 Dec 2026, then walk-in interview on 29 Dec 2026 at NFSU Guwahati Campus (no call letters). From news reports; confirm on the official notice.",
    "notice": "https://beta.nfsu.ac.in/data/pdfs/Contarctual_Recruitment/Recruitment%20for%20Engagement%20in%20Scientific%20Position%20(Contractual)%20at%20NFSU%20Guwahati%20Campus.pdf",
    "noticePdf": true,
    "org": "National Forensic Sciences University (NFSU), Guwahati Campus",
@@ -10288,6 +10339,32 @@
    "type": "State Govt",
    "verified": true,
    "id": "odepc-uae-asstnurse-2026"
+  },
+  {
+   "added": "2026-12-13T09:05:00+05:30",
+   "apply": "",
+   "field": "Engineering & Technical",
+   "lastDate": "2027-01-02",
+   "lastIST": "17:00",
+   "lastTime": "5:00 PM IST",
+   "notes": "NCVT NAC in AOCP or a listed feeder trade; age 18-40; Rs 19,900 + DA per month; no fee. Offline form by post to the Chief General Manager, OF Khamaria, Jabalpur-482005, to reach by 2 Jan 2027. From news reports; confirm on the official notice.",
+   "notice": "https://munitionsindia.in",
+   "noticePdf": false,
+   "org": "Ordnance Factory Khamaria, Jabalpur (Munitions India Limited)",
+   "posts": 54,
+   "quals": [
+    "iti"
+   ],
+   "ref": "",
+   "state": "All India",
+   "subjects": [
+    "Chemical Engineering",
+    "Mechanical Engineering",
+    "Electrical & Electronics"
+   ],
+   "title": "Tenure Based Danger Building Worker (54 posts, contract)",
+   "type": "PSU",
+   "id": "ofk-dbw-tenure-54-2026"
   },
   {
    "added": "2026-11-26T15:10:00+05:30",
