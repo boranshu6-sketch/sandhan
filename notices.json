@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T11:49:52+05:30",
+ "updated": "2026-12-13T12:52:23+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -1115,18 +1115,18 @@
    "added": "2026-12-04T04:58:00+05:30",
    "apply": "",
    "field": "Admin & Clerical",
-   "lastDate": "2026-12-14",
+   "lastDate": "2026-12-17",
    "lastIST": "10:30",
-   "lastTime": "Walk-in interview 14 Dec 2026, 11:00 AM IST (report by 10:30 AM)",
-   "notes": "Walk-in interview at the Department of Pharmaceutical Sciences (B.Pharma Building) with original certificates and biodata; HSLC with working knowledge of computer applications; Rs 565 per day including VDA. From news reports; confirm on the official notice.",
-   "notice": "https://www.aus.ac.in/wp-content/uploads/2026/12/ilovepdf_merged.pdf",
+   "lastTime": "Walk-in interview 17 Dec 2026, 11:00 AM IST (report by 10:30 AM)",
+   "notes": "Revised notification dated 04-12-2026 supersedes the earlier order and moves the walk-in to 17 Dec 2026 at the B.Pharma Building; HSLC with working knowledge of computer applications, maximum age 32; Rs 565 per day including VDA. From news reports; confirm on the official notice.",
+   "notice": "https://www.aus.ac.in/pharmaceutical-science-department/wp-content/uploads/sites/40/2026/12/Notification-for-walk-in-interview-for-MTS-recruitment-in-Pharmacy.pdf",
    "noticePdf": true,
    "org": "Assam University, Silchar",
    "posts": 1,
    "quals": [
     "10"
    ],
-   "ref": "",
+   "ref": "AU/PS/Non-Teaching/MTS/2026/26-30",
    "state": "Assam",
    "subjects": [
     "Any"
@@ -2197,6 +2197,35 @@
    "title": "Director (Finance)",
    "type": "PSU",
    "id": "bvfcl-director-finance-2026"
+  },
+  {
+   "added": "2026-12-13T13:05:00+05:30",
+   "apply": "https://www.jobs.cam.ac.uk/job/57989/",
+   "country": "United Kingdom",
+   "field": "Teaching & Research",
+   "kind": [
+    "postdoc"
+   ],
+   "lab": true,
+   "lastDate": "2027-01-03",
+   "notes": "For PhD holders (from any university except Cambridge and Harvard) awarded no earlier than 1 December 2023 with under three years of postdoctoral experience; fellowship starts 1 October 2027 and includes a research allowance. Apply online with cover letter, CV, publications, a research proposal of up to four pages and three referees, after contacting a potential supervisor. From news reports; confirm on the official notice.",
+   "notice": "https://www.jobs.cam.ac.uk/job/57989/",
+   "noticePdf": false,
+   "org": "University of Cambridge, Yusuf Hamied Department of Chemistry",
+   "posts": 1,
+   "quals": [
+    "phd",
+    "pdf"
+   ],
+   "ref": "MA51883",
+   "state": "International",
+   "subjects": [
+    "Chemistry",
+    "Biochemistry"
+   ],
+   "title": "Herchel Smith Research Fellow in Organic/Biological Chemistry (3-year postdoctoral fellowship)",
+   "type": "International",
+   "id": "cam-herchel-smith-rf-chem-2027"
   },
   {
    "added": "2026-11-27T07:55:00+05:30",
