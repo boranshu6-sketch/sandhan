@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T15:49:04+05:30",
+ "updated": "2026-12-13T16:55:38+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -158,6 +158,28 @@
    "title": "AFCAT 01/2027: Commissioned Officers (Flying, Ground Duty)",
    "type": "Central Govt",
    "id": "afcat-01-2027"
+  },
+  {
+   "added": "2026-12-13T17:05:00+05:30",
+   "apply": "",
+   "field": "Admin & Clerical",
+   "lastDate": "2027-01-16",
+   "notes": "Deputation for serving government employees, Pay Level 6; apply offline through proper channel to the Registrar, AFT RB Guwahati, Rehabari, Guwahati-781008, maximum age 56. From news reports; confirm on the official notice.",
+   "notice": "https://aft.gov.in/public/upload_document/1795671123.pdf",
+   "noticePdf": true,
+   "org": "Armed Forces Tribunal, Regional Bench Guwahati",
+   "posts": 2,
+   "quals": [
+    "grad"
+   ],
+   "ref": "AFT/RB/GHY/2008/01/ADMIN dated 16 Nov 2026",
+   "state": "Assam",
+   "subjects": [
+    "Any"
+   ],
+   "title": "Assistant (1) and Junior Accounts Officer (1) on deputation",
+   "type": "Central Govt",
+   "id": "aft-ghy-asst-jao-deputation-2027"
   },
   {
    "added": "2026-12-11T16:58:00+05:30",
@@ -7203,6 +7225,59 @@
    "id": "iitkgp-jrf-2026"
   },
   {
+   "added": "2026-12-13T17:05:00+05:30",
+   "apply": "https://erp.iitkgp.ac.in/SricWeb/temporaryJobs.htm",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-22",
+   "notes": "Up to Rs 37,000 a month, NET/GATE required, age limit 28, tenure 24 months. From news reports; confirm on the official notice.",
+   "notice": "https://erp.iitkgp.ac.in/SricWeb/showAdvtFilePdf.htm?ref_no=IIT/SRIC/R/BLR/2026/103",
+   "noticePdf": true,
+   "org": "IIT Kharagpur, Aerospace Engineering",
+   "posts": 1,
+   "quals": [
+    "pg",
+    "eng",
+    "res"
+   ],
+   "ref": "IIT/SRIC/R/BLR/2026/103",
+   "state": "West Bengal",
+   "subjects": [
+    "Mechanical Engineering",
+    "Chemical Engineering"
+   ],
+   "title": "JRF, boron-loaded gel fuel for ramjet propulsion (ARDB-DRDO project)",
+   "type": "Central Govt",
+   "id": "iitkgp-jrf-blr-103-2026"
+  },
+  {
+   "added": "2026-12-13T17:05:00+05:30",
+   "apply": "https://erp.iitkgp.ac.in/SricWeb/temporaryJobs.htm",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-31",
+   "notes": "Up to Rs 37,000 a month, NET/GATE required, age limit 28. From news reports; confirm on the official notice.",
+   "notice": "https://erp.iitkgp.ac.in/SricWeb/showAdvtFilePdf.htm?ref_no=IIT/SRIC/R/WAA/2026/104",
+   "noticePdf": true,
+   "org": "IIT Kharagpur",
+   "posts": 1,
+   "quals": [
+    "pg",
+    "eng",
+    "res"
+   ],
+   "ref": "IIT/SRIC/R/WAA/2026/104",
+   "state": "West Bengal",
+   "subjects": [
+    "Mechanical Engineering",
+    "Materials Science",
+    "Physics"
+   ],
+   "title": "JRF, hybrid wire arc additive manufacturing of aluminium alloy (Applied Materials project)",
+   "type": "Central Govt",
+   "id": "iitkgp-jrf-waa-104-2026"
+  },
+  {
    "added": "2026-12-13T07:10:00+05:30",
    "apply": "https://jobs.ilo.org/job/Communication-and-Information-Management-Officer/13987-en_GB",
    "field": "Other",
@@ -7641,6 +7716,28 @@
    "title": "Junior Engineer (Civil 20, Mechanical 8), Andaman Lakshadweep Harbour Works",
    "type": "Central Govt",
    "id": "ipa-alhw-je-2026"
+  },
+  {
+   "added": "2026-12-13T17:05:00+05:30",
+   "apply": "",
+   "field": "Engineering & Technical",
+   "lastDate": "2026-12-16",
+   "notes": "Deputation for SAG/NFSAG IRSEE officers, Level 14, maximum age 58; apply offline through proper channel with an advance scanned copy by email. From news reports; confirm on the official notice.",
+   "notice": "https://ircon.org/sites/default/files/2026-11/VN%20No_Elect_07_Guwahati.pdf",
+   "noticePdf": true,
+   "org": "IRCON International Ltd",
+   "posts": 1,
+   "quals": [
+    "eng"
+   ],
+   "ref": "2026/IRCON/ELECT-07 dated 17 Nov 2026",
+   "state": "Assam",
+   "subjects": [
+    "Electrical & Electronics"
+   ],
+   "title": "Chief General Manager/Electrical (deputation), Guwahati",
+   "type": "PSU",
+   "id": "ircon-cgm-elect-07-guwahati-2026"
   },
   {
    "added": "2026-11-22T07:00:06Z",
@@ -10141,6 +10238,32 @@
    "title": "Software Developer (contract)",
    "type": "Central Govt",
    "id": "nitttr-kol-swdev-09-2026"
+  },
+  {
+   "added": "2026-12-13T17:05:00+05:30",
+   "apply": "https://forms.gle/urxZknAT4mmNQ6aEA",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-31",
+   "notes": "Rs 37,000 a month plus 9% HRA; NET/GATE required; last date marked tentative, interview tentatively 12 Jan 2027. From news reports; confirm on the official notice.",
+   "notice": "https://nituk.ac.in/uploads/topics/17967928575179.pdf",
+   "noticePdf": true,
+   "org": "NIT Uttarakhand",
+   "posts": 1,
+   "quals": [
+    "pg",
+    "eng",
+    "res"
+   ],
+   "ref": "12/2026 dated 2 Dec 2026",
+   "state": "Uttarakhand",
+   "subjects": [
+    "Physics",
+    "Electrical & Electronics"
+   ],
+   "title": "Junior Research Fellow, ISRO RESPOND project on fibre-optic level sensing",
+   "type": "Central Govt",
+   "id": "nituk-jrf-isro-respond-12-2026"
   },
   {
    "added": "2026-11-22T07:45:00Z",
