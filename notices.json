@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T05:51:50+05:30",
+ "updated": "2026-12-13T06:52:42+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -7017,6 +7017,32 @@
    "id": "iitkgp-jrf-2026"
   },
   {
+   "added": "2026-12-13T07:10:00+05:30",
+   "apply": "https://jobs.ilo.org/job/Communication-and-Information-Management-Officer/13987-en_GB",
+   "field": "Other",
+   "lastDate": "2027-01-07",
+   "lastIST": "23:59",
+   "lastTime": "Midnight IST",
+   "notes": "Fixed-term national officer post; bachelor's degree in a relevant field and at least two years of experience in communication or information management. From job listings; confirm on the official notice.",
+   "notice": "https://jobs.ilo.org/job/Communication-and-Information-Management-Officer/13987-en_GB",
+   "noticePdf": false,
+   "org": "International Labour Organization (ILO), DWT/Country Office New Delhi",
+   "posts": 1,
+   "quals": [
+    "grad"
+   ],
+   "ref": "RB/NEWDELHI/NOA/2026/13",
+   "state": "Delhi",
+   "subjects": [
+    "Arts & Humanities",
+    "Social Sciences",
+    "Management"
+   ],
+   "title": "Communication and Information Management Officer (NO-A)",
+   "type": "International",
+   "id": "ilo-delhi-comm-im-officer-noa-2026"
+  },
+  {
    "added": "2026-12-02T20:10:00+05:30",
    "apply": "https://imcbio-phdprogram.unistra.fr/",
    "country": "France",
@@ -12867,6 +12893,28 @@
    "type": "International",
    "verified": true,
    "id": "unicef-delhi-partnerships-2026"
+  },
+  {
+   "added": "2026-12-13T07:10:00+05:30",
+   "apply": "https://jobs.unicef.org/jobs/ssrre-2027-2028-representative-d-2-new-delhi-india-india",
+   "field": "Other",
+   "lastDate": "2026-12-15",
+   "notes": "Senior fixed-term post in New Delhi; advanced degree and at least 15 years of development experience including leadership. From job listings; confirm on the official notice.",
+   "notice": "https://jobs.unicef.org/jobs/ssrre-2027-2028-representative-d-2-new-delhi-india-india",
+   "noticePdf": false,
+   "org": "UNICEF",
+   "posts": 1,
+   "quals": [
+    "pg"
+   ],
+   "ref": "",
+   "state": "Delhi",
+   "subjects": [
+    "Any"
+   ],
+   "title": "Representative (D-2), UNICEF India",
+   "type": "International",
+   "id": "unicef-india-representative-d2-2027"
   },
   {
    "added": "2026-11-22T06:10:01Z",
