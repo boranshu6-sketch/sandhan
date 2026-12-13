@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T10:52:01+05:30",
+ "updated": "2026-12-13T11:49:52+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -3939,6 +3939,35 @@
    "title": "Junior Research Fellow, 18 posts (Aeronautical, CSE, ECE, Electrical, Mechanical), walk-in 28–29 Jan 2027",
    "type": "Central Govt",
    "id": "drdo-cabs-jrf-18-2027"
+  },
+  {
+   "added": "2026-12-13T11:55:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2027-01-06",
+   "lastIST": "09:30",
+   "lastTime": "Walk-in reporting 9:30 AM IST (Biological Sciences 5 Jan, Chemistry 6 Jan 2027)",
+   "notes": "For candidates who already hold a valid CSIR/UGC/DBT/ICMR JRF fellowship; first-class M.Sc. in Life Sciences/Zoology/Biotechnology (Post 03) or Chemistry (Post 04); age up to 28 on interview date with usual relaxation. Email the Annexure-B form before the walk-in at DRDE main gate, Jhansi Road, Gwalior. From news reports; confirm on the official notice.",
+   "notice": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtDRDE01122026.pdf",
+   "noticePdf": true,
+   "org": "DRDO - Defence Research & Development Establishment (DRDE), Gwalior",
+   "posts": 2,
+   "quals": [
+    "pg",
+    "res"
+   ],
+   "ref": "DRDE/HRD-15 (B)/JRF/2026-27/02",
+   "state": "Madhya Pradesh",
+   "subjects": [
+    "Life Sciences",
+    "Zoology",
+    "Biotechnology",
+    "Chemistry"
+   ],
+   "title": "Junior Research Fellow with own CSIR/UGC/DBT/ICMR fellowship (Biological Sciences 1, Chemistry 1), walk-in 5-6 Jan 2027",
+   "type": "Central Govt",
+   "id": "drdo-drde-jrf-fellowship-walkin-jan-2027"
   },
   {
    "added": "2026-12-09T12:05:00+05:30",
@@ -12447,7 +12476,7 @@
     "eng",
     "res"
    ],
-   "ref": "",
+   "ref": "DoRD/ASc/SS/20-649/615-A",
    "state": "Assam",
    "subjects": [
     "Chemistry",
