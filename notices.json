@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T01:54:11+05:30",
+ "updated": "2026-12-14T02:48:55+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -11098,6 +11098,33 @@
    "title": "Director (Personnel), Board-level post",
    "type": "PSU",
    "id": "pesb-rvnl-director-personnel-125-2026"
+  },
+  {
+   "added": "2026-12-14T02:50:00+05:30",
+   "apply": "https://pesb.gov.in",
+   "field": "Engineering & Technical",
+   "lastDate": "2026-12-21",
+   "lastIST": "15:00",
+   "lastTime": "3:00 PM IST",
+   "notes": "Engineering graduate (MBA/PGDM an advantage) with at least 5 years of steel-sector experience in the last 10 years; minimum age 45; pay Rs 1,80,000-3,40,000 (IDA). Apply online on the PESB site; forwarding by competent authorities by 30 Dec 2026, 5 PM. From news reports; confirm on the official notice.",
+   "notice": "https://pesb.gov.in",
+   "noticePdf": false,
+   "org": "Steel Authority of India Limited (SAIL), via Public Enterprises Selection Board (PESB)",
+   "posts": 1,
+   "quals": [
+    "eng"
+   ],
+   "ref": "PESB Advt. No. 127/2026",
+   "state": "All India",
+   "subjects": [
+    "Mechanical Engineering",
+    "Electrical & Electronics",
+    "Chemical Engineering",
+    "Management"
+   ],
+   "title": "Director-in-Charge, Bhilai Steel Plant (Board-level post)",
+   "type": "PSU",
+   "id": "pesb-sail-bsp-dic-127-2026"
   },
   {
    "added": "2026-11-25T11:30:00Z",
