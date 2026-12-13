@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T20:47:39+05:30",
+ "updated": "2026-12-13T21:52:09+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -623,6 +623,33 @@
    "title": "Procurement Expert (Drugs & Supply Chain; Equipment & Services)",
    "type": "State Govt",
    "id": "amscl-procurement-2026"
+  },
+  {
+   "added": "2026-12-13T22:10:00+05:30",
+   "apply": "https://recruitment.amtron.in/",
+   "field": "Engineering & Technical",
+   "lastDate": "2026-12-31",
+   "lastIST": "23:59",
+   "lastTime": "11:59 PM IST (online pre-registration)",
+   "notes": "Mandatory online pre-registration, then walk-in interview on 5 Jan 2027 at 9:30 AM at AMTRON, Bamunimaidan, Guwahati. Degree in CS/IT/Electronics with 60%; 7-10 years' experience for specialist posts, none stated for Trainee Software Engineer (2 posts). From news reports; confirm on the official notice.",
+   "notice": "https://recruitment.amtron.in/sdc-1226/pdf/web_adv.pdf",
+   "noticePdf": true,
+   "org": "Assam Electronics Development Corporation Ltd (AMTRON), Guwahati",
+   "posts": 5,
+   "quals": [
+    "grad",
+    "eng",
+    "pg"
+   ],
+   "ref": "",
+   "state": "Assam",
+   "subjects": [
+    "Computer Science",
+    "Electrical & Electronics"
+   ],
+   "title": "DevOps & Cloud Specialist, Storage & DR Expert, Network & Security Specialist, Trainee Software Engineer",
+   "type": "State Govt",
+   "id": "amtron-it-professionals-dec-2026"
   },
   {
    "added": "2026-12-02T10:30:00+05:30",
