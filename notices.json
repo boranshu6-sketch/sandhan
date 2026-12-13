@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T06:52:42+05:30",
+ "updated": "2026-12-13T07:48:39+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -236,6 +236,31 @@
    "title": "Senior Resident (Non-Academic), 89-day ad hoc: Cardiology, CTVS, Medicine, Oncology/Hematology, Nephrology",
    "type": "Central Govt",
    "id": "aiims-bibinagar-sr-89days-10-2026"
+  },
+  {
+   "added": "2026-12-13T07:55:00+05:30",
+   "apply": "https://aiimsbilaspur.edu.in/",
+   "field": "Health",
+   "lastDate": "2026-12-14",
+   "lastIST": "17:00",
+   "lastTime": "5:00 PM IST (online form); signed hard copy by 21 Dec 2026, 5:00 PM",
+   "notes": "Online Google Form by 14 Dec 2026, then signed hard copy by post to reach AIIMS Bilaspur by 21 Dec 2026. Fee Rs 2,360 (SC/ST/PwBD exempt); Assistant/Associate Professor age limit 50. From news reports; confirm on the official notice.",
+   "notice": "https://aiimsbilaspur.edu.in/sites/default/files/2026-11/Advertisement%20Nov%202026.pdf",
+   "noticePdf": true,
+   "org": "AIIMS Bilaspur (Himachal Pradesh)",
+   "posts": 73,
+   "quals": [
+    "med",
+    "pg"
+   ],
+   "ref": "",
+   "state": "All India",
+   "subjects": [
+    "Nursing & Medicine"
+   ],
+   "title": "Faculty: Professor 20, Additional Professor 7, Associate Professor 13, Assistant Professor 32 & Lecturer in Nursing 1",
+   "type": "Central Govt",
+   "id": "aiims-bilaspur-faculty-73-nov-2026"
   },
   {
    "added": "2026-11-27T09:10:00+05:30",
@@ -8909,6 +8934,31 @@
    "title": "Senior Project Associate, Lab Assistant, Project Technical Support-I, JRF (2), Project Associate-I, Field Worker (7 project posts)",
    "type": "Central Govt",
    "id": "nccs-pune-7-project-posts-dec-2026"
+  },
+  {
+   "added": "2026-12-13T07:55:00+05:30",
+   "apply": "",
+   "field": "Admin & Clerical",
+   "lastDate": "2026-12-20",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Stenographer and LDC posts apply online, then post the signed printout to reach NCPUL by 27 Dec 2026 (6 Jan 2027 for remote areas incl. Assam); PPO is by deputation/contract on an offline form. Age 18-27 for Steno/LDC as on 20.12.2026; fee Rs 500 (women and PwD exempt). From news reports; confirm on the official notice.",
+   "notice": "https://www.urducouncil.nic.in/",
+   "noticePdf": false,
+   "org": "National Council for Promotion of Urdu Language (NCPUL), New Delhi",
+   "posts": 4,
+   "quals": [
+    "10",
+    "12"
+   ],
+   "ref": "Advertisement Notice 02/2026",
+   "state": "All India",
+   "subjects": [
+    "Any"
+   ],
+   "title": "Senior Stenographer (Urdu) 1, Junior Stenographer (English) 1, LDC 1 & Principal Publication Officer 1",
+   "type": "Central Govt",
+   "id": "ncpul-steno-ldc-ppo-02-2026"
   },
   {
    "added": "2026-12-03T23:58:00+05:30",
