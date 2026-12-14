@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:48:14+05:30",
+ "updated": "2026-12-14T11:54:38+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -13343,6 +13343,59 @@
    "id": "umk-college-majuli-ap-eng-2026"
   },
   {
+   "added": "2026-12-14T12:05:00+05:30",
+   "apply": "https://careers.unesco.org/job/New-Delhi-Programme-Assistant/1379846657/",
+   "field": "Other",
+   "lab": false,
+   "lastDate": "2027-01-11",
+   "lastIST": "11:30",
+   "lastTime": "Midnight UTC-6 on 10 Jan 2027 (11:30 AM IST, 11 Jan)",
+   "notes": "12-month service contract open to nationals and legal residents of India; needs a Bachelor's in a relevant field, at least 8 years' programme support experience including 3 years with the UN, and fluent English. From news reports; confirm on the official notice.",
+   "notice": "https://careers.unesco.org/job/New-Delhi-Programme-Assistant/1379846657/",
+   "noticePdf": false,
+   "org": "UNESCO New Delhi Office",
+   "posts": 1,
+   "quals": [
+    "grad"
+   ],
+   "ref": "1379846657",
+   "state": "Delhi",
+   "subjects": [
+    "Social Sciences",
+    "Law",
+    "Arts & Humanities"
+   ],
+   "title": "Programme Assistant (SC-6), Communication and Information Sector",
+   "type": "International",
+   "id": "unesco-delhi-programme-assistant-sc6-2027"
+  },
+  {
+   "added": "2026-12-14T12:05:00+05:30",
+   "apply": "https://careers.un.org/jobSearchDescription/289688?language=en",
+   "field": "Admin & Clerical",
+   "lab": false,
+   "lastDate": "2026-12-23",
+   "lastIST": "10:29",
+   "lastTime": "11:59 PM New York time on 22 Dec 2026 (10:29 AM IST, 23 Dec)",
+   "notes": "Fixed-term post open to nationals and legal residents of India; needs a high school diploma with 7 years' administrative, finance or HR experience (5 years with a degree) and ERP (Umoja/SAP) experience. From news reports; confirm on the official notice.",
+   "notice": "https://careers.un.org/jobSearchDescription/289688?language=en",
+   "noticePdf": false,
+   "org": "United Nations Secretariat (UNIC New Delhi)",
+   "posts": 1,
+   "quals": [
+    "12",
+    "grad"
+   ],
+   "ref": "Job Opening 289688",
+   "state": "Delhi",
+   "subjects": [
+    "Any"
+   ],
+   "title": "Administrative Assistant (G-6), United Nations Information Centre",
+   "type": "International",
+   "id": "unic-delhi-admin-assistant-g6-289688-2026"
+  },
+  {
    "added": "2026-11-22T06:10:02Z",
    "apply": "https://jobs.unicef.org",
    "country": "Hungary",
@@ -13515,6 +13568,60 @@
    "title": "Programme Analyst (NPSA 9) – Gender Responsive Budgeting",
    "type": "International",
    "id": "unwomen-delhi-pa-grb-npsa9-2026"
+  },
+  {
+   "added": "2026-12-14T12:05:00+05:30",
+   "apply": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/38373",
+   "field": "Other",
+   "lab": false,
+   "lastDate": "2026-12-16",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Six-month N-PPSA contract based at the Assam DWCD office in Guwahati, open to Indian nationals and holders of a valid work permit; needs a Master's in social sciences, economics, gender studies, public administration or a related field and at least 5 years' relevant experience. From news reports; confirm on the official notice.",
+   "notice": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/38373",
+   "noticePdf": false,
+   "org": "UN Women India Country Office",
+   "posts": 1,
+   "quals": [
+    "pg"
+   ],
+   "ref": "Job ID 38373",
+   "state": "Assam",
+   "subjects": [
+    "Social Sciences",
+    "Economics",
+    "Management"
+   ],
+   "title": "State GRB Programme Analyst (NPSA 8), Assam – Gender Responsive Budgeting",
+   "type": "International",
+   "id": "unwomen-guwahati-state-grb-npsa8-38373-2026"
+  },
+  {
+   "added": "2026-12-14T12:05:00+05:30",
+   "apply": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/38374",
+   "field": "Other",
+   "lab": false,
+   "lastDate": "2026-12-16",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Six-month N-PPSA contract based at the Bihar DWCD office in Patna, open to Indian nationals and holders of a valid work permit; needs a Master's in a relevant field and at least 5 years' experience in public policy, finance or gender budgeting. From news reports; confirm on the official notice.",
+   "notice": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/38374",
+   "noticePdf": false,
+   "org": "UN Women India Country Office",
+   "posts": 1,
+   "quals": [
+    "pg"
+   ],
+   "ref": "Job ID 38374",
+   "state": "Bihar",
+   "subjects": [
+    "Social Sciences",
+    "Economics",
+    "Management"
+   ],
+   "title": "State GRB Programme Analyst (NPSA 8), Bihar – Gender Responsive Budgeting",
+   "type": "International",
+   "id": "unwomen-patna-state-grb-npsa8-38374-2026"
   },
   {
    "added": "2026-12-03T14:05:00+05:30",
