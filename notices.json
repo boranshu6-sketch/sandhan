@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T02:47:26+05:30",
+ "updated": "2026-12-15T03:52:39+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -13006,6 +13006,30 @@
    "type": "International",
    "verified": true,
    "id": "stuttgart-phd-fluid-2026"
+  },
+  {
+   "added": "2026-12-15T04:05:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lastDate": "2026-12-29",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Unreserved post; Master's in Economics with 55% plus NET/SLET/SET (or PhD as per UGC rules), Assam PRC required; pay Rs 57,700-1,82,400. Apply offline to the Principal within 15 days of 14 Dec 2026 with Rs 2,000 fee. From news reports; confirm on the official notice.",
+   "notice": "https://svcollegecdk.ac.in/portal/webadmin/secured/upload/notice/ADVERTISEMENT%20NOTICE.pdf",
+   "noticePdf": true,
+   "org": "Swami Vivekananda College, Chandkhira, Sribhumi",
+   "posts": 1,
+   "quals": [
+    "pg"
+   ],
+   "ref": "SVC/413/Advertisement/1/2026",
+   "state": "Assam",
+   "subjects": [
+    "Economics"
+   ],
+   "title": "Assistant Professor (Economics)",
+   "type": "State Govt",
+   "id": "sv-college-chandkhira-ap-economics-2026"
   },
   {
    "added": "2026-12-02T07:55:00+05:30",
