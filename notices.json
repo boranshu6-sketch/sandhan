@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T11:54:38+05:30",
+ "updated": "2026-12-14T12:47:29+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -2965,6 +2965,28 @@
    "id": "csgrc-jrf-hosur-2026"
   },
   {
+   "added": "2026-12-14T12:55:00+05:30",
+   "apply": "",
+   "field": "Engineering & Technical",
+   "lab": true,
+   "lastDate": "2027-01-14",
+   "lastIST": "17:30",
+   "lastTime": "5:30 PM IST",
+   "notes": "Online registration opens 15 Dec 2026 at 5:30 PM; needs 10th with Science (55%) plus ITI/trade certificate; max age 28 years; fee Rs 500 (SC/ST/PwBD/women/ex-servicemen exempt); pay Level-2. From news reports; confirm on the official notice.",
+   "notice": "https://cbri.res.in/",
+   "org": "CSIR-Central Building Research Institute (CBRI), Roorkee",
+   "posts": 49,
+   "quals": [
+    "10",
+    "iti"
+   ],
+   "ref": "Advt. No. CSIR-CBRI-04/2026",
+   "state": "All India",
+   "title": "Technician (1) (49 posts)",
+   "type": "Central Govt",
+   "id": "csir-cbri-technician-49-04-2026"
+  },
+  {
    "added": "2026-12-03T07:05:00+05:30",
    "apply": "https://www.ceeri.res.in/",
    "field": "Teaching & Research",
@@ -3495,6 +3517,33 @@
    "title": "PhD position: sustainable organic photocatalysts",
    "type": "International",
    "id": "ctc-leipzig-phd-photocat-2026"
+  },
+  {
+   "added": "2026-12-14T12:55:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-14",
+   "lastTime": "Apply by email by 14 Dec 2026; interview 16 Dec 2026, 10:00 AM",
+   "notes": "Apply by emailing a single PDF (address in the notice); in-person interview 16 Dec 2026 at Mahendergarh. Pay Rs 37,000 (NET/GATE) or Rs 30,000 plus HRA. From news reports; confirm on the official notice.",
+   "notice": "https://file.cuh.ac.in/recruitment/advt_no_6b043acc91b5c.pdf",
+   "noticePdf": true,
+   "org": "Central University of Haryana, Department of Microbiology",
+   "posts": 1,
+   "quals": [
+    "pg",
+    "res"
+   ],
+   "ref": "",
+   "state": "Haryana",
+   "subjects": [
+    "Microbiology",
+    "Biotechnology",
+    "Life Sciences"
+   ],
+   "title": "Junior Research Fellow / Project Associate-I (ANRF biorefinery project)",
+   "type": "Central Govt",
+   "id": "cuh-jrf-pa1-anrf-biorefinery-2026"
   },
   {
    "added": "2026-12-11T13:05:00+05:30",
