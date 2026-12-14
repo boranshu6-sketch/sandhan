@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T15:46:50+05:30",
+ "updated": "2026-12-14T16:48:05+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -732,6 +732,33 @@
    "title": "Project Research Scientist-II (Non-Medical), Project Research Scientist-I (Medical), Project Technical Support-III and Project Technical Support-I, ICMR TARANG-AI project",
    "type": "State Govt",
    "id": "aniims-tarang-ai-prs-pts-2026"
+  },
+  {
+   "added": "2026-12-14T16:55:00+05:30",
+   "apply": "https://www.anrfonline.in",
+   "field": "Teaching & Research",
+   "kind": [
+    "postdoc"
+   ],
+   "lab": true,
+   "lastDate": "2026-12-31",
+   "notes": "For Indian-origin scientists and engineers abroad, below 40, with a PhD, M.E./M.Tech or MD; Rs 1,35,000 per month plus Rs 7 lakh yearly research grant for 5 years; nomination submitted online by the host institute head. From news reports; confirm on the official notice.",
+   "notice": "https://www.anrfonline.in",
+   "noticePdf": false,
+   "org": "Anusandhan National Research Foundation (ANRF)",
+   "posts": null,
+   "quals": [
+    "phd",
+    "pdf"
+   ],
+   "ref": "",
+   "state": "All India",
+   "subjects": [
+    "Any"
+   ],
+   "title": "Ramanujan Fellowship (for Indian scientists working abroad)",
+   "type": "Central Govt",
+   "id": "anrf-ramanujan-fellowship-dec-2026"
   },
   {
    "added": "2026-11-22T13:30:00Z",
@@ -3694,6 +3721,52 @@
    "id": "dc-kamrup-mouzadar-pachim-borigog-2026"
   },
   {
+   "added": "2026-12-14T16:55:00+05:30",
+   "apply": "",
+   "field": "Admin & Clerical",
+   "lastDate": "2026-12-22",
+   "notes": "Posts in Lots of North Lakhimpur, Narayanpur, Naoboicha, Bihpuria, Subansiri and Dhakuakhana circles; HSLC pass, minimum age 30, must be a permanent resident of the Lot; offline submission at the DC office from 08 Dec 2026. From news reports; confirm on the official notice.",
+   "notice": "https://lakhimpur.assam.gov.in/",
+   "noticePdf": false,
+   "org": "Office of the District Commissioner, Lakhimpur",
+   "posts": 21,
+   "quals": [
+    "10"
+   ],
+   "ref": "",
+   "state": "Assam",
+   "subjects": [
+    "Any"
+   ],
+   "title": "Gaon Pradhan (Village Head)",
+   "type": "State Govt",
+   "id": "dc-lakhimpur-gaon-pradhan-21-2026"
+  },
+  {
+   "added": "2026-12-14T16:55:00+05:30",
+   "apply": "",
+   "field": "Admin & Clerical",
+   "lastDate": "2027-01-08",
+   "lastIST": "17:00",
+   "lastTime": "5:00 PM IST",
+   "notes": "Lots in Gharbandi, Tinsukia and Rangagora mouzas; HSLC pass, minimum age 30 as on 01.01.2027; form dropped in the application box at the DC Office reception. From news reports; confirm on the official notice.",
+   "notice": "https://tinsukia.assam.gov.in/",
+   "noticePdf": false,
+   "org": "Office of the District Commissioner, Tinsukia",
+   "posts": 3,
+   "quals": [
+    "10"
+   ],
+   "ref": "TRC/GP/10/2018-19/Pt-II/193",
+   "state": "Assam",
+   "subjects": [
+    "Any"
+   ],
+   "title": "Gaon Pradhan (Village Head)",
+   "type": "State Govt",
+   "id": "dc-tinsukia-gaon-pradhan-3-2027"
+  },
+  {
    "added": "2026-12-11T22:55:00+05:30",
    "apply": "",
    "field": "Teaching & Research",
@@ -3991,6 +4064,32 @@
    "title": "Assistant Professor (Statistics, Zoology, Physics, Philosophy; 1 each)",
    "type": "State Govt",
    "id": "dkd-college-dergaon-ap-dec-2026"
+  },
+  {
+   "added": "2026-12-14T16:55:00+05:30",
+   "apply": "",
+   "field": "Engineering & Technical",
+   "lastDate": "2026-12-28",
+   "notes": "F&A needs B.Com (60%) with CA/CMA; HSE needs B.E./B.Tech in Fire & Safety or a Master's in HSE/Industrial Safety; age up to 35 (Officer) or 40 (AM) as on 01.11.2026; Assam permanent residents only; apply by post or courier. From news reports; confirm on the official notice.",
+   "notice": "https://dnpl.co.in/assets/uploads/notification/recruitment_1796921558_0.pdf",
+   "noticePdf": true,
+   "org": "DNP Limited, Duliajan",
+   "posts": 2,
+   "quals": [
+    "grad",
+    "eng",
+    "pg"
+   ],
+   "ref": "RECRUIT/MLM/DNPL/2016/137/Pt.III/204",
+   "state": "Assam",
+   "subjects": [
+    "Commerce & Accounts",
+    "Chemical Engineering",
+    "Mechanical Engineering"
+   ],
+   "title": "Officer / Assistant Manager (Finance & Accounts) and (HSE)",
+   "type": "State Govt",
+   "id": "dnpl-officer-am-fa-hse-2026"
   },
   {
    "added": "2026-12-04T09:05:00+05:30",
@@ -12179,6 +12278,30 @@
    "title": "General Manager (S&T), Nagpur & Chief Project Manager (Civil), Ranchi, on deputation",
    "type": "PSU",
    "id": "rvnl-gm-st-cpm-civil-deputation-2026"
+  },
+  {
+   "added": "2026-12-14T16:55:00+05:30",
+   "apply": "",
+   "field": "Admin & Clerical",
+   "lastDate": "2027-01-08",
+   "lastIST": "17:00",
+   "lastTime": "5:00 PM IST",
+   "notes": "Lots in Sadiya and part of Doomdooma revenue circles; HSLC pass, minimum age 30 as on 01.01.2027, permanent resident of the Lot; form dropped in the application box at the office. From news reports; confirm on the official notice.",
+   "notice": "https://tinsukia.assam.gov.in/",
+   "noticePdf": false,
+   "org": "Office of the Co-District Commissioner, Sadiya (Tinsukia)",
+   "posts": 11,
+   "quals": [
+    "10"
+   ],
+   "ref": "",
+   "state": "Assam",
+   "subjects": [
+    "Any"
+   ],
+   "title": "Gaon Pradhan (Village Head)",
+   "type": "State Govt",
+   "id": "sadiya-gaon-pradhan-11-2027"
   },
   {
    "added": "2026-11-28T02:53:00+05:30",
