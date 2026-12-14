@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T17:47:55+05:30",
+ "updated": "2026-12-14T18:49:23+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -9767,6 +9767,43 @@
    "id": "nhm-mp-staff-nurse-2026"
   },
   {
+   "added": "2026-12-14T19:05:00+05:30",
+   "apply": "https://www.nhpcindia.com/",
+   "field": "Apprenticeship",
+   "lastDate": "2027-01-05",
+   "lastIST": "17:00",
+   "lastTime": "5:00 PM IST",
+   "notes": "Online applications 15 Dec 2026 (11 AM) to 5 Jan 2027; register first on NATS (graduate/diploma) or apprenticeshipindia.gov.in (ITI). Age 18-30; stipend Rs 12,000-15,000; merit-based selection. From news reports; confirm on the official notice.",
+   "notice": "https://www.nhpcindia.com/",
+   "noticePdf": false,
+   "org": "NHPC Limited",
+   "posts": 136,
+   "quals": [
+    "iti",
+    "dip",
+    "grad",
+    "eng",
+    "pg"
+   ],
+   "ref": "NH/Rectt./06/2026",
+   "state": "All India",
+   "subjects": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electrical & Electronics",
+    "Computer Science",
+    "Commerce & Accounts",
+    "Law",
+    "Nursing & Medicine",
+    "Pharmacy",
+    "Management",
+    "Arts & Humanities"
+   ],
+   "title": "Graduate (75), Diploma (4) and ITI (57) Apprentices",
+   "type": "PSU",
+   "id": "nhpc-apprentice-136-06-2026"
+  },
+  {
    "added": "2026-11-25T19:05:00+05:30",
    "apply": "https://www.nhpcindia.com/",
    "field": "Engineering & Technical",
@@ -14499,6 +14536,38 @@
    "title": "Sr. Assistant/Supervisor (Silage Unit) & Assistant-I (Cattle Feed Plant)",
    "type": "State Govt",
    "id": "wamul-silage-cattlefeed-2026"
+  },
+  {
+   "added": "2026-12-14T19:05:00+05:30",
+   "apply": "https://www.wapcos.co.in/",
+   "field": "Engineering & Technical",
+   "lastDate": "2027-01-03",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Temporary one-year engagement on power-distribution projects; reports give about 163-184 vacancies, mostly Field Supervisor, and a maximum age of 58. Apply online. From news reports; confirm on the official notice.",
+   "notice": "https://www.wapcos.co.in/",
+   "noticePdf": false,
+   "org": "WAPCOS Limited",
+   "posts": null,
+   "quals": [
+    "dip",
+    "grad",
+    "eng",
+    "pg"
+   ],
+   "ref": "WAPCOS/HR/TPI & RDSS/TECH/2026",
+   "state": "All India",
+   "subjects": [
+    "Electrical & Electronics",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Computer Science",
+    "Commerce & Accounts",
+    "Management"
+   ],
+   "title": "Field Supervisor, Field Engineer, Team Leader, Technical Expert and other contract posts (TPI & RDSS projects)",
+   "type": "PSU",
+   "id": "wapcos-tpi-rdss-field-supervisor-2026"
   },
   {
    "added": "2026-11-26T02:40:00Z",
