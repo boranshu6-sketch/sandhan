@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T04:47:55+05:30",
+ "updated": "2026-12-15T05:55:16+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -9993,6 +9993,28 @@
    "type": "Central Govt",
    "verified": true,
    "id": "niperg-direct-phd-winter-2026"
+  },
+  {
+   "added": "2026-12-15T06:35:00+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lastDate": "2027-01-11",
+   "notes": "Five-year contract at Level 17 (Rs 2,25,000 fixed); PhD with 25 years' teaching/research experience including 5 years as Professor at Level 14 or above, age up to 60. Apply by hard copy and email to the Department of Pharmaceuticals. From news reports; confirm on the official notice.",
+   "notice": "https://niperguwahati.ac.in/permanent_recruitment.html",
+   "noticePdf": false,
+   "org": "NIPER Guwahati (Department of Pharmaceuticals)",
+   "posts": 1,
+   "quals": [
+    "phd"
+   ],
+   "ref": "NIPERG/2026/DIR-RECTT/01",
+   "state": "Assam",
+   "subjects": [
+    "Pharmacy"
+   ],
+   "title": "Director",
+   "type": "Central Govt",
+   "id": "niperg-director-2027"
   },
   {
    "added": "2026-11-22T04:00:00Z",
