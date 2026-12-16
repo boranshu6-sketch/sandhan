@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T13:52:46+05:30",
+ "updated": "2026-12-16T14:56:01+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -207,6 +207,29 @@
    "title": "Managing Director",
    "type": "State Govt",
    "id": "agcl-managing-director-2026"
+  },
+  {
+   "added": "2026-12-16T14:55:09+05:30",
+   "apply": "https://aiimsbhubaneswar.nic.in/",
+   "field": "Health",
+   "lastDate": "2027-01-04",
+   "lastTime": "4 Jan 2027",
+   "notes": "Online applications open 21 Dec 2026. MD/MS/DNB in the subject, age up to 45; fee Rs 1,770 (SC/ST/EWS Rs 1,416, PwBD nil). Interview date to be notified. From news reports; confirm on the official notice.",
+   "notice": "https://aiimsbhubaneswar.nic.in/",
+   "noticePdf": false,
+   "org": "AIIMS Bhubaneswar",
+   "posts": 87,
+   "quals": [
+    "med"
+   ],
+   "ref": "DEANAC-25012/1/2023-DEAN ACADEMIC/7231",
+   "state": "Odisha",
+   "subjects": [
+    "Nursing & Medicine"
+   ],
+   "title": "Senior Resident (Non-Academic), 34 departments",
+   "type": "Central Govt",
+   "id": "aiims-bbsr-sr-nonacad-87-2027"
   },
   {
    "added": "2026-11-22T04:02:00Z",
@@ -5088,6 +5111,37 @@
    "id": "dst-csri-pdf-2026"
   },
   {
+   "added": "2026-12-16T14:55:09+05:30",
+   "apply": "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8748",
+   "country": "Denmark",
+   "field": "Teaching & Research",
+   "kind": [
+    "phd"
+   ],
+   "lab": true,
+   "lastDate": "2026-12-21",
+   "lastIST": "04:29",
+   "lastTime": "4:29 AM IST, 21 Dec (11:59 PM Danish time, 20 Dec)",
+   "notes": "3-year post from 1 April 2027. Two-year master's in materials science, physics, chemistry or related engineering; you may apply before the degree is awarded. From news reports; confirm on the official notice.",
+   "notice": "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8748",
+   "noticePdf": false,
+   "org": "Technical University of Denmark (DTU), DTU Nanolab",
+   "posts": 1,
+   "quals": [
+    "pg"
+   ],
+   "ref": "",
+   "state": "International",
+   "subjects": [
+    "Materials Science",
+    "Physics",
+    "Chemistry"
+   ],
+   "title": "PhD scholarship in thin-film Zintl phosphides",
+   "type": "International",
+   "id": "dtu-phd-zintl-phosphides-2026"
+  },
+  {
    "added": "2026-12-11T21:05:00+05:30",
    "apply": "https://www.du.ac.in/",
    "field": "Engineering & Technical",
@@ -5378,6 +5432,31 @@
    "title": "Insurance Medical Officer Grade-II (from UPSC CMSE-2025 Pratibha Setu list)",
    "type": "Central Govt",
    "id": "esic-imo-gr2-cmse2025"
+  },
+  {
+   "added": "2026-12-16T14:55:09+05:30",
+   "apply": "",
+   "field": "Health",
+   "lastDate": "2026-12-19",
+   "lastIST": "13:00",
+   "lastTime": "1:00 PM IST (email); hard copy by 21 Dec 2026",
+   "notes": "Email the application by 1 PM on 19 Dec 2026; walk-in interview on 22 Dec 2026 at 9 AM. Age up to 69 for faculty and 45 for Senior Resident; fee Rs 500, nil for SC/ST, women, ex-servicemen and PwD. From news reports; confirm on the official notice.",
+   "notice": "https://esic.gov.in/recruitments",
+   "noticePdf": false,
+   "org": "ESIC Medical College & Hospital, Indore",
+   "posts": 77,
+   "quals": [
+    "med",
+    "pg"
+   ],
+   "ref": "Rolling Advertisement No. 10 of 2026",
+   "state": "Madhya Pradesh",
+   "subjects": [
+    "Nursing & Medicine"
+   ],
+   "title": "Professor (19), Associate Professor (29), Assistant Professor (6) & Senior Resident (23), contract",
+   "type": "Central Govt",
+   "id": "esic-indore-faculty-sr-77-10-2026"
   },
   {
    "added": "2026-11-26T19:10:00+05:30",
@@ -6592,6 +6671,31 @@
    "title": "Executives (19), Non-Executives (40) and Fixed Term Contract posts (21)",
    "type": "PSU",
    "id": "hurl-e-06-26-80-posts-2026"
+  },
+  {
+   "added": "2026-12-16T14:55:09+05:30",
+   "apply": "https://recruit.barc.gov.in/",
+   "field": "Health",
+   "lastDate": "2027-01-06",
+   "lastTime": "6 Jan 2027",
+   "notes": "Online applications from 7 Dec 2026. Medical officer: MBBS with 1 year of experience, age 18-35, fee Rs 500; Nurse: B.Sc Nursing or GNM diploma, age 18-30, fee Rs 150. From news reports; confirm on the official notice.",
+   "notice": "https://www.hwb.gov.in/sites/default/files/2026-12/hwb_advt._hwb-1-2026_04.12.2026_final_uploaded.pdf",
+   "noticePdf": true,
+   "org": "Heavy Water Board (HWB), Department of Atomic Energy",
+   "posts": 15,
+   "quals": [
+    "med",
+    "dip",
+    "grad"
+   ],
+   "ref": "",
+   "state": "All India",
+   "subjects": [
+    "Nursing & Medicine"
+   ],
+   "title": "Scientific Officer-C (General Duty Medical Officer) (6) & Nurse-A (9)",
+   "type": "Central Govt",
+   "id": "hwb-mo-nurse-15-2027"
   },
   {
    "added": "2026-12-16T11:54:29+05:30",
@@ -10477,6 +10581,34 @@
    "id": "lcc-lakhimpur-ap-2026"
   },
   {
+   "added": "2026-12-16T14:55:09+05:30",
+   "apply": "https://careers.universiteitleiden.nl/job/Leiden-PhD-Candidate-in-Philosophy-of-Physics/1457589533/",
+   "country": "Netherlands",
+   "field": "Teaching & Research",
+   "kind": [
+    "phd"
+   ],
+   "lastDate": "2027-01-24",
+   "lastTime": "24 Jan 2027",
+   "notes": "Fully funded 4-year post from 1 July 2027, EUR 3,204-4,051 gross per month. MSc in Philosophy with advanced undergraduate physics, or MSc in Physics with advanced undergraduate philosophy. From news reports; confirm on the official notice.",
+   "notice": "https://careers.universiteitleiden.nl/job/Leiden-PhD-Candidate-in-Philosophy-of-Physics/1457589533/",
+   "noticePdf": false,
+   "org": "Leiden University, Institute for Philosophy",
+   "posts": 1,
+   "quals": [
+    "pg"
+   ],
+   "ref": "",
+   "state": "International",
+   "subjects": [
+    "Arts & Humanities",
+    "Physics"
+   ],
+   "title": "PhD Candidate in Philosophy of Physics (REALDIMENSIONS, ERC project)",
+   "type": "International",
+   "id": "leiden-phd-philosophy-physics-2027"
+  },
+  {
    "added": "2026-12-02T17:50:00+05:30",
    "apply": "",
    "field": "Teaching & Research",
@@ -10580,6 +10712,36 @@
    "title": "Assistant Professor",
    "type": "State Govt",
    "id": "ltk-college-2026"
+  },
+  {
+   "added": "2026-12-16T14:55:09+05:30",
+   "apply": "https://vacancies.maastrichtuniversity.nl/job/Maastricht-PhD-Candidate-in-3D-integrative-mass-spectrometry-based-molecular-imaging-and-automation/1380200857/",
+   "country": "Netherlands",
+   "field": "Teaching & Research",
+   "kind": [
+    "phd"
+   ],
+   "lab": true,
+   "lastDate": "2027-01-15",
+   "lastTime": "15 Jan 2027",
+   "notes": "MSc in analytical chemistry, biomedical engineering, physics, bioimaging or computational biology, completed or nearly completed. EUR 3,204-4,051 gross per month; 1 year with prospect of a 3-year extension. From news reports; confirm on the official notice.",
+   "notice": "https://vacancies.maastrichtuniversity.nl/job/Maastricht-PhD-Candidate-in-3D-integrative-mass-spectrometry-based-molecular-imaging-and-automation/1380200857/",
+   "noticePdf": false,
+   "org": "Maastricht University, M4i Institute",
+   "posts": 1,
+   "quals": [
+    "pg"
+   ],
+   "ref": "",
+   "state": "International",
+   "subjects": [
+    "Chemistry",
+    "Physics",
+    "Life Sciences"
+   ],
+   "title": "PhD Candidate in 3D integrative mass spectrometry-based molecular imaging",
+   "type": "International",
+   "id": "maastricht-phd-3d-molecular-imaging-2027"
   },
   {
    "added": "2026-12-16T12:54:27+05:30",
@@ -10806,6 +10968,30 @@
    "title": "Senior Manager (1), Manager (5), Assistant Manager (6), Senior Assistant (7), Junior Assistant (10)",
    "type": "Private",
    "id": "mcc-bank-mangalore-29-2026"
+  },
+  {
+   "added": "2026-12-16T14:55:09+05:30",
+   "apply": "https://rpa.meghalaya.gov.in",
+   "field": "Teaching & Research",
+   "lastDate": "2027-01-10",
+   "lastIST": "17:00",
+   "lastTime": "5:00 PM IST",
+   "notes": "Master's degree in Khasi or Garo with 55% marks (5% relaxation for SC/ST). Age up to 32 on 1 Jan 2026, relaxed by 5 years for SC/ST; fee Rs 460, half for SC/ST of Meghalaya. From news reports; confirm on the official notice.",
+   "notice": "https://megeducation.gov.in/edu_dept/notices_and_circulars/2026/KHASI%20%26%20GARO%20MERB%20Advertisement.pdf",
+   "noticePdf": true,
+   "org": "Meghalaya Education Recruitment Board (MERB)",
+   "posts": 9,
+   "quals": [
+    "pg"
+   ],
+   "ref": "",
+   "state": "Meghalaya",
+   "subjects": [
+    "Arts & Humanities"
+   ],
+   "title": "Assistant Professor / Lecturer (Khasi 4, Garo 5)",
+   "type": "State Govt",
+   "id": "merb-khasi-garo-lecturer-9-2027"
   },
   {
    "added": "2026-11-28T06:52:00+05:30",
@@ -12168,6 +12354,57 @@
    "title": "Junior Research Fellow, DST project on portable VIS-NIR spectrometer (Applied Sciences)",
    "type": "Central Govt",
    "id": "nit-delhi-jrf-spectrometer-2026"
+  },
+  {
+   "added": "2026-12-16T14:55:09+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": null,
+   "lastTime": "Rolling; applications reviewed by the 30th of each month",
+   "notes": "Rolling advertisement with no fixed last date; apply through the online form given in the notice. B.Tech or M.Tech with 60% or 6.5 CGPA; NET/GATE needed for JRF. Pay Rs 37,000 with NET/GATE or Rs 30,000 without, plus 20% HRA. From news reports; confirm on the official notice.",
+   "notice": "https://nitgoa.ac.in/uploads/Advt-Pr2,3-ANRF%208dec2026.pdf",
+   "noticePdf": true,
+   "org": "National Institute of Technology Goa",
+   "posts": 3,
+   "quals": [
+    "eng",
+    "res"
+   ],
+   "ref": "NITGOA/DEANR&C/Project Manpower/2026/OW/02",
+   "state": "Goa",
+   "subjects": [
+    "Electrical & Electronics"
+   ],
+   "title": "Project Associate-I (2) & JRF / Project Associate (1), ANRF projects, Electrical and Electronics Engineering",
+   "type": "Central Govt",
+   "id": "nit-goa-jrf-pa1-anrf-ow02-2026"
+  },
+  {
+   "added": "2026-12-16T14:55:09+05:30",
+   "apply": "https://faculty.recruitment.nitm.ac.in/",
+   "field": "Teaching & Research",
+   "lastDate": "2027-01-04",
+   "lastIST": "23:59",
+   "lastTime": "11:59 PM IST (online); hard copy by 6 Jan 2027",
+   "notes": "Reserved as CSE Professor EWS, Education Professor UR and Management Assistant Professor OBC. PhD required; 10 years after PhD (or 13 in total) for Professor and 3 years (or 6 in total) for Assistant Professor. Fee Rs 1,000, nil for SC/ST/PwD and women. From news reports; confirm on the official notice.",
+   "notice": "https://nitm.ac.in/news_details.php?p=1850",
+   "noticePdf": false,
+   "org": "National Institute of Technology (NIT) Meghalaya, Sohra",
+   "posts": 3,
+   "quals": [
+    "phd"
+   ],
+   "ref": "",
+   "state": "Meghalaya",
+   "subjects": [
+    "Computer Science",
+    "Education",
+    "Management"
+   ],
+   "title": "Professor (Computer Science 1, Education 1) & Assistant Professor Grade I (Management 1)",
+   "type": "Central Govt",
+   "id": "nit-meghalaya-faculty-3-2027"
   },
   {
    "added": "2026-11-25T19:05:00+05:30",
@@ -14785,6 +15022,36 @@
    "title": "Junior Engineer (Civil, Mechanical, Electrical) Combined Recruitment 2026",
    "type": "State Govt",
    "id": "rssb-je-combined-1909-2026"
+  },
+  {
+   "added": "2026-12-16T14:55:09+05:30",
+   "apply": "https://euraxess.ec.europa.eu/jobs/484300",
+   "country": "Netherlands",
+   "field": "Teaching & Research",
+   "kind": [
+    "phd"
+   ],
+   "lab": true,
+   "lastDate": "2027-01-12",
+   "lastIST": "04:30",
+   "lastTime": "4:30 AM IST, 12 Jan (23:00 UTC, 11 Jan)",
+   "notes": "Recent master's in chemical or medical physics; no doctorate, and the MSCA mobility rule applies. IELTS 6.5 or TOEFL iBT 92 needed unless exempt. From news reports; confirm on the official notice.",
+   "notice": "https://euraxess.ec.europa.eu/jobs/484300",
+   "noticePdf": false,
+   "org": "University of Groningen, Faculty of Science and Engineering",
+   "posts": 1,
+   "quals": [
+    "pg"
+   ],
+   "ref": "",
+   "state": "International",
+   "subjects": [
+    "Physics",
+    "Chemistry"
+   ],
+   "title": "PhD Candidate, optical spectroscopy for sepsis and hyperinflammation detection (MSCA network)",
+   "type": "International",
+   "id": "rug-phd-optical-spectroscopy-sepsis-2027"
   },
   {
    "added": "2026-12-10T23:58:00+05:30",
@@ -17525,6 +17792,34 @@
    "id": "uu-phd-theoretical-physics-3-2027"
   },
   {
+   "added": "2026-12-16T14:55:09+05:30",
+   "apply": "https://werkenbij.uva.nl/en/vacancies/phd-position-digital-twin-classic-quantum-networks-netherlands-15712",
+   "country": "Netherlands",
+   "field": "Teaching & Research",
+   "kind": [
+    "phd"
+   ],
+   "lastDate": "2027-01-31",
+   "lastTime": "31 Jan 2027",
+   "notes": "Master's in computer science, electrical/computer engineering or network engineering, completed or nearly completed. EUR 3,204-4,051 gross per month; 4 years, starting as soon as possible. From news reports; confirm on the official notice.",
+   "notice": "https://werkenbij.uva.nl/en/vacancies/phd-position-digital-twin-classic-quantum-networks-netherlands-15712",
+   "noticePdf": false,
+   "org": "University of Amsterdam, Faculty of Science",
+   "posts": 1,
+   "quals": [
+    "pg"
+   ],
+   "ref": "",
+   "state": "International",
+   "subjects": [
+    "Computer Science",
+    "Electrical & Electronics"
+   ],
+   "title": "PhD position on digital twins of classical and quantum networks",
+   "type": "International",
+   "id": "uva-phd-digital-twin-quantum-networks-2027"
+  },
+  {
    "added": "2026-11-23T13:50:00+05:30",
    "apply": "https://www.academictransfer.com/en/jobs/365387/phd-position-in-computational-nano-electrochemistry/apply/",
    "country": "Netherlands",
@@ -17723,17 +18018,18 @@
    "added": "2026-11-26T12:30:00Z",
    "apply": "https://recruitment.purabi.coop/jobs",
    "field": "Agriculture",
-   "lastDate": "2026-12-15",
-   "notes": "Sr. Assistant/Supervisor needs a full-time B.Sc (Agriculture) with two years' fodder or field work; Assistant-I needs ITI (Electrician or Fitter) with one year's experience. Apply online from 26 Nov to 15 Dec 2026. From news reports; confirm on the official notice.",
+   "lastDate": "2026-12-21",
+   "lastTime": "21 Dec 2026 (Sr. Assistant/Supervisor only)",
+   "notes": "Last date extended to 21 Dec 2026 for Sr. Assistant/Supervisor (1 post, Dima Hasao; B.Sc Agriculture with two years' fodder or field work). Applications for Assistant-I (2 posts, Changsari) closed on 15 Dec 2026. From news reports; confirm on the official notice.",
    "notice": "https://recruitment.purabi.coop/files/REOI_WAMUL_%20November%202026%20.pdf",
    "noticePdf": true,
    "org": "West Assam Milk Producers' Co-operative Union Ltd (WAMUL, Purabi Dairy), Guwahati",
-   "posts": 2,
+   "posts": 3,
    "quals": [
     "iti",
     "grad"
    ],
-   "ref": "",
+   "ref": "REOI No. WAMUL/2026-27/18",
    "state": "Assam",
    "subjects": [
     "Agriculture",
