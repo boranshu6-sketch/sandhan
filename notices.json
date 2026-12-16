@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T09:03:33+05:30",
+ "updated": "2026-12-16T09:58:06+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -702,6 +702,32 @@
    "title": "DevOps & Cloud Specialist, Storage & DR Expert, Network & Security Specialist, Trainee Software Engineer",
    "type": "State Govt",
    "id": "amtron-it-professionals-dec-2026"
+  },
+  {
+   "added": "2026-12-16T09:57:32+05:30",
+   "apply": "https://careers.amuonline.ac.in",
+   "field": "Teaching & Research",
+   "lab": false,
+   "lastDate": "2026-12-22",
+   "lastIST": null,
+   "lastTime": "Midnight, 22 Dec",
+   "notes": "Master's in German with 55% marks and NET, or a qualifying Ph.D.; fee Rs 500 (PwD exempt). Apply online and send the printed copy; interview on 4 Jan 2027. From news reports; confirm on the official notice.",
+   "notice": "https://api.amu.ac.in/storage/file/8012/notice-and-circular/1797318489.pdf",
+   "noticePdf": true,
+   "org": "Aligarh Muslim University (AMU)",
+   "posts": 1,
+   "quals": [
+    "pg",
+    "phd"
+   ],
+   "ref": "Advt. No. 07/2026",
+   "state": "Uttar Pradesh",
+   "subjects": [
+    "Arts & Humanities"
+   ],
+   "title": "Assistant Professor (German), contractual, Department of Foreign Languages",
+   "type": "Central Govt",
+   "id": "amu-ap-german-contract-07-2026"
   },
   {
    "added": "2026-12-02T10:30:00+05:30",
@@ -2009,6 +2035,31 @@
    "id": "bkm-bongaigaon-ap-ja-2026"
   },
   {
+   "added": "2026-12-16T09:57:32+05:30",
+   "apply": "",
+   "field": "Health",
+   "lab": false,
+   "lastDate": "2027-01-04",
+   "lastIST": "16:00",
+   "lastTime": "4:00 PM IST",
+   "notes": "Only for retired non-gazetted railway employees of the same cadre, maximum age 65. Apply by registered or speed post in the Annexure-A format. From news reports; confirm on the official notice.",
+   "notice": "https://blw.indianrailways.gov.in/admin/cms/downloadCmsDoc?path=/opt/mount/pu/blw/department/Features/1797250529122Para-Medical_Notification.pdf",
+   "noticePdf": true,
+   "org": "Banaras Locomotive Works (BLW), Varanasi",
+   "posts": 16,
+   "quals": [],
+   "ref": "27/85/56E/Medi/Contract/Part-IV",
+   "state": "Uttar Pradesh",
+   "subjects": [
+    "Nursing & Medicine",
+    "Pharmacy",
+    "Medical Lab Technology"
+   ],
+   "title": "Staff Nurse (6), Dresser (5), Pharmacist (2), Lab Assistant (2) & Radiographer (1), re-engagement of retired railway staff",
+   "type": "Central Govt",
+   "id": "blw-paramedical-retired-16-2027"
+  },
+  {
    "added": "2026-12-12T03:55:00+05:30",
    "apply": "",
    "field": "Health",
@@ -3012,6 +3063,38 @@
    "id": "college-principals-2026"
   },
   {
+   "added": "2026-12-16T09:57:32+05:30",
+   "apply": "https://www.ku.dk/interact/apply",
+   "country": "Denmark",
+   "field": "Teaching & Research",
+   "kind": [
+    "phd"
+   ],
+   "lab": true,
+   "lastDate": "2027-01-25",
+   "lastIST": "04:29",
+   "lastTime": "4:29 AM IST, 25 Jan (11:59 PM CET, 24 Jan)",
+   "notes": "Master's degree with no more than four years of experience since, no doctorate, and no more than 12 months in Denmark in the last 36 months. Funded for 36 months; use the programme's mandatory templates. Details are from the programme's Nature Careers advertisement; confirm on the official page.",
+   "notice": "https://www.ku.dk/interact/calls-for-fellowship",
+   "noticePdf": false,
+   "org": "University of Copenhagen, Technical University of Denmark and Danish Cancer Institute",
+   "posts": 35,
+   "quals": [
+    "pg"
+   ],
+   "ref": "",
+   "state": "International",
+   "subjects": [
+    "Chemistry",
+    "Physics",
+    "Life Sciences",
+    "Biotechnology"
+   ],
+   "title": "INTERACT Marie Skłodowska-Curie PhD fellowships (up to 35)",
+   "type": "International",
+   "id": "copenhagen-interact-msca-phd-2027"
+  },
+  {
    "added": "2026-11-25T06:30:00Z",
    "apply": "https://www.cpcl.co.in",
    "field": "Engineering & Technical",
@@ -3526,6 +3609,43 @@
    "title": "Multi Tasking Staff (23), Security Assistant (3), Security Officer (1), Driver (1) & Junior Hindi Translator (1)",
    "type": "Central Govt",
    "id": "csir-mts-driver-29-2026"
+  },
+  {
+   "added": "2026-12-16T09:57:32+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2027-01-04",
+   "lastIST": "11:00",
+   "lastTime": "Report by 10:00 AM, no entry after 11:00 AM IST",
+   "notes": "Walk-in on 28 Dec 2026 (Senior Project Associate and Project Associate-I, Area-I), 29 Dec (Project Scientist-I, other Area-I posts) and 4 Jan 2027 (Areas II to V). Maximum age 40 for Senior Project Associate and 35 for other posts; pay Rs 18,000 to Rs 56,000 plus HRA. From news reports; confirm on the official notice.",
+   "notice": "https://nbri.res.in/uploads/RecruitmentFile/1797256804.pdf",
+   "noticePdf": true,
+   "org": "CSIR-National Botanical Research Institute (NBRI), Lucknow",
+   "posts": 38,
+   "quals": [
+    "grad",
+    "dip",
+    "pg",
+    "res",
+    "phd"
+   ],
+   "ref": "Advt. No. 13/Project/2026",
+   "state": "Uttar Pradesh",
+   "subjects": [
+    "Botany",
+    "Chemistry",
+    "Biochemistry",
+    "Biotechnology",
+    "Microbiology",
+    "Life Sciences",
+    "Pharmacy",
+    "Agriculture",
+    "Computer Science"
+   ],
+   "title": "Project Scientist-I (2), Senior Project Associate (5), Project Associate-I (20) & Project Assistant (11), walk-in",
+   "type": "Central Govt",
+   "id": "csir-nbri-project-13-walkin-2026"
   },
   {
    "added": "2026-11-27T18:05:00+05:30",
@@ -5106,6 +5226,32 @@
    "id": "gail-cgm-law-2026"
   },
   {
+   "added": "2026-12-16T09:57:32+05:30",
+   "apply": "",
+   "field": "Health",
+   "lab": false,
+   "lastDate": "2026-12-22",
+   "lastIST": "10:00",
+   "lastTime": "Walk-in from 10:00 AM IST",
+   "notes": "Walk-in on 21 Dec 2026 for full-time medical officers (MBBS, Rs 1,04,000 per month) and 22 Dec for part-time consultants. No fee. From news reports; confirm on the official notice.",
+   "notice": "https://www.gailonline.com/careers/currentOpnning/FINAL-DETAILED-ADVERTISEMENT-08.12.2026.pdf",
+   "noticePdf": true,
+   "org": "GAIL (India) Limited, Vijaipur",
+   "posts": 15,
+   "quals": [
+    "med",
+    "pg"
+   ],
+   "ref": "GAIL/VIJP/MED/CONSUL/2/2026",
+   "state": "Madhya Pradesh",
+   "subjects": [
+    "Nursing & Medicine"
+   ],
+   "title": "Shift Duty Medical Officer (4), General Duty Medical Officer (1) & part-time specialist consultants (10), walk-in",
+   "type": "PSU",
+   "id": "gail-vijaipur-medical-consultant-dec-2026"
+  },
+  {
    "added": "2026-12-05T13:20:00+05:30",
    "apply": "",
    "field": "Teaching & Research",
@@ -5447,6 +5593,37 @@
    "type": "International",
    "verified": true,
    "id": "goettingen-phd-theochem-3424-2026"
+  },
+  {
+   "added": "2026-12-16T09:57:32+05:30",
+   "apply": "",
+   "country": "Germany",
+   "field": "Teaching & Research",
+   "kind": [
+    "phd"
+   ],
+   "lab": false,
+   "lastDate": "2027-01-13",
+   "lastIST": "00:30",
+   "lastTime": "12:30 AM IST, 13 Jan (8:00 PM CET, 12 Jan)",
+   "notes": "Master's in Chemistry, Physics or a related subject; 50% E13 TV-L for three years from 1 March 2027. Apply by email in a single PDF with CV, motivation letter and two references. Details read on the German Federal Employment Agency listing; confirm on the university notice.",
+   "notice": "https://www.uni-goettingen.de/de/644546.html?details=3433",
+   "noticePdf": false,
+   "org": "Georg-August-Universität Göttingen, Faculty of Chemistry",
+   "posts": 2,
+   "quals": [
+    "pg"
+   ],
+   "ref": "Job-ID 3433",
+   "state": "International",
+   "subjects": [
+    "Chemistry",
+    "Physics"
+   ],
+   "title": "PhD positions, Theoretical Chemistry (Mata group)",
+   "type": "International",
+   "verified": true,
+   "id": "goettingen-phd-theochem-mata-3433-2027"
   },
   {
    "added": "2026-12-16T08:01:30+05:30",
@@ -5965,6 +6142,31 @@
    "title": "Executives (19), Non-Executives (40) and Fixed Term Contract posts (21)",
    "type": "PSU",
    "id": "hurl-e-06-26-80-posts-2026"
+  },
+  {
+   "added": "2026-12-16T09:57:32+05:30",
+   "apply": "",
+   "field": "Agriculture",
+   "lab": false,
+   "lastDate": "2027-01-04",
+   "lastIST": "09:30",
+   "lastTime": "Report by 9:30 AM IST",
+   "notes": "M.Sc in Fruit Science or Horticulture; maximum age 35 (men) or 40 (women); Rs 42,000 per month until 31 March 2027. Email the filled form before 4 Jan 2027, then attend the interview that day. From news reports; confirm on the official notice.",
+   "notice": "https://iari.res.in/files/jobs/YP_II_Fruits_Horticultural_Technology_15122026.pdf",
+   "noticePdf": true,
+   "org": "ICAR-Indian Agricultural Research Institute (IARI), New Delhi",
+   "posts": 1,
+   "quals": [
+    "pg"
+   ],
+   "ref": "",
+   "state": "Delhi",
+   "subjects": [
+    "Agriculture"
+   ],
+   "title": "Young Professional-II, DUS Centre for Lemon and Pummelo (walk-in 4 Jan 2027)",
+   "type": "Central Govt",
+   "id": "iari-fruits-yp2-walkin-jan-2027"
   },
   {
    "added": "2026-12-16T09:03:02+05:30",
@@ -7913,6 +8115,36 @@
    "id": "iitism-jrf-texmin-srdp1422g-2026"
   },
   {
+   "added": "2026-12-16T09:57:32+05:30",
+   "apply": "https://apply.iitjammu.ac.in/#/home",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2027-01-15",
+   "lastIST": null,
+   "lastTime": "",
+   "notes": "M.Sc or B.Tech with 55% marks and NET or GATE as per CSIR rules; maximum age 28, relaxable by 5 years. Rs 37,000 per month; apply online. From news reports; confirm on the official notice.",
+   "notice": "https://iitjammu.ac.in/Advertisements/Contract/2026/IITJRP-10040026-27A-70.pdf",
+   "noticePdf": true,
+   "org": "IIT Jammu",
+   "posts": 1,
+   "quals": [
+    "pg",
+    "eng",
+    "res"
+   ],
+   "ref": "IITJ/RP-100400/26-27/A-70",
+   "state": "Jammu and Kashmir",
+   "subjects": [
+    "Chemistry",
+    "Physics",
+    "Materials Science",
+    "Chemical Engineering"
+   ],
+   "title": "Junior Research Fellow, CSIR project on sulfide solid electrolytes for batteries (Materials Engineering)",
+   "type": "Central Govt",
+   "id": "iitjammu-jrf-materials-solid-battery-2027"
+  },
+  {
    "added": "2026-12-16T09:03:02+05:30",
    "apply": "https://apply.iitjammu.ac.in/#/home",
    "field": "Teaching & Research",
@@ -8041,6 +8273,127 @@
    "title": "JRF, hybrid wire arc additive manufacturing of aluminium alloy (Applied Materials project)",
    "type": "Central Govt",
    "id": "iitkgp-jrf-waa-104-2026"
+  },
+  {
+   "added": "2026-12-16T09:57:32+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-25",
+   "lastIST": "23:59",
+   "lastTime": "11:59 PM IST",
+   "notes": "Project post advertised on 25 Nov 2026. Dates are from the IIT Roorkee project jobs page; read the advertisement for qualification, age and pay.",
+   "notice": "https://iitr.ac.in/Careers/static/Project_Jobs/PH/2026/adv27112026.pdf",
+   "noticePdf": true,
+   "org": "IIT Roorkee",
+   "posts": null,
+   "quals": [
+    "res"
+   ],
+   "ref": "",
+   "state": "Uttarakhand",
+   "title": "Junior Research Fellow (CSST)",
+   "type": "Central Govt",
+   "id": "iitr-jrf-csst-dec-2026"
+  },
+  {
+   "added": "2026-12-16T09:57:32+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": false,
+   "lastDate": "2026-12-22",
+   "lastIST": "23:59",
+   "lastTime": "11:59 PM IST",
+   "notes": "Project post advertised on 8 Dec 2026. Dates are from the IIT Roorkee project jobs page; read the advertisement for qualification, age and pay.",
+   "notice": "https://iitr.ac.in/Careers/static/Project_Jobs/HSS/2026/adv111220261.pdf",
+   "noticePdf": true,
+   "org": "IIT Roorkee",
+   "posts": null,
+   "quals": [
+    "res"
+   ],
+   "ref": "",
+   "state": "Uttarakhand",
+   "subjects": [
+    "Arts & Humanities",
+    "Social Sciences"
+   ],
+   "title": "Project Fellow, Humanities and Social Sciences",
+   "type": "Central Govt",
+   "id": "iitr-pf-hss-dec-2026"
+  },
+  {
+   "added": "2026-12-16T09:57:32+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-24",
+   "lastIST": "17:00",
+   "lastTime": "5:00 PM IST",
+   "notes": "Project post advertised on 12 Dec 2026. Dates are from the IIT Roorkee project jobs page; read the advertisement for qualification, age and pay.",
+   "notice": "https://iitr.ac.in/Careers/static/Project_Jobs/BSBE/2026/adv15122026.pdf",
+   "noticePdf": true,
+   "org": "IIT Roorkee",
+   "posts": null,
+   "quals": [
+    "res"
+   ],
+   "ref": "",
+   "state": "Uttarakhand",
+   "subjects": [
+    "Life Sciences",
+    "Biotechnology"
+   ],
+   "title": "Project Research Scientist-I (Non-Medical), Biosciences and Bioengineering",
+   "type": "Central Govt",
+   "id": "iitr-prs1-bsbe-dec-2026"
+  },
+  {
+   "added": "2026-12-16T09:57:32+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": false,
+   "lastDate": "2026-12-19",
+   "lastIST": "17:00",
+   "lastTime": "5:00 PM IST",
+   "notes": "Project post advertised on 27 Nov 2026. Dates are from the IIT Roorkee project jobs page; read the advertisement for qualification, age and pay.",
+   "notice": "https://iitr.ac.in/Careers/static/Project_Jobs/HRE/2026/adv021220263.pdf",
+   "noticePdf": true,
+   "org": "IIT Roorkee",
+   "posts": null,
+   "quals": [
+    "res"
+   ],
+   "ref": "",
+   "state": "Uttarakhand",
+   "title": "Research Associate (HRE department)",
+   "type": "Central Govt",
+   "id": "iitr-ra-hre-dec-2026"
+  },
+  {
+   "added": "2026-12-16T09:57:32+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": false,
+   "lastDate": "2026-12-20",
+   "lastIST": "17:00",
+   "lastTime": "5:00 PM IST",
+   "notes": "Project post advertised on 7 Dec 2026. Dates are from the IIT Roorkee project jobs page; read the advertisement for qualification, age and pay.",
+   "notice": "https://iitr.ac.in/Careers/static/Project_Jobs/HSS/2026/adv11122026.pdf",
+   "noticePdf": true,
+   "org": "IIT Roorkee",
+   "posts": null,
+   "quals": [
+    "res"
+   ],
+   "ref": "",
+   "state": "Uttarakhand",
+   "subjects": [
+    "Economics"
+   ],
+   "title": "Research Associate (Public Finance), Humanities and Social Sciences",
+   "type": "Central Govt",
+   "id": "iitr-ra-public-finance-dec-2026"
   },
   {
    "added": "2026-12-13T07:10:00+05:30",
@@ -8399,6 +8752,39 @@
    "title": "Trade Apprentice (Attendant Operator, Boiler) & Technician Apprentice (Chemical, Instrumentation)",
    "type": "PSU",
    "id": "iocl-guwahati-refinery-apprentice-2026"
+  },
+  {
+   "added": "2026-12-16T09:57:32+05:30",
+   "apply": "https://apprenticeshipindia.gov.in/",
+   "field": "Apprenticeship",
+   "lab": false,
+   "lastDate": "2026-12-23",
+   "lastIST": "17:00",
+   "lastTime": "5:00 PM IST",
+   "notes": "Age 18 to 24 as on 30 Nov 2026; no fee; selection by marks without a written test. Register on NAPS (Instrumentation on NATS at nats.education.gov.in), then complete the IOCL form. From news reports; confirm on the official notice.",
+   "notice": "https://iocl.com/admin/img/Apprenticeships/Files/bcf78db881564b4dab66419f79a9a5e1.pdf",
+   "noticePdf": true,
+   "org": "Indian Oil Corporation Limited (IOCL), Mathura Refinery",
+   "posts": 59,
+   "quals": [
+    "iti",
+    "dip",
+    "grad"
+   ],
+   "ref": "",
+   "state": "Uttar Pradesh",
+   "subjects": [
+    "Physics",
+    "Chemistry",
+    "Mathematics",
+    "Mechanical Engineering",
+    "Electrical & Electronics",
+    "Commerce & Accounts",
+    "Arts & Humanities"
+   ],
+   "title": "Trade & Technician Apprentices (Attendant Operator, Fitter, Boiler, Instrumentation, Secretarial Assistant)",
+   "type": "PSU",
+   "id": "iocl-mathura-refinery-apprentice-59-2026"
   },
   {
    "added": "2026-12-05T07:20:00+05:30",
@@ -9324,6 +9710,38 @@
    "title": "Assistant Professor",
    "type": "State Govt",
    "id": "ltk-college-2026"
+  },
+  {
+   "added": "2026-12-16T09:57:32+05:30",
+   "apply": "",
+   "country": "Germany",
+   "field": "Teaching & Research",
+   "kind": [
+    "phd"
+   ],
+   "lab": true,
+   "lastDate": "2027-02-01",
+   "lastIST": "04:29",
+   "lastTime": "4:29 AM IST, 1 Feb (11:59 PM CET, 31 Jan)",
+   "notes": "Master's in chemistry, biochemistry, biophysics or a related subject; about EUR 3,253 gross per month from 1 March 2027. Apply by email in a single PDF. From news reports; confirm on the official notice.",
+   "notice": "https://euraxess.ec.europa.eu/jobs/487187",
+   "noticePdf": false,
+   "org": "Johannes Gutenberg University Mainz, Department of Chemistry",
+   "posts": 1,
+   "quals": [
+    "pg"
+   ],
+   "ref": "",
+   "state": "International",
+   "subjects": [
+    "Chemistry",
+    "Biochemistry",
+    "Life Sciences",
+    "Physics"
+   ],
+   "title": "PhD position, molecular communication in synthetic cells (Walther Lab)",
+   "type": "International",
+   "id": "mainz-phd-molcom-synthetic-cells-2027"
   },
   {
    "added": "2026-11-22T04:01:05Z",
@@ -11246,6 +11664,32 @@
    "id": "nituk-jrf-isro-respond-12-2026"
   },
   {
+   "added": "2026-12-16T09:57:32+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-28",
+   "lastIST": null,
+   "lastTime": "",
+   "notes": "M.Sc in Chemistry with 55% marks and NET or GATE; maximum age 28, relaxable by 5 years. Apply by email with the form and certificates in one PDF. From news reports; confirm on the official notice.",
+   "notice": "https://nitw.ac.in/api/static/files/JRF_07122026_2026-12-7-15-57-38.pdf",
+   "noticePdf": true,
+   "org": "National Institute of Technology Warangal",
+   "posts": 1,
+   "quals": [
+    "pg",
+    "res"
+   ],
+   "ref": "NITW/CY/CSIR-HRDG/EMR-II/RS-36053/JRF",
+   "state": "Telangana",
+   "subjects": [
+    "Chemistry"
+   ],
+   "title": "Junior Research Fellow, CSIR project on catalysts for polystyrene upcycling (Chemistry)",
+   "type": "Central Govt",
+   "id": "nitw-jrf-chem-polystyrene-2026"
+  },
+  {
    "added": "2026-11-22T07:45:00Z",
    "apply": "https://www.nlcindia.in",
    "field": "Engineering & Technical",
@@ -11665,6 +12109,31 @@
    "id": "ofk-dbw-tenure-54-2026"
   },
   {
+   "added": "2026-12-16T09:57:32+05:30",
+   "apply": "",
+   "field": "Admin & Clerical",
+   "lab": false,
+   "lastDate": "2027-01-10",
+   "lastIST": "23:59",
+   "lastTime": "11:59 PM IST",
+   "notes": "For persons retired at Chief Manager (Grade E) level or above, with 30 years of experience including 10 in land matters; maximum age 68. Rs 1,25,000 per month. From news reports; confirm on the official notice.",
+   "notice": "https://www.oil-india.com/download-advertisement-document?detail=NlVTLw==",
+   "noticePdf": true,
+   "org": "Oil India Limited (OIL)",
+   "posts": 1,
+   "quals": [
+    "grad"
+   ],
+   "ref": "HRAQ/CONT-EX-B/26-325",
+   "state": "Andhra Pradesh",
+   "subjects": [
+    "Any"
+   ],
+   "title": "Consultant (Land & Coordination), Andhra Pradesh",
+   "type": "PSU",
+   "id": "oil-consultant-land-coordination-26-325"
+  },
+  {
    "added": "2026-11-26T15:10:00+05:30",
    "apply": "",
    "field": "Engineering & Technical",
@@ -11819,6 +12288,31 @@
    "title": "Assistant Section Officer (Home Department, Secretariat Service)",
    "type": "State Govt",
    "id": "opsc-aso-2026"
+  },
+  {
+   "added": "2026-12-16T09:57:32+05:30",
+   "apply": "https://www.opsc.gov.in/",
+   "field": "Health",
+   "lab": false,
+   "lastDate": "2026-12-24",
+   "lastIST": "17:00",
+   "lastTime": "5:00 PM IST",
+   "notes": "MBBS with completed internship and registration; age 21 to 42 as on 1 Jan 2026. Online applications from 9 Dec 2026; fee Rs 700 (SC, ST and PwD exempt). From news reports; confirm on the official notice.",
+   "notice": "https://www.opsc.gov.in/",
+   "noticePdf": false,
+   "org": "Odisha Public Service Commission (OPSC)",
+   "posts": 58,
+   "quals": [
+    "med"
+   ],
+   "ref": "Advt. No. 16 of 2026-27",
+   "state": "Odisha",
+   "subjects": [
+    "Nursing & Medicine"
+   ],
+   "title": "Insurance Medical Officer (Labour & ESI Department)",
+   "type": "State Govt",
+   "id": "opsc-insurance-medical-officer-16-2026"
   },
   {
    "added": "2026-11-22T15:30:00Z",
@@ -14868,6 +15362,34 @@
    "id": "uoh-jrf-anrf-biochem-podocyte-2026"
   },
   {
+   "added": "2026-12-16T09:57:32+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-21",
+   "lastIST": "17:00",
+   "lastTime": "5:00 PM IST",
+   "notes": "M.Sc or M.Tech in life sciences or engineering, or a bachelor's degree in science or engineering with three years of experience; maximum age 30. Rs 27,000 per month plus HRA; no fee; apply by email. From news reports; confirm on the official notice.",
+   "notice": "https://uohyd.ac.in/careers-uoh/files/postings/12046.pdf",
+   "noticePdf": true,
+   "org": "University of Hyderabad",
+   "posts": 2,
+   "quals": [
+    "grad",
+    "pg"
+   ],
+   "ref": "NK/ANRF-ARG/2025/005748/LS/LA-Advt-1",
+   "state": "Telangana",
+   "subjects": [
+    "Life Sciences",
+    "Biotechnology",
+    "Zoology"
+   ],
+   "title": "Laboratory Assistant, ANRF project (Department of Animal Biology)",
+   "type": "Central Govt",
+   "id": "uoh-lab-assistant-anrf-animal-biology-2026"
+  },
+  {
    "added": "2026-12-16T09:03:02+05:30",
    "apply": "",
    "field": "Teaching & Research",
@@ -15780,6 +16302,31 @@
    "id": "wbpsc-ido-2026"
   },
   {
+   "added": "2026-12-16T09:57:32+05:30",
+   "apply": "https://psc.wb.gov.in/candidateOTRegistration.jsp",
+   "field": "Agriculture",
+   "lab": false,
+   "lastDate": "2026-12-27",
+   "lastIST": null,
+   "lastTime": "Afternoon closing; check the official notice",
+   "notes": "Madhyamik with the one-year Prani Sampad Bikash Prashikshan certificate; knowledge of Bengali or Nepali; age 18 to 45 as on 1 Jan 2024. Online applications from 7 Dec 2026. From news reports; confirm on the official notice.",
+   "notice": "https://psc.wb.gov.in/",
+   "noticePdf": false,
+   "org": "West Bengal Public Service Commission (WBPSC)",
+   "posts": 270,
+   "quals": [
+    "10"
+   ],
+   "ref": "Advt. No. 23/2024",
+   "state": "West Bengal",
+   "subjects": [
+    "Agriculture"
+   ],
+   "title": "Livestock Development Assistant",
+   "type": "State Govt",
+   "id": "wbpsc-livestock-dev-assistant-2026"
+  },
+  {
    "added": "2026-12-13T00:58:00+05:30",
    "apply": "https://psc.wb.gov.in/",
    "field": "Health",
@@ -15802,6 +16349,32 @@
    "title": "Veterinary Officer / Block Livestock Development Officer / Assistant Director, ARD (WBAH&VS)",
    "type": "State Govt",
    "id": "wbpsc-veterinary-officer-07-2026"
+  },
+  {
+   "added": "2026-12-16T09:57:32+05:30",
+   "apply": "https://psc.wb.gov.in/",
+   "field": "Health",
+   "lab": false,
+   "lastDate": "2026-12-28",
+   "lastIST": "15:00",
+   "lastTime": "3:00 PM IST",
+   "notes": "10+2 with science and a two-year Diploma in Veterinary Pharmacy; knowledge of Bengali or Nepali; age 18 to 44 as on 1 Jan 2026. No fee. From news reports; confirm on the official notice.",
+   "notice": "https://psc.wb.gov.in/",
+   "noticePdf": false,
+   "org": "West Bengal Public Service Commission (WBPSC)",
+   "posts": 100,
+   "quals": [
+    "12",
+    "dip"
+   ],
+   "ref": "Advt. No. 06/2026",
+   "state": "West Bengal",
+   "subjects": [
+    "Pharmacy"
+   ],
+   "title": "Veterinary Pharmacist",
+   "type": "State Govt",
+   "id": "wbpsc-veterinary-pharmacist-06-2026"
   },
   {
    "added": "2026-12-03T11:55:00+05:30",
