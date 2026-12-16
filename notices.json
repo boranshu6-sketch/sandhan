@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T15:54:27+05:30",
+ "updated": "2026-12-16T16:56:10+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -1923,6 +1923,34 @@
    "id": "beml-iti-trainee-20-2026"
   },
   {
+   "added": "2026-12-16T16:55:35+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-22",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Email a resume by 22 Dec; interview on 23 Dec 2026 at 10:30 AM. M.Sc with 65%, NET or GATE preferred; Rs 30,000 a month plus HRA; age limit 50. From news reports; confirm on the official notice.",
+   "notice": "https://buodisha.edu.in/wp-content/uploads/2026/12/Adobe-Scan-16-Dec-2026.pdf",
+   "noticePdf": true,
+   "org": "Berhampur University, Department of Environmental Science",
+   "posts": 1,
+   "quals": [
+    "pg"
+   ],
+   "ref": "",
+   "state": "Odisha",
+   "subjects": [
+    "Environmental Science",
+    "Geology",
+    "Chemistry",
+    "Physics"
+   ],
+   "title": "Project Associate-1, ammonia and methane emission inventory over North-East India (ANRF)",
+   "type": "State Govt",
+   "id": "berhampur-univ-pa1-ammonia-methane-ne-2026"
+  },
+  {
    "added": "2026-12-16T09:03:02+05:30",
    "apply": "",
    "field": "Health",
@@ -2894,6 +2922,36 @@
    "id": "cdfd-advt06-ao-to2-jma-2026"
   },
   {
+   "added": "2026-12-16T16:55:35+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-31",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Two posts at each level; apply online on the CDFD website. PhD or MD/MDS/MVSc; age limit 35 (Scientist-III), 40 (IV) or 45 (V). From news reports; confirm on the official notice.",
+   "notice": "https://cdfd.org.in/assets/300/2026/11/Announcements/Advt_04_2026.pdf",
+   "noticePdf": true,
+   "org": "BRIC-Centre for DNA Fingerprinting and Diagnostics (CDFD), Hyderabad",
+   "posts": 6,
+   "quals": [
+    "phd",
+    "med"
+   ],
+   "ref": "04/2026",
+   "state": "Telangana",
+   "subjects": [
+    "Life Sciences",
+    "Biotechnology",
+    "Chemistry",
+    "Computer Science",
+    "Nursing & Medicine"
+   ],
+   "title": "Scientist III, IV & V (Faculty)",
+   "type": "Central Govt",
+   "id": "cdfd-scientist-faculty-04-2026"
+  },
+  {
    "added": "2026-11-26T10:40:00Z",
    "apply": "https://careers.cdit.org",
    "field": "Engineering & Technical",
@@ -3246,6 +3304,30 @@
    "title": "Consultant (Administration), contract",
    "type": "Central Govt",
    "id": "cipet-ho-consultant-admin-2026"
+  },
+  {
+   "added": "2026-12-16T16:55:35+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-30",
+   "lastIST": "23:59",
+   "lastTime": "Midnight IST",
+   "notes": "Apply by email with the form from cipet.gov.in; qualifications are in the details on the website. Pay as per ANRF norms. From news reports; confirm on the official notice.",
+   "notice": "https://www.cipet.gov.in/job-opportunities/downloads/04-12-2026-001/Advertisement.pdf",
+   "noticePdf": true,
+   "org": "CIPET SARP-LARPM, Bhubaneswar",
+   "posts": 10,
+   "quals": [],
+   "ref": "CIPET:SARP-LARPM/Recruit./2026-27/03",
+   "state": "Odisha",
+   "subjects": [
+    "Materials Science",
+    "Chemistry"
+   ],
+   "title": "Research Associate-I (1), Project Associate-I (4), Technical Assistant (4) & Project Assistant (1)",
+   "type": "Central Govt",
+   "id": "cipet-sarp-larpm-bbsr-10-2026"
   },
   {
    "added": "2026-11-22T16:55:00+05:30",
@@ -4355,6 +4437,31 @@
    "id": "cup-jrf-strabismus-2026"
   },
   {
+   "added": "2026-12-16T16:55:35+05:30",
+   "apply": "https://recruit.cusat.ac.in",
+   "field": "Teaching & Research",
+   "lastDate": "2027-01-09",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Apply online by 9 Jan 2027; the hard copy must reach the Registrar by 16 Jan 2027. Fee Rs 950 (SC/ST Rs 195). From news reports; confirm on the official notice.",
+   "notice": "https://recruit.cusat.ac.in/files/NOTIFICATION_494.pdf",
+   "noticePdf": true,
+   "org": "Cochin University of Science and Technology (CUSAT), Department of Ship Technology",
+   "posts": null,
+   "quals": [
+    "eng",
+    "pg"
+   ],
+   "ref": "Ad.D3/12168/03/S T Vol. II",
+   "state": "Kerala",
+   "subjects": [
+    "Mechanical Engineering"
+   ],
+   "title": "Assistant Professor (contract), Naval Architecture",
+   "type": "State Govt",
+   "id": "cusat-ap-naval-architecture-2027"
+  },
+  {
    "added": "2026-11-27T18:05:00+05:30",
    "apply": "",
    "field": "Teaching & Research",
@@ -5062,6 +5169,35 @@
    "title": "Junior Research Fellow (Biological Science 2, Chemistry 3), walk-in 5-6 Jan 2027",
    "type": "Central Govt",
    "id": "drdo-drde-jrf-walkin-jan-2027"
+  },
+  {
+   "added": "2026-12-16T16:55:35+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2027-01-04",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Apply by email in the prescribed form; B.E./B.Tech with GATE or M.E./M.Tech for the CS post, M.Sc in Operations Research with NET for the OR post. Rs 37,000 a month plus HRA; age limit 28. The notice sets the closing date as 21 days after publication on the DRDO website. From news reports; confirm on the official notice.",
+   "notice": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtISSA14122026.pdf",
+   "noticePdf": true,
+   "org": "DRDO Institute for Systems Studies & Analyses (ISSA), Delhi",
+   "posts": 2,
+   "quals": [
+    "eng",
+    "pg",
+    "res"
+   ],
+   "ref": "ISSA/HRD/JRF/2026-27/01",
+   "state": "Delhi",
+   "subjects": [
+    "Computer Science",
+    "Mathematics",
+    "Statistics"
+   ],
+   "title": "Junior Research Fellow: Computer Science (1) & Operations Research (1)",
+   "type": "Central Govt",
+   "id": "drdo-issa-jrf-cs-or-2027"
   },
   {
    "added": "2026-12-14T08:00:00+05:30",
@@ -6359,6 +6495,33 @@
    "id": "gsssb-lab-technician-472-2026"
   },
   {
+   "added": "2026-12-16T16:55:35+05:30",
+   "apply": "https://ojas.gujarat.gov.in",
+   "field": "Engineering & Technical",
+   "lastDate": "2026-12-30",
+   "lastIST": "23:59",
+   "lastTime": "11:59 PM IST",
+   "notes": "Apply online on OJAS from 16 Dec 2026; IT, computer or electronics degree, BCA, MCA or M.Sc (IT). Age 18-37; fee Rs 500 (Rs 400 for reserved categories and women); fixed pay Rs 49,600 a month for five years. From news reports; confirm on the official notice.",
+   "notice": "https://gsssb.gujarat.gov.in/Notification",
+   "noticePdf": false,
+   "org": "Gujarat Subordinate Service Selection Board (GSSSB)",
+   "posts": 25,
+   "quals": [
+    "grad",
+    "eng",
+    "pg"
+   ],
+   "ref": "456/202627",
+   "state": "Gujarat",
+   "subjects": [
+    "Computer Science",
+    "Electrical & Electronics"
+   ],
+   "title": "Technical Assistant, Class III",
+   "type": "State Govt",
+   "id": "gsssb-technical-assistant-456-2026"
+  },
+  {
    "added": "2026-11-22T04:00:02Z",
    "apply": "https://gauhatint.samarth.edu.in/",
    "field": "Admin & Clerical",
@@ -7496,6 +7659,36 @@
    "id": "icar-nrcp-yp2-2026"
   },
   {
+   "added": "2026-12-16T16:55:35+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-21",
+   "lastIST": "10:30",
+   "lastTime": "Walk-in registration 9:00 AM to 10:30 AM IST",
+   "notes": "Walk-in on 21 Dec 2026 at Forest Campus, R.S. Puram, Coimbatore; bring the filled proforma and originals. Pay Rs 24,000 to Rs 42,000 a month; age limit 28 (Junior Project Fellow) or 35 (others). From news reports; confirm on the official notice.",
+   "notice": "https://ifgtb.icfre.gov.in/jobs/vacancy126.12.2026.pdf",
+   "noticePdf": true,
+   "org": "ICFRE-Institute of Forest Genetics & Tree Breeding (IFGTB), Coimbatore",
+   "posts": 4,
+   "quals": [
+    "pg",
+    "eng",
+    "phd"
+   ],
+   "ref": "02/2026/ICFRE-IFGTB/JPF",
+   "state": "Tamil Nadu",
+   "subjects": [
+    "Life Sciences",
+    "Botany",
+    "Agriculture",
+    "Environmental Science"
+   ],
+   "title": "Senior Project Associate, Research Associate, Content Developer & Junior Project Fellow (walk-in)",
+   "type": "Central Govt",
+   "id": "icfre-ifgtb-project-4-walkin-21-dec-2026"
+  },
+  {
    "added": "2026-11-23T12:40:00Z",
    "apply": "",
    "field": "Engineering & Technical",
@@ -8217,6 +8410,32 @@
    "title": "Finance & Accounts Officer, Placement Officer, System Manager & Assistant Librarian",
    "type": "Central Govt",
    "id": "iimg-nonteaching-dec-2026"
+  },
+  {
+   "added": "2026-12-16T16:55:35+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lastDate": "2026-12-24",
+   "lastIST": "11:00",
+   "lastTime": "Walk-in reporting 11:00 AM IST",
+   "notes": "Walk-in on 24 Dec 2026 at IIPS, Deonar, Mumbai; Master's in population studies, biostatistics, health sciences, mathematics or statistics. Rs 30,000 to Rs 60,000 a month; three-month contract, likely to be extended. From news reports; confirm on the official notice.",
+   "notice": "https://www.iipsindia.ac.in/sites/default/files/job-listing/MMA_Advertisement.pdf",
+   "noticePdf": true,
+   "org": "International Institute for Population Sciences (IIPS), Mumbai",
+   "posts": 1,
+   "quals": [
+    "pg"
+   ],
+   "ref": "",
+   "state": "Maharashtra",
+   "subjects": [
+    "Statistics",
+    "Mathematics",
+    "Social Sciences"
+   ],
+   "title": "Research Officer, medical abortion study in Odisha (walk-in)",
+   "type": "Central Govt",
+   "id": "iips-research-officer-walkin-24-dec-2026"
   },
   {
    "added": "2026-11-25T03:45:00Z",
@@ -8983,6 +9202,34 @@
    "id": "iitg-rf-mxene-emi-167-2026"
   },
   {
+   "added": "2026-12-16T16:55:35+05:30",
+   "apply": "https://recruitment.iitgn.ac.in/projectstaff/",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-18",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Apply online; degree with CSIR-UGC NET, GATE or another national-level exam. Rs 37,000 a month plus HRA for one year, extendable. From news reports; confirm on the official notice.",
+   "notice": "https://recruitment.iitgn.ac.in/projectstaff/",
+   "noticePdf": false,
+   "org": "IIT Gandhinagar, Civil Engineering",
+   "posts": 1,
+   "quals": [
+    "eng",
+    "pg",
+    "res"
+   ],
+   "ref": "SPON/10372/Advt0392",
+   "state": "Gujarat",
+   "subjects": [
+    "Civil Engineering",
+    "Materials Science"
+   ],
+   "title": "Junior Research Fellow, CO2-activated steel slag cement project",
+   "type": "Central Govt",
+   "id": "iitgn-jrf-civil-steel-slag-2026"
+  },
+  {
    "added": "2026-11-26T06:10:00+05:30",
    "apply": "https://recruitment.iitgn.ac.in/projectstaff/",
    "field": "Teaching & Research",
@@ -9365,6 +9612,60 @@
    "title": "JRF, boron-loaded gel fuel for ramjet propulsion (ARDB-DRDO project)",
    "type": "Central Govt",
    "id": "iitkgp-jrf-blr-103-2026"
+  },
+  {
+   "added": "2026-12-16T16:55:35+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-24",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Apply online; B.Tech or M.Tech in ECE, CS, IT, EE or optoelectronics with 60% and valid GATE preferred. Up to Rs 37,000 a month; age limit 28. From news reports; confirm on the official notice.",
+   "notice": "https://erp.iitkgp.ac.in/SricWeb/showAdvtFilePdf.htm?ref_no=IIT/SRIC/R/DYE/2026/103",
+   "noticePdf": true,
+   "org": "IIT Kharagpur, G.S. Sanyal School of Telecommunication",
+   "posts": 1,
+   "quals": [
+    "eng",
+    "pg",
+    "res"
+   ],
+   "ref": "IIT/SRIC/R/DYE/2026/103",
+   "state": "West Bengal",
+   "subjects": [
+    "Electrical & Electronics",
+    "Computer Science"
+   ],
+   "title": "JRF (Embedded Engineer), SDN-enabled optical network project (ANRF)",
+   "type": "Central Govt",
+   "id": "iitkgp-jrf-dye-103-2026"
+  },
+  {
+   "added": "2026-12-16T16:55:35+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-25",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Apply online; B.E./B.Tech in electrical engineering with 60% and a valid GATE score (GATE not needed for M.Tech in EE). Up to Rs 37,000 a month; age limit 28. From news reports; confirm on the official notice.",
+   "notice": "https://erp.iitkgp.ac.in/SricWeb/showAdvtFilePdf.htm?ref_no=IIT/SRIC/R/MBN/2026/105",
+   "noticePdf": true,
+   "org": "IIT Kharagpur, Electrical Engineering",
+   "posts": 1,
+   "quals": [
+    "eng",
+    "res"
+   ],
+   "ref": "IIT/SRIC/R/MBN/2026/105",
+   "state": "West Bengal",
+   "subjects": [
+    "Electrical & Electronics"
+   ],
+   "title": "JRF, MMC power supply controller for nuclear fusion (DAE-BRNS project)",
+   "type": "Central Govt",
+   "id": "iitkgp-jrf-mbn-105-2026"
   },
   {
    "added": "2026-12-13T17:05:00+05:30",
@@ -9816,6 +10117,35 @@
    "type": "Central Govt",
    "verified": true,
    "id": "inst-prs1-icmr-dec-2026"
+  },
+  {
+   "added": "2026-12-16T16:55:35+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-22",
+   "lastIST": "10:30",
+   "lastTime": "Walk-in 10:30 AM IST",
+   "notes": "Interview on 22 Dec 2026, online or in person; graduate with 3 years of experience or a postgraduate degree. Rs 28,000 a month plus HRA; age limit 35; project ends 19 Feb 2027. From news reports; confirm on the official notice.",
+   "notice": "https://inst.ac.in/userpics/1732_1797400938.pdf",
+   "noticePdf": true,
+   "org": "Institute of Nano Science and Technology (INST), Mohali",
+   "posts": 2,
+   "quals": [
+    "grad",
+    "pg"
+   ],
+   "ref": "14(8)/2026-INST",
+   "state": "Punjab",
+   "subjects": [
+    "Life Sciences",
+    "Biotechnology",
+    "Pharmacy",
+    "Chemistry"
+   ],
+   "title": "Project Technical Support-III, ICMR project (walk-in)",
+   "type": "Central Govt",
+   "id": "inst-pts3-icmr-walkin-22-dec-2026"
   },
   {
    "added": "2026-11-25T06:30:00Z",
@@ -10308,10 +10638,11 @@
    "lastDate": "2026-12-17",
    "lastIST": "23:59",
    "lastTime": "11:59 PM IST (online); hard copy by 21 Dec 2026",
-   "notes": "Online last date reported extended to 17 Dec 2026; hard copy must reach JMI by 21 Dec. Age up to 40 for most posts; fee Rs 1,000 (Group A) or Rs 700 (Group B/C), half for SC/ST, nil for PwBD. From news reports; confirm on the official notice.",
-   "notice": "https://jobs.jmi.ac.in/",
+   "notes": "Reduced from 85 to 81 posts after a corrigendum withdrew Pharmacist and Store Keeper. Online last date reported extended to 17 Dec 2026; hard copy must reach JMI by 21 Dec. Age up to 40 for most posts; fee Rs 1,000 (Group A) or Rs 700 (Group B/C), half for SC/ST, nil for PwBD. From news reports; confirm on the official notice.",
+   "notice": "https://jmi.ac.in/upload/advertisement/Advt_nt-No-012026-27_2026nov10.pdf",
+   "noticePdf": true,
    "org": "Jamia Millia Islamia (JMI), New Delhi",
-   "posts": 85,
+   "posts": 81,
    "quals": [
     "10",
     "iti",
@@ -10386,6 +10717,38 @@
    "title": "JSPS-UNU Postdoctoral Fellowship Programme 2027",
    "type": "International",
    "id": "jsps-unu-postdoc-2027"
+  },
+  {
+   "added": "2026-12-16T16:55:35+05:30",
+   "apply": "https://ats.talentadore.com/apply/postdoctoral-researcher-in-computational-catalysis/ZQ5kRO",
+   "country": "Finland",
+   "field": "Teaching & Research",
+   "kind": [
+    "postdoc"
+   ],
+   "lab": true,
+   "lastDate": "2027-01-17",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Two-year post from about 1 March 2027, roughly EUR 3,700-4,000 a month gross; PhD in computational chemistry, physics or chemical technology with DFT experience. From news reports; confirm on the official notice.",
+   "notice": "https://ats.talentadore.com/apply/postdoctoral-researcher-in-computational-catalysis/ZQ5kRO",
+   "noticePdf": false,
+   "org": "University of Jyväskylä, Department of Chemistry",
+   "posts": 1,
+   "quals": [
+    "phd",
+    "pdf"
+   ],
+   "ref": "",
+   "state": "International",
+   "subjects": [
+    "Chemistry",
+    "Physics",
+    "Chemical Engineering"
+   ],
+   "title": "Postdoctoral Researcher in Computational Catalysis",
+   "type": "International",
+   "id": "jyu-pd-computational-catalysis-2027"
   },
   {
    "added": "2026-12-16T11:54:29+05:30",
@@ -11296,6 +11659,37 @@
    "title": "Senior Manager (1), Manager (5), Assistant Manager (6), Senior Assistant (7), Junior Assistant (10)",
    "type": "Private",
    "id": "mcc-bank-mangalore-29-2026"
+  },
+  {
+   "added": "2026-12-16T16:55:35+05:30",
+   "apply": "https://mazagondock.in/app/mdlapprentice/login.aspx",
+   "field": "Apprenticeship",
+   "lastDate": "2027-01-06",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Apply online from 17 Dec 2026. One-year apprenticeship; stipend Rs 12,300 a month (graduates) or Rs 10,900 (diploma); age 18-27 as on 1 March 2027. From news reports; confirm on the official notice.",
+   "notice": "https://mazagondock.in/English/career/Career-Apprentice",
+   "noticePdf": false,
+   "org": "Mazagon Dock Shipbuilders Limited (MDL), Mumbai",
+   "posts": 200,
+   "quals": [
+    "dip",
+    "grad",
+    "eng"
+   ],
+   "ref": "MDLATS/02/2026",
+   "state": "Maharashtra",
+   "subjects": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electrical & Electronics",
+    "Computer Science",
+    "Commerce & Accounts",
+    "Management"
+   ],
+   "title": "Apprentices: Engineering Graduate (110), Diploma (30) & General Graduate (60)",
+   "type": "PSU",
+   "id": "mdl-apprentice-200-2027"
   },
   {
    "added": "2026-12-16T14:55:09+05:30",
@@ -12422,6 +12816,38 @@
    "id": "nhsrcl-design-structure-52-53-2026"
   },
   {
+   "added": "2026-12-16T16:55:35+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-31",
+   "lastIST": "17:00",
+   "lastTime": "5:00 PM IST",
+   "notes": "Email a single PDF with the Annexure-I form and certificates to the address in the notice for the chosen post. Pay Rs 28,000 to Rs 67,000 a month plus HRA; one-year contract; online interview. From news reports; confirm on the official notice.",
+   "notice": "https://www.nibmg.ac.in/uploads/ef4218fb1b4c69b6e5534df72c76bb30.pdf",
+   "noticePdf": true,
+   "org": "BRIC-National Institute of Biomedical Genomics (NIBMG), Kalyani",
+   "posts": 3,
+   "quals": [
+    "pg",
+    "eng",
+    "res",
+    "phd",
+    "med"
+   ],
+   "ref": "NIBMG/ADMIN/ACD/2026-27/321",
+   "state": "West Bengal",
+   "subjects": [
+    "Life Sciences",
+    "Biotechnology",
+    "Biochemistry",
+    "Microbiology"
+   ],
+   "title": "Project Research Scientist-II, RA-I/SRF/Project Associate-II & Project Scientist-II",
+   "type": "Central Govt",
+   "id": "nibmg-prs2-ra-projsci-321-2026"
+  },
+  {
    "added": "2026-11-22T07:45:00Z",
    "apply": "",
    "field": "Health",
@@ -12498,6 +12924,38 @@
    "title": "Junior Research Fellow (Project), DBT project on Helicobacter pylori EngA GTPase",
    "type": "Central Govt",
    "id": "nii-jrf-hpylori-enga-2026"
+  },
+  {
+   "added": "2026-12-16T16:55:35+05:30",
+   "apply": "",
+   "field": "Health",
+   "lab": true,
+   "lastDate": "2026-12-28",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Offline application in the prescribed form must reach the Executive Registrar, NIMS, Punjagutta by the last date; interview listed for 30 Dec 2026. Pay Rs 20,000 to Rs 67,000 a month; age limit 28 for lab posts. From news reports; confirm on the official notice.",
+   "notice": "https://nims.edu.in/NIMSWP/upload/recruitment_uploads/2026-12-16/NotificationforScientificandTechnical_Positions.pdf",
+   "noticePdf": true,
+   "org": "Nizam's Institute of Medical Sciences (NIMS), Hyderabad, Multidisciplinary Research Unit",
+   "posts": 5,
+   "quals": [
+    "grad",
+    "med",
+    "pg",
+    "res",
+    "phd"
+   ],
+   "ref": "HR5/2026/MRU-DHR/Recruitment",
+   "state": "Telangana",
+   "subjects": [
+    "Life Sciences",
+    "Biochemistry",
+    "Microbiology",
+    "Medical Lab Technology"
+   ],
+   "title": "Research Scientist-I and II, Lab Technician (2) & Lab Assistant (1)",
+   "type": "State Govt",
+   "id": "nims-hyd-mru-5-posts-2026"
   },
   {
    "added": "2026-12-04T09:55:00+05:30",
@@ -14029,6 +14487,31 @@
    "id": "osssc-mlt-2026"
   },
   {
+   "added": "2026-12-16T16:55:35+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lastDate": "2026-12-30",
+   "lastIST": "11:00",
+   "lastTime": "Walk-in reporting 11:00 AM IST",
+   "notes": "Walk-in on 30 Dec 2026 at the Directorate of Extension Education, OUAT; posts at six KVKs, up to 31 March 2027. Rs 37,000 a month plus HRA; age limit 35 (men) or 40 (women). From news reports; confirm on the official notice.",
+   "notice": "https://ouat.ac.in/wp-content/uploads/2026/12/SRF-NICRA.pdf",
+   "noticePdf": true,
+   "org": "Odisha University of Agriculture and Technology (OUAT), Bhubaneswar",
+   "posts": 6,
+   "quals": [
+    "pg",
+    "res"
+   ],
+   "ref": "4605/DEE",
+   "state": "Odisha",
+   "subjects": [
+    "Agriculture"
+   ],
+   "title": "Senior Research Fellow, NICRA project (walk-in)",
+   "type": "State Govt",
+   "id": "ouat-srf-nicra-6-walkin-30-dec-2026"
+  },
+  {
    "added": "2026-11-25T20:05:00+05:30",
    "apply": "https://www.ox.ac.uk/admissions/graduate/application-guide",
    "country": "United Kingdom",
@@ -14566,6 +15049,37 @@
    "id": "presidency-kol-jrf-ihs-2026"
   },
   {
+   "added": "2026-12-16T16:55:35+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-26",
+   "lastIST": "17:00",
+   "lastTime": "5:00 PM IST",
+   "notes": "Apply by email to the Principal Investigator; M.Sc in any branch of biology with 60% plus NET, BET or GATE. Rs 31,000 a month plus HRA; in-person interview on 29 Dec 2026 at 11:00 AM, New Town campus. From news reports; confirm on the official notice.",
+   "notice": "https://www.presiuniv.ac.in/web/walkinihsmb151220261.php",
+   "noticePdf": false,
+   "org": "Presidency University, Kolkata, Institute of Health Sciences",
+   "posts": 1,
+   "quals": [
+    "pg",
+    "res"
+   ],
+   "ref": "",
+   "state": "West Bengal",
+   "subjects": [
+    "Life Sciences",
+    "Biotechnology",
+    "Biochemistry",
+    "Zoology",
+    "Botany",
+    "Microbiology"
+   ],
+   "title": "Project Associate-I, DBT project on PHF6 and neural development",
+   "type": "State Govt",
+   "id": "presidency-kol-pa1-phf6-dbt-2026"
+  },
+  {
    "added": "2026-12-09T07:55:00+05:30",
    "apply": "",
    "field": "Teaching & Research",
@@ -14597,8 +15111,8 @@
    "added": "2026-12-02T10:55:00+05:30",
    "apply": "",
    "field": "Banking",
-   "lastDate": "2026-12-15",
-   "notes": "Lateral recruitment of Managers (IT, Credit, Forex, Treasury, Cyber Security, AI, Agriculture, Data Privacy), Senior Managers and Chief Managers; age 25-45 by scale as on 1 Dec 2026; fee Rs 850 (SC/ST/PwBD Rs 100); online only. From news reports; confirm on the official notice.",
+   "lastDate": "2026-12-19",
+   "notes": "Last date reported extended from 15 to 19 Dec 2026. Lateral recruitment of Managers (IT, Credit, Forex, Treasury, Cyber Security, AI, Agriculture, Data Privacy), Senior Managers and Chief Managers; age 25-45 by scale as on 1 Dec 2026; fee Rs 850 (SC/ST/PwBD Rs 100); online only. From news reports; confirm on the official notice.",
    "notice": "https://www.punjabandsind.bank.in",
    "noticePdf": false,
    "org": "Punjab & Sind Bank",
@@ -17673,6 +18187,38 @@
    "title": "Inter (12th) Level Combined Recruitment",
    "type": "State Govt",
    "id": "upsssc-inter-2026"
+  },
+  {
+   "added": "2026-12-16T16:55:35+05:30",
+   "apply": "",
+   "country": "Czech Republic",
+   "field": "Teaching & Research",
+   "kind": [
+    "postdoc"
+   ],
+   "lab": true,
+   "lastDate": "2027-02-01",
+   "lastIST": "04:29",
+   "lastTime": "4:29 AM IST (22:59 UTC on 31 Jan)",
+   "notes": "Two-year post; PhD in biophysics, biochemistry, physics or physiology with single-channel electrophysiology experience; apply by email. Salary CZK 750,000 in year 1; applications are reviewed continuously, so apply early. From news reports; confirm on the official notice.",
+   "notice": "https://euraxess.ec.europa.eu/jobs/487442",
+   "noticePdf": false,
+   "org": "University of South Bohemia, Faculty of Science, České Budějovice",
+   "posts": 1,
+   "quals": [
+    "phd",
+    "pdf"
+   ],
+   "ref": "",
+   "state": "International",
+   "subjects": [
+    "Physics",
+    "Biochemistry",
+    "Life Sciences"
+   ],
+   "title": "Postdoctoral Researcher in Protein Transport",
+   "type": "International",
+   "id": "usb-cz-pd-protein-transport-2027"
   },
   {
    "added": "2026-12-05T02:55:00+05:30",
