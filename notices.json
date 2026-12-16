@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T05:55:16+05:30",
+ "updated": "2026-12-16T08:02:09+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -310,6 +310,38 @@
    "id": "aiims-gorakhpur-faculty-2026"
   },
   {
+   "added": "2026-12-16T08:01:30+05:30",
+   "apply": "https://aiimskalyani.edu.in",
+   "field": "Health",
+   "lab": true,
+   "lastDate": "2026-12-20",
+   "lastIST": "23:59",
+   "lastTime": "11:59 PM IST",
+   "notes": "One post each, six months and extendable; pay Rs 56,000 (Scientist B), Rs 28,000 (Lab Technician), Rs 18,000 (MTS); upper age 45. Apply by the Google Form given in the notice. From news reports; confirm on the official notice.",
+   "notice": "https://aiimskalyani.edu.in/aiimsapi/uploads/documents/general/vrdl_advertisement_proforma_scientistb_labtechnician_mst_september_2026_20261212_124358_708a41c4.pdf",
+   "noticePdf": true,
+   "org": "AIIMS Kalyani",
+   "posts": 3,
+   "quals": [
+    "12",
+    "dip",
+    "grad",
+    "pg"
+   ],
+   "ref": "AIIMSK/MICRO/VRDL/E 1250",
+   "state": "West Bengal",
+   "subjects": [
+    "Microbiology",
+    "Life Sciences",
+    "Biotechnology",
+    "Biochemistry",
+    "Medical Lab Technology"
+   ],
+   "title": "Scientist B (Non-Medical), Laboratory Technician & Multi-Tasking Staff, VRDL",
+   "type": "Central Govt",
+   "id": "aiims-kalyani-vrdl-e1250-2026"
+  },
+  {
    "added": "2026-12-03T22:52:00+05:30",
    "apply": "https://forms.gle/Lx3NbNNEHi24GM42A",
    "field": "Health",
@@ -459,6 +491,26 @@
    "title": "Driver (4) & Security Guard (4)",
    "type": "Private",
    "id": "ain-guwahati-driver-guard-2026"
+  },
+  {
+   "added": "2026-12-16T08:01:30+05:30",
+   "apply": "",
+   "field": "Admin & Clerical",
+   "lastDate": "2027-01-04",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Contractual post at Dispur, Guwahati. Apply by email in the prescribed format with CV; eligibility and pay are in the terms of reference on the society's site. From news reports; confirm on the official notice.",
+   "notice": "https://aiteccsds.assam.gov.in",
+   "noticePdf": false,
+   "org": "AITEC & CSD Society, Information Technology Department, Assam",
+   "posts": 1,
+   "quals": [],
+   "ref": "825544/2122139 (DIPR/DF/AT/1324/13-Dec-26)",
+   "state": "Assam",
+   "subjects": [],
+   "title": "Contract Management Specialist (contract)",
+   "type": "State Govt",
+   "id": "aitec-csds-contract-mgmt-specialist-2027"
   },
   {
    "added": "2026-12-04T02:55:00+05:30",
@@ -2002,6 +2054,30 @@
    "id": "bob-wms-2026"
   },
   {
+   "added": "2026-12-16T08:01:30+05:30",
+   "apply": "https://bankofmaharashtra.bank.in/",
+   "field": "Banking",
+   "lastDate": "2026-12-31",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Graduate or CA with 3 years' experience as a bank officer; age 22 to 35 as on 31 Oct 2026; fee Rs 1,180 (Rs 118 for SC/ST/PwBD). Online from 16 Dec 2026 under Current Openings. From news reports; confirm on the official notice.",
+   "notice": "https://bankofmaharashtra.bank.in/",
+   "noticePdf": false,
+   "org": "Bank of Maharashtra",
+   "posts": 500,
+   "quals": [
+    "grad"
+   ],
+   "ref": "",
+   "state": "All India",
+   "subjects": [
+    "Any"
+   ],
+   "title": "Generalist Officer, Scale II",
+   "type": "PSU",
+   "id": "bom-generalist-officer-sc2-500-2026"
+  },
+  {
    "added": "2026-11-25T06:30:00Z",
    "apply": "https://ibpsreg.ibps.in/bpcljul26/",
    "field": "Engineering & Technical",
@@ -2302,6 +2378,30 @@
    "title": "Herchel Smith Research Fellow in Organic/Biological Chemistry (3-year postdoctoral fellowship)",
    "type": "International",
    "id": "cam-herchel-smith-rf-chem-2027"
+  },
+  {
+   "added": "2026-12-16T08:01:30+05:30",
+   "apply": "",
+   "field": "Defence & Police",
+   "lastDate": "2027-01-15",
+   "lastIST": "23:59",
+   "lastTime": "11:59 PM IST",
+   "notes": "Departmental exam for serving Constables, Head Constables and ASIs of BSF, CRPF, ITBP and SSB with a degree and 4 years' service; age up to 32 (SC/ST 37). Last date extended from 31 Dec 2026. From news reports; confirm on the official notice.",
+   "notice": "https://bsf.mha.gov.in/",
+   "noticePdf": false,
+   "org": "Border Security Force (for BSF, CRPF, ITBP and SSB)",
+   "posts": 1167,
+   "quals": [
+    "grad"
+   ],
+   "ref": "A.2/SI (LDCE)/CAPFs Exam-2026/Pers(Rectt)/BSF/2026",
+   "state": "All India",
+   "subjects": [
+    "Any"
+   ],
+   "title": "Sub-Inspector (GD) through LDCE 2026 (serving CAPF personnel only)",
+   "type": "Central Govt",
+   "id": "capf-si-ldce-1167-2026"
   },
   {
    "added": "2026-11-27T07:55:00+05:30",
@@ -2809,6 +2909,30 @@
    "title": "Assistant Professor (Mathematics 1, Economics 1)",
    "type": "State Govt",
    "id": "ckb-commerce-jorhat-ap-2026"
+  },
+  {
+   "added": "2026-12-16T08:01:30+05:30",
+   "apply": "",
+   "field": "Admin & Clerical",
+   "lastDate": "2027-01-11",
+   "lastIST": "17:00",
+   "lastTime": "5:00 PM IST",
+   "notes": "HSLC pass; minimum age 30 as on 1 Jan 2027; must live and own land in the lot village. Offline, by post or in the application box at the office reception. From news reports; confirm on the official notice.",
+   "notice": "https://tinsukia.assam.gov.in/",
+   "noticePdf": false,
+   "org": "Office of the Co-District Commissioner, Margherita, Tinsukia",
+   "posts": 1,
+   "quals": [
+    "10"
+   ],
+   "ref": "RKG-31/305/2026-T&D-CD(MR)/31/1875",
+   "state": "Assam",
+   "subjects": [
+    "Any"
+   ],
+   "title": "Gaon Pradhan (Village Head)",
+   "type": "State Govt",
+   "id": "co-dc-margherita-gaon-pradhan-2027"
   },
   {
    "added": "2026-11-22T04:00:08Z",
@@ -4066,6 +4190,29 @@
    "id": "dkd-college-dergaon-ap-dec-2026"
   },
   {
+   "added": "2026-12-16T08:01:30+05:30",
+   "apply": "",
+   "field": "Other",
+   "lab": true,
+   "lastDate": "2027-01-11",
+   "lastIST": "16:30",
+   "lastTime": "4:30 PM IST",
+   "notes": "Six-month daily-wage engagement; fee Rs 300; application must reach the Registrar by hand or post. Qualifications are in the notification. From news reports; confirm on the official notice.",
+   "notice": "https://dmu.ac.in/storage/pdfs/cpTDdUoPbgwaxB3TagcUv3ThTUrD0jhCPaOpZIMd.pdf",
+   "noticePdf": true,
+   "org": "Dhanamanjuri University, Imphal",
+   "posts": 46,
+   "quals": [],
+   "ref": "Advt. No. 03/2026",
+   "state": "Manipur",
+   "subjects": [
+    "Any"
+   ],
+   "title": "Laboratory Assistant (8), Laboratory Attendant (27), LDC (5), Chowkidar (2) & Grade-IV (4), daily wage",
+   "type": "State Govt",
+   "id": "dmu-manipur-daily-wage-46-2027"
+  },
+  {
    "added": "2026-12-14T16:55:00+05:30",
    "apply": "",
    "field": "Engineering & Technical",
@@ -4646,6 +4793,39 @@
    "id": "embo-postdoc-jan-2027"
   },
   {
+   "added": "2026-12-16T08:01:30+05:30",
+   "apply": "",
+   "field": "Health",
+   "lab": true,
+   "lastDate": "2026-12-24",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Research Scientist-II 1, Research Scientist-I 1, Lab Technician 2, Lab Assistant cum DEO 1; pay Rs 20,000 to Rs 67,000; age limit 30 to 40 by post. Fill the form and email one PDF as the notice directs. From news reports; confirm on the official notice.",
+   "notice": "https://esic.gov.in/attachments/recruitmentfile/STAFF_RECRUITMENT_FOR_MULTIDISCIPLINARY_RESEARCH_UNIT_MRU_ESIC_MEDICAL_COLLEGE_AND_HOSPITAL_FARIDABAD_1797242732.pdf",
+   "noticePdf": true,
+   "org": "ESIC Medical College and Hospital, Faridabad",
+   "posts": 5,
+   "quals": [
+    "dip",
+    "grad",
+    "pg",
+    "phd"
+   ],
+   "ref": "",
+   "state": "Haryana",
+   "subjects": [
+    "Life Sciences",
+    "Biochemistry",
+    "Microbiology",
+    "Biotechnology",
+    "Medical Lab Technology",
+    "Nursing & Medicine"
+   ],
+   "title": "Research Scientist-I/II, Laboratory Technician & Lab Assistant cum DEO (MRU)",
+   "type": "Central Govt",
+   "id": "esic-faridabad-mru-5-2026"
+  },
+  {
    "added": "2026-12-10T08:05:00+05:30",
    "apply": "",
    "field": "Health",
@@ -5181,6 +5361,35 @@
    "id": "goettingen-phd-theochem-3424-2026"
   },
   {
+   "added": "2026-12-16T08:01:30+05:30",
+   "apply": "https://www.grid-india.in",
+   "field": "Apprenticeship",
+   "lastDate": "2027-01-14",
+   "lastIST": "23:45",
+   "lastTime": "11:45 PM IST",
+   "notes": "One-year training at Rs 20,000 per month in Delhi, Mumbai, Bengaluru, Kolkata, Shillong and Guwahati; freshers up to age 28; no fee. Register on NATS first, then on the GRID-INDIA site. From news reports; confirm on the official notice.",
+   "notice": "https://webcdn.grid-india.in/files/grdw/2026/12/Advt%20Apprentice%202026-27%20-%20FINAL_196.pdf",
+   "noticePdf": true,
+   "org": "Grid Controller of India Limited (GRID-INDIA)",
+   "posts": 52,
+   "quals": [
+    "grad",
+    "eng"
+   ],
+   "ref": "CC/Apprenticeship/27/2026-27",
+   "state": "All India",
+   "subjects": [
+    "Electrical & Electronics",
+    "Computer Science",
+    "Civil Engineering",
+    "Management",
+    "Commerce & Accounts"
+   ],
+   "title": "Graduate Apprentice (Electrical 17, CS/IT 17, Civil 6, HR 6, Finance 6)",
+   "type": "PSU",
+   "id": "grid-india-graduate-apprentice-52-2027"
+  },
+  {
    "added": "2026-11-22T22:30:00Z",
    "apply": "",
    "field": "Engineering & Technical",
@@ -5595,6 +5804,32 @@
    "title": "Deputy Superintendent of Police (Wireless), Class-I Gazetted (1 post)",
    "type": "State Govt",
    "id": "hppsc-dsp-wireless-70-2026"
+  },
+  {
+   "added": "2026-12-16T08:01:30+05:30",
+   "apply": "",
+   "field": "Health",
+   "lab": true,
+   "lastDate": "2026-12-18",
+   "lastIST": "14:00",
+   "lastTime": "2:00 PM IST",
+   "notes": "Reserved for Deprived Scheduled Castes (DSC-1); DMLT or B.Sc MLT with 2 years' laboratory experience; Rs 21,000 per month up to 31 Mar 2027. Application must reach the Civil Surgeon's office, Karnal. From news reports; confirm on the official notice.",
+   "notice": "https://nhmharyana.gov.in/Writereaddata/userfiles/file/pdfs/Karnal_Advt04122026.pdf",
+   "noticePdf": true,
+   "org": "Haryana State AIDS Control Society, Civil Surgeon Karnal",
+   "posts": 1,
+   "quals": [
+    "dip",
+    "grad"
+   ],
+   "ref": "Acs/Knl/168",
+   "state": "Haryana",
+   "subjects": [
+    "Medical Lab Technology"
+   ],
+   "title": "Lab Technician, ICTC Civil Hospital Karnal (DSC-1 category)",
+   "type": "State Govt",
+   "id": "hsacs-karnal-lab-technician-2026"
   },
   {
    "added": "2026-11-22T06:10:06Z",
@@ -6513,6 +6748,31 @@
    "id": "igntu-jrf-root-microbiome-2026"
   },
   {
+   "added": "2026-12-16T08:01:30+05:30",
+   "apply": "",
+   "field": "Admin & Clerical",
+   "lastDate": "2026-12-26",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Deputation for serving government or autonomous-body staff up to age 55. Last date extended to 26 Dec 2026 by Corrigendum-II; hard copy through proper channel to the Director. From news reports; confirm on the official notice.",
+   "notice": "https://iifm.ac.in/uploads/files/CorrigendumII.pdf",
+   "noticePdf": true,
+   "org": "Indian Institute of Forest Management (IIFM), Bhopal",
+   "posts": 9,
+   "quals": [
+    "grad",
+    "pg"
+   ],
+   "ref": "IIFM/PERS/PSC-80/2026",
+   "state": "Madhya Pradesh",
+   "subjects": [
+    "Any"
+   ],
+   "title": "Assistant Manager (Horticulture) (1), Sr. Library & Information Assistant (2) & Assistant Gr. I (6), deputation",
+   "type": "Central Govt",
+   "id": "iifm-deputation-psc80-2026"
+  },
+  {
    "added": "2026-11-26T06:10:00+05:30",
    "apply": "https://www.iigm.res.in/careers/",
    "field": "Teaching & Research",
@@ -6820,6 +7080,52 @@
    "title": "Junior Research Fellow, Indo-French CEFIPRA project (TONE: opioid neural network for compulsive eating)",
    "type": "Central Govt",
    "id": "iiserm-jrf-cefipra-tone-2026"
+  },
+  {
+   "added": "2026-12-16T08:01:30+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lastDate": "2026-12-23",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Post and due date are as listed on the institute's jobs page; see the advertisement for eligibility, pay and how to apply. Confirm on the official notice.",
+   "notice": "https://www.iisertirupati.ac.in/jobs/advt_952026/",
+   "noticePdf": false,
+   "org": "IISER Tirupati",
+   "posts": null,
+   "quals": [
+    "res"
+   ],
+   "ref": "Advt. No. 95/2026",
+   "state": "Andhra Pradesh",
+   "subjects": [
+    "Physics"
+   ],
+   "title": "Research Associate-I, Department of Physics",
+   "type": "Central Govt",
+   "id": "iisertirupati-ra1-physics-95-2026"
+  },
+  {
+   "added": "2026-12-16T08:01:30+05:30",
+   "apply": "",
+   "field": "Admin & Clerical",
+   "lastDate": "2027-01-15",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Post and due date are as listed on the institute's jobs page; see the advertisement for eligibility, pay and how to apply. Confirm on the official notice.",
+   "notice": "https://www.iisertirupati.ac.in/jobs/advt-94-2026/",
+   "noticePdf": false,
+   "org": "IISER Tirupati",
+   "posts": 1,
+   "quals": [],
+   "ref": "Advt. No. 94/2026",
+   "state": "Andhra Pradesh",
+   "subjects": [
+    "Any"
+   ],
+   "title": "Registrar",
+   "type": "Central Govt",
+   "id": "iisertirupati-registrar-94-2026"
   },
   {
    "added": "2026-11-22T04:00:16Z",
@@ -7241,6 +7547,33 @@
    "id": "iitgn-jrf-mse-photon-2026"
   },
   {
+   "added": "2026-12-16T08:01:30+05:30",
+   "apply": "https://iith.ac.in/careers/",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-31",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "BE/BTech in Civil Engineering with 55% and NET/GATE; age up to 28 with relaxation; Rs 37,000 per month for 11 months. Apply through the form linked in the notice; online interview.",
+   "notice": "https://iith.ac.in/assets/files/careers/staff/JRF_Civil_Engineering-Dec2026.pdf",
+   "noticePdf": true,
+   "org": "IIT Hyderabad",
+   "posts": 1,
+   "quals": [
+    "eng",
+    "res"
+   ],
+   "ref": "",
+   "state": "Telangana",
+   "subjects": [
+    "Civil Engineering"
+   ],
+   "title": "Junior Research Fellow, low-carbon concrete project (Civil Engineering)",
+   "type": "Central Govt",
+   "verified": true,
+   "id": "iith-jrf-civil-lowcarbon-concrete-2026"
+  },
+  {
    "added": "2026-11-22T04:00:15Z",
    "apply": "",
    "field": "Teaching & Research",
@@ -7260,6 +7593,34 @@
    "title": "Project Associate (temporary)",
    "type": "Central Govt",
    "id": "iith-pa-2026"
+  },
+  {
+   "added": "2026-12-16T08:01:30+05:30",
+   "apply": "https://forms.gle/2By5VacAsH6DQwoh6",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-31",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "First-class PG in Mechanical or Electrical Engineering or a related area with 2 years' research experience after M.Tech; age up to 30; Rs 56,000 + 30% HRA per month. Apply by the online form.",
+   "notice": "https://iith.ac.in/assets/files/careers/staff/Project_Research_Scientist-I_NonMedical_ICMR-Dec2026.pdf",
+   "noticePdf": true,
+   "org": "IIT Hyderabad",
+   "posts": 1,
+   "quals": [
+    "eng",
+    "pg"
+   ],
+   "ref": "",
+   "state": "Telangana",
+   "subjects": [
+    "Mechanical Engineering",
+    "Electrical & Electronics"
+   ],
+   "title": "Project Research Scientist-I (Non-Medical), ICMR 3D vein viewer project (Physics)",
+   "type": "Central Govt",
+   "verified": true,
+   "id": "iith-prs1-icmr-vein-viewer-2026"
   },
   {
    "added": "2026-12-10T12:05:00+05:30",
@@ -7924,6 +8285,33 @@
    "title": "Technician, Trade (HR, Accountant) & Data Entry Operator Apprentices, Pipelines Division",
    "type": "PSU",
    "id": "iocl-pipelines-apprentice-500-2026"
+  },
+  {
+   "added": "2026-12-16T08:01:30+05:30",
+   "apply": "",
+   "field": "Engineering & Technical",
+   "lastDate": "2027-01-02",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Fixed-term contract open only to superannuated India Optel employees up to about age 62. Application in the Annexure-A format must reach IOL headquarters by Speed Post. From news reports; confirm on the official notice.",
+   "notice": "https://indiaoptel.in/sites/default/files/2026-12/advertisement-for-engagement-of-superannuated-employees-of-iol-100-10.pdf",
+   "noticePdf": true,
+   "org": "India Optel Limited, Dehradun",
+   "posts": 9,
+   "quals": [
+    "iti",
+    "dip",
+    "grad"
+   ],
+   "ref": "CHQ/100(10)/2026-Rectt",
+   "state": "Uttarakhand",
+   "subjects": [
+    "Mechanical Engineering",
+    "Chemistry"
+   ],
+   "title": "Project Manager (4), Project Supervisor (2) & Project Technician (3), for retired IOL staff",
+   "type": "PSU",
+   "id": "iol-superannuated-9-100-10-2027"
   },
   {
    "added": "2026-12-02T23:05:00+05:30",
@@ -8719,7 +9107,7 @@
    "apply": "",
    "field": "Defence & Police",
    "lastDate": "2026-12-20",
-   "notes": "From news listings; confirm on the Manipur Police official site.",
+   "notes": "Last date extended to 20 Dec 2026 by a notification of 26 Nov 2026 that also revised the exam scheme. Forms go to the District SP with an Employment Exchange sponsorship number. From news reports; confirm on the official notice.",
    "notice": "",
    "org": "Manipur Police",
    "posts": 2698,
@@ -10275,6 +10663,33 @@
    "id": "nitc-jrf-pa1-anrf-tlr-2026"
   },
   {
+   "added": "2026-12-16T08:01:30+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lastDate": "2026-12-25",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Degree in CSE, IT, AI, Data Science, Electronics or a related field with AI/ML experience; JRF (GATE/NET) Rs 37,000 or PA-I Rs 30,000, plus 20% HRA. Apply by email; hybrid interview 31 Dec 2026. From news reports; confirm on the official notice.",
+   "notice": "https://nitc.ac.in/imgserver/uploads/attachments/Ed__0ffe3a62-2ab5-4465-922b-6bcc39c78854_.pdf",
+   "noticePdf": true,
+   "org": "National Institute of Technology Calicut",
+   "posts": 1,
+   "quals": [
+    "eng",
+    "pg",
+    "res"
+   ],
+   "ref": "NITC/DEAN(R&C)/2026-27/51/CoEUPD/CSED/JP-525",
+   "state": "Kerala",
+   "subjects": [
+    "Computer Science",
+    "Electrical & Electronics"
+   ],
+   "title": "JRF / Project Associate-I, HarnessGov AI agents for urban governance (Computer Science)",
+   "type": "Central Govt",
+   "id": "nitc-jrf-pa1-harnessgov-jp525-2026"
+  },
+  {
    "added": "2026-11-28T11:55:00+05:30",
    "apply": "",
    "field": "Teaching & Research",
@@ -10842,6 +11257,70 @@
    "title": "Executive (Finance)",
    "type": "PSU",
    "id": "ntpc-finance-2026"
+  },
+  {
+   "added": "2026-12-16T08:01:30+05:30",
+   "apply": "",
+   "country": "Singapore",
+   "field": "Teaching & Research",
+   "kind": [
+    "postdoc"
+   ],
+   "lastDate": "2026-12-31",
+   "lastIST": "21:29",
+   "lastTime": "11:59 PM Singapore time (9:29 PM IST)",
+   "notes": "Within 3 years of a PhD outside computer science, using AI in natural sciences, engineering or mathematics; NTU faculty mentor letter needed. SGD 80,000 to 100,000 a year, up to two years. From news reports; confirm on the official notice.",
+   "notice": "https://www.ntu.edu.sg/research/research-careers/the-eric-and-wendy-schmidt-ai-in-science-postdoctoral-fellowship",
+   "noticePdf": false,
+   "org": "Nanyang Technological University, Singapore",
+   "posts": null,
+   "quals": [
+    "phd",
+    "pdf"
+   ],
+   "ref": "",
+   "state": "International",
+   "subjects": [
+    "Life Sciences",
+    "Physics",
+    "Chemistry",
+    "Mathematics",
+    "Materials Science"
+   ],
+   "title": "Eric and Wendy Schmidt AI in Science Postdoctoral Fellowship",
+   "type": "International",
+   "id": "ntu-schmidt-ai-science-pdf-2026"
+  },
+  {
+   "added": "2026-12-16T08:01:30+05:30",
+   "apply": "https://apps.ntu.edu.sg/TRACS_ui/welcomepage?pgm=WPPF",
+   "country": "Singapore",
+   "field": "Teaching & Research",
+   "kind": [
+    "postdoc"
+   ],
+   "lastDate": "2026-12-31",
+   "lastIST": "21:29",
+   "lastTime": "11:59 PM Singapore time (9:29 PM IST)",
+   "notes": "Within 5 years of a PhD; one year at NTU followed by one year with a WASP group in Sweden; salary up to SGD 80,000 a year. Referee reports due 7 Jan 2027. From news reports; confirm on the official notice.",
+   "notice": "https://www.ntu.edu.sg/research/research-careers/presidential-postdoctoral-fellowship-%28ppf%29",
+   "noticePdf": false,
+   "org": "Nanyang Technological University, Singapore (with WASP, Sweden)",
+   "posts": 5,
+   "quals": [
+    "phd",
+    "pdf"
+   ],
+   "ref": "",
+   "state": "International",
+   "subjects": [
+    "Computer Science",
+    "Mathematics",
+    "Electrical & Electronics"
+   ],
+   "title": "Wallenberg-NTU Presidential Postdoctoral Fellowship 2027 (AI and data science)",
+   "type": "International",
+   "id": "ntu-wallenberg-ppf-2027"
   },
   {
    "added": "2026-11-22T06:10:00Z",
@@ -11837,6 +12316,33 @@
    "id": "rcb-pjrf-48-2026"
   },
   {
+   "added": "2026-12-16T08:01:30+05:30",
+   "apply": "https://www.rcfltd.com",
+   "field": "Engineering & Technical",
+   "lastDate": "2027-01-02",
+   "lastIST": "17:00",
+   "lastTime": "5:00 PM IST",
+   "notes": "Online from 19 Dec 2026, 8:00 AM; 2 years' experience needed; age limit 30 or 31 by post as on 1 Dec 2026; fee Rs 700 plus GST (nil for SC/ST/women/PwBD/ex-servicemen). Selection by skill test. From news reports; confirm on the official notice.",
+   "notice": "https://www.rcfltd.com/files/Final%20Detailed%20Advertisement%20direct%20skill%20test%2014122026.pdf",
+   "noticePdf": true,
+   "org": "Rashtriya Chemicals and Fertilizers Ltd (RCF)",
+   "posts": 7,
+   "quals": [
+    "10",
+    "dip",
+    "grad"
+   ],
+   "ref": "05122026",
+   "state": "All India",
+   "subjects": [
+    "Nursing & Medicine",
+    "Any"
+   ],
+   "title": "Equipment Attendant (3), Boiler Operator (2), Nurse (1) & X-Ray Technician (1)",
+   "type": "PSU",
+   "id": "rcf-skill-test-7-05122026"
+  },
+  {
    "added": "2026-11-27T20:46:00+05:30",
    "apply": "https://www.rcfltd.com/hrrecruitment/recruitment-1",
    "field": "Engineering & Technical",
@@ -12209,6 +12715,36 @@
    "title": "Act Apprentice",
    "type": "Central Govt",
    "id": "rrc-nr-apprentice-2026"
+  },
+  {
+   "added": "2026-12-16T08:01:30+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "kind": [
+    "phd"
+   ],
+   "lab": true,
+   "lastDate": "2026-12-31",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Master's in Physics, Engineering Physics, Optics or Photonics with 55% and JEST, NET or GATE (Physics); age up to 28; Rs 37,000 + 30% HRA. Email one PDF to quic-job@rri.res.in.",
+   "notice": "https://www.rri.res.in/sites/default/files/other-openings/NQM_QuiC_US-05.pdf",
+   "noticePdf": true,
+   "org": "Raman Research Institute, Bengaluru",
+   "posts": 2,
+   "quals": [
+    "pg",
+    "res"
+   ],
+   "ref": "NQM/QuiC/US-05",
+   "state": "Karnataka",
+   "subjects": [
+    "Physics"
+   ],
+   "title": "PhD-track Junior Research Fellow, experimental quantum communication (National Quantum Mission)",
+   "type": "Central Govt",
+   "verified": true,
+   "id": "rri-jrf-quic-us05-2026"
   },
   {
    "added": "2026-12-04T02:55:00+05:30",
@@ -12977,10 +13513,10 @@
    "added": "2026-11-22T13:30:00Z",
    "apply": "https://ssc.gov.in",
    "field": "Admin & Clerical",
-   "lastDate": "2026-12-08",
+   "lastDate": "2026-12-22",
    "lastIST": "23:00",
    "lastTime": "11:00 PM IST",
-   "notes": "Departmental exam open only to serving Grade 'D' Stenographers of CSSS, Railway Board, AFHQ, IFS(B) and others with the required years of service; hard copy through proper channel by 22 Dec 2026. From news reports; confirm on the official notice.",
+   "notes": "Departmental exam open only to serving Grade 'D' Stenographers of CSSS, Railway Board, AFHQ, IFS(B) and others with the required years of service. Online last date extended from 8 Dec to 22 Dec 2026; hard copy through proper channel by 5 Jan 2027. From news reports; confirm on the official notice.",
    "notice": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_STENO-LDC_2026.pdf",
    "noticePdf": true,
    "org": "Staff Selection Commission",
@@ -13210,6 +13746,34 @@
    "title": "MPSO / Assistant Section Officer",
    "type": "State Govt",
    "id": "tgpsc-aso-2026"
+  },
+  {
+   "added": "2026-12-16T08:01:30+05:30",
+   "apply": "",
+   "field": "Health",
+   "lab": true,
+   "lastDate": "2026-12-22",
+   "lastIST": "17:00",
+   "lastTime": "5:00 PM IST",
+   "notes": "Six-month project post at Rs 12,000 per month; DMLT with 5 years' experience, or B.Sc with 2 years' TB laboratory experience. Apply by post to the Dean. From news reports; confirm on the official notice.",
+   "notice": "https://cdn.s3waas.gov.in/s39a96876e2f8f3dc4f3cf45f02c61c0c1/uploads/2026/12/17968189294559.pdf",
+   "noticePdf": true,
+   "org": "Government Theni Medical College, Tamil Nadu",
+   "posts": 1,
+   "quals": [
+    "12",
+    "dip",
+    "grad"
+   ],
+   "ref": "9437/Scheme/STF-ORC/2026",
+   "state": "Tamil Nadu",
+   "subjects": [
+    "Medical Lab Technology",
+    "Microbiology"
+   ],
+   "title": "Lab Technician, TB operational research project (Microbiology)",
+   "type": "State Govt",
+   "id": "theni-gmc-lab-technician-tb-2026"
   },
   {
    "added": "2026-12-12T08:05:00+05:30",
@@ -13455,6 +14019,31 @@
    "title": "Laboratory Technician (walk-in, 1 Dec 2026)",
    "type": "State Govt",
    "id": "uasd-labtech-2026"
+  },
+  {
+   "added": "2026-12-16T08:01:30+05:30",
+   "apply": "https://www.uco.bank.in",
+   "field": "Banking",
+   "lastDate": "2027-01-04",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Age 45 to 65 as on 1 Dec 2026, with substantial experience in the field; qualifications are given post-wise in the notice. Online application with fee. From news reports; confirm on the official notice.",
+   "notice": "https://www.uco.bank.in/documents/20120/1243995/Advertisement+AI-ML+&+Cyber+Security+Advisor.pdf/333cccd3-ef46-e423-91f3-902535f6b30b?t=1797274336923",
+   "noticePdf": true,
+   "org": "UCO Bank",
+   "posts": 2,
+   "quals": [
+    "grad",
+    "pg"
+   ],
+   "ref": "HO/HRM/RECR/2026-27/COM-04",
+   "state": "All India",
+   "subjects": [
+    "Computer Science"
+   ],
+   "title": "Advisor, AI/ML (1) & Advisor, Cyber Security (1), contract",
+   "type": "PSU",
+   "id": "uco-bank-advisor-aiml-cyber-2027"
   },
   {
    "added": "2026-12-02T18:55:00+05:30",
