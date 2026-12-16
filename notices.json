@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T09:58:06+05:30",
+ "updated": "2026-12-16T10:54:11+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -1824,6 +1824,29 @@
    "id": "bfuhs-mru-faridkot-5-2026"
   },
   {
+   "added": "2026-12-16T10:53:46+05:30",
+   "apply": "https://www.bgss.in/careers/all",
+   "field": "Banking",
+   "lastDate": "2026-12-31",
+   "notes": "12th pass for Sales Officer; 12th pass with DRA certificate for collection roles; graduate for most managerial roles. Apply on the BGSSL careers page or by email with a resume. From news reports; confirm on the official notice.",
+   "notice": "https://www.bgss.in/careers/all",
+   "noticePdf": false,
+   "org": "Baroda Global Shared Services Ltd (BGSSL), Bank of Baroda subsidiary",
+   "posts": 2313,
+   "quals": [
+    "12",
+    "grad"
+   ],
+   "ref": "",
+   "state": "All India",
+   "subjects": [
+    "Any"
+   ],
+   "title": "Field Collection (2,000), Sales Officer (200), Debt Recovery Agent (50) and other posts",
+   "type": "PSU",
+   "id": "bgssl-2313-posts-2026"
+  },
+  {
    "added": "2026-11-22T07:45:00Z",
    "apply": "",
    "field": "Teaching & Research",
@@ -2243,6 +2266,33 @@
    "id": "bpsc-aedo-16-2026"
   },
   {
+   "added": "2026-12-16T10:53:46+05:30",
+   "apply": "https://bpsconline.bihar.gov.in/",
+   "field": "Agriculture",
+   "lastDate": "2027-01-12",
+   "notes": "Online applications from 15 Dec 2026; fee Rs 100 payable by 11 Jan 2027. Age 21 to 37 (UR male), 40 (UR women, BC/EBC), 42 (SC/ST) as on 1 Aug 2026. From news reports; confirm on the official notice.",
+   "notice": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Agriculture-Advt-No.-17-to-21-2026_BPSC-20261126-mj9cbs.pdf",
+   "noticePdf": true,
+   "org": "Bihar Public Service Commission (BPSC), Agriculture Department",
+   "posts": 147,
+   "quals": [
+    "grad",
+    "eng"
+   ],
+   "ref": "Advt. Nos. 17/2026 to 21/2026",
+   "state": "Bihar",
+   "subjects": [
+    "Agriculture",
+    "Statistics",
+    "Mathematics",
+    "Chemistry",
+    "Physics"
+   ],
+   "title": "Assistant Director: Agricultural Engineering (50), Statistics (36), Chemistry (21), Plant Protection (14) & Weights and Measures posts (26)",
+   "type": "State Govt",
+   "id": "bpsc-agri-ad-ac-147-17-21-2026"
+  },
+  {
    "added": "2026-12-03T14:05:00+05:30",
    "apply": "https://bpsc.bihar.gov.in",
    "field": "Teaching & Research",
@@ -2313,6 +2363,28 @@
    "title": "District Art and Culture Officer",
    "type": "State Govt",
    "id": "bpsc-daco-26-2026"
+  },
+  {
+   "added": "2026-12-16T10:53:46+05:30",
+   "apply": "https://bpsconline.bihar.gov.in/",
+   "field": "Other",
+   "lastDate": "2027-01-22",
+   "notes": "Online applications from 23 Dec 2026; fee Rs 100 payable by 21 Jan 2027. PG in Ancient Indian History or Archaeology with a PG diploma in Museology/Archaeology or 3 years' experience. From news reports; confirm on the official notice.",
+   "notice": "https://bpsc.bihar.gov.in/",
+   "noticePdf": false,
+   "org": "Bihar Public Service Commission (BPSC)",
+   "posts": 2,
+   "quals": [
+    "pg"
+   ],
+   "ref": "Advt. No. 27/2026",
+   "state": "Bihar",
+   "subjects": [
+    "Arts & Humanities"
+   ],
+   "title": "Exploration and Excavation Officer / Assistant Director (Conservation) / Conservation Officer",
+   "type": "State Govt",
+   "id": "bpsc-exploration-officer-27-2026"
   },
   {
    "added": "2026-12-12T15:05:00+05:30",
@@ -2770,6 +2842,31 @@
    "title": "Project Associate-I (5) & Research Associate-I (1), walk-in 30 Nov to 7 Dec 2026",
    "type": "Central Govt",
    "id": "cgcri-pa-ra-walkin-2026"
+  },
+  {
+   "added": "2026-12-16T10:53:46+05:30",
+   "apply": "https://cgssb.cgstate.gov.in/",
+   "field": "Engineering & Technical",
+   "lastDate": "2027-01-08",
+   "notes": "Online applications from 15 Dec 2026; written exam on 14 Mar 2027. Minimum age 21, maximum 35 for Chhattisgarh residents (up to 45 with relaxations); fee Rs 350 (OBC Rs 250, SC/ST/PwD Rs 200). From news reports; confirm on the official notice.",
+   "notice": "https://cgssb.cgstate.gov.in/",
+   "noticePdf": false,
+   "org": "Chhattisgarh Karmachari Chayan Mandal (CGSSB)",
+   "posts": 215,
+   "quals": [
+    "dip",
+    "eng"
+   ],
+   "ref": "",
+   "state": "Chhattisgarh",
+   "subjects": [
+    "Civil Engineering",
+    "Electrical & Electronics",
+    "Mechanical Engineering"
+   ],
+   "title": "Sub Engineer: Civil (197), Electrical (17), Electrical/Mechanical (1)",
+   "type": "State Govt",
+   "id": "cgssb-sub-engineer-215-2026"
   },
   {
    "added": "2026-12-12T10:05:00+05:30",
@@ -4269,6 +4366,35 @@
    "id": "dhfws-rampurhat-ayush-24-2026"
   },
   {
+   "added": "2026-12-16T10:53:46+05:30",
+   "apply": "",
+   "field": "Health",
+   "lastDate": "2026-12-27",
+   "lastIST": "17:00",
+   "lastTime": "5:00 PM IST",
+   "notes": "Temporary contract posts. Applications must reach the District Health Office, 219 Race Course Road, Coimbatore-18, in person or by Speed Post; age limits vary by post. From news reports; confirm on the official notice.",
+   "notice": "https://coimbatore.nic.in/",
+   "noticePdf": false,
+   "org": "District Health Society, Coimbatore",
+   "posts": 99,
+   "quals": [
+    "8",
+    "12",
+    "dip",
+    "med"
+   ],
+   "ref": "",
+   "state": "Tamil Nadu",
+   "subjects": [
+    "Nursing & Medicine",
+    "Medical Lab Technology",
+    "Pharmacy"
+   ],
+   "title": "Contract health posts: Urban Health Nurse (55), Hospital Worker, Dispenser, Therapeutic Assistant, Lab Technician (1) and others",
+   "type": "State Govt",
+   "id": "dhs-coimbatore-99-posts-2026"
+  },
+  {
    "added": "2026-12-04T15:55:00+05:30",
    "apply": "https://ora.digitalindiacorporation.in/",
    "field": "Engineering & Technical",
@@ -5710,6 +5836,29 @@
    "id": "gsl-nonexec-09-2026"
   },
   {
+   "added": "2026-12-16T10:53:46+05:30",
+   "apply": "https://gssc.goa.gov.in/",
+   "field": "Admin & Clerical",
+   "lastDate": "2027-01-04",
+   "notes": "Online only; 10th pass or ITI by post; knowledge of Konkani essential; age up to 45 with relaxations. Fee Rs 200 (OBC/EWS Rs 100, SC/ST Rs 50, PwD nil). From news reports; confirm on the official notice.",
+   "notice": "https://gssc.goa.gov.in/",
+   "noticePdf": false,
+   "org": "Goa Staff Selection Commission",
+   "posts": 676,
+   "quals": [
+    "10",
+    "iti"
+   ],
+   "ref": "Advt. No. 05/2026",
+   "state": "Goa",
+   "subjects": [
+    "Any"
+   ],
+   "title": "Group C posts: Multi Tasking Staff (507), Light Vehicle Driver (52), Sailor (42), Milkman (23) and others",
+   "type": "State Govt",
+   "id": "gssc-goa-group-c-676-05-2026"
+  },
+  {
    "added": "2026-11-28T06:52:00+05:30",
    "apply": "https://ojas.gujarat.gov.in",
    "field": "Health",
@@ -6519,6 +6668,32 @@
    "id": "icar-iior-yp1-walkin-18-dec-2026"
   },
   {
+   "added": "2026-12-16T10:53:46+05:30",
+   "apply": "",
+   "field": "Agriculture",
+   "lab": true,
+   "lastDate": "2026-12-28",
+   "lastIST": "09:30",
+   "lastTime": "9:30 AM IST (walk-in reporting)",
+   "notes": "Walk-in on 28 Dec 2026, reporting 9:30 AM. YP-I: B.Sc Agriculture, Rs 30,000 per month; Field/Laboratory Assistant: any graduate, Rs 25,000 per month; age 21-45. From news reports; confirm on the official notice.",
+   "notice": "https://isri.res.in/iisr/download/announcement/vacancy/vacancy2026-17.pdf",
+   "noticePdf": true,
+   "org": "ICAR-Indian Sugarcane Research Institute (ISRI), Lucknow",
+   "posts": 2,
+   "quals": [
+    "grad"
+   ],
+   "ref": "F. No. 13-01/2020-Adm.I dated 11.12.2026",
+   "state": "Uttar Pradesh",
+   "subjects": [
+    "Agriculture",
+    "Any"
+   ],
+   "title": "Young Professional-I (1) & Field/Laboratory Assistant (1), walk-in",
+   "type": "Central Govt",
+   "id": "icar-isri-yp1-fla-walkin-28-dec-2026"
+  },
+  {
    "added": "2026-12-05T04:05:00+05:30",
    "apply": "",
    "field": "Agriculture",
@@ -6657,6 +6832,37 @@
    "title": "Assistant Commandant (General Duty and Technical), 2028 batch",
    "type": "Central Govt",
    "id": "icg-assistant-commandant-2028-batch"
+  },
+  {
+   "added": "2026-12-16T10:53:46+05:30",
+   "apply": "",
+   "country": "Poland",
+   "field": "Teaching & Research",
+   "kind": [
+    "postdoc"
+   ],
+   "lab": true,
+   "lastDate": "2027-01-16",
+   "lastIST": "04:29",
+   "lastTime": "4:29 AM IST (15 Jan 2027, 11:59 PM Warsaw time)",
+   "notes": "36-month posts from 1 Aug 2027, about EUR 4,350 gross per month. PhD required, with no more than 12 months in Poland in the past 36 months, and a signed statement from a host PI; apply by email. From news reports; confirm on the official notice.",
+   "notice": "https://materialize.edu.pl/open-call--recruitment-announcement",
+   "noticePdf": false,
+   "org": "Institute of Organic Chemistry, Polish Academy of Sciences, Warsaw",
+   "posts": 15,
+   "quals": [
+    "pdf",
+    "phd"
+   ],
+   "ref": "",
+   "state": "International",
+   "subjects": [
+    "Chemistry",
+    "Materials Science"
+   ],
+   "title": "MATERIALIZE Postdoctoral Fellowships (MSCA COFUND), 15 positions",
+   "type": "International",
+   "id": "ichopas-materialize-postdoc-2027"
   },
   {
    "added": "2026-11-27T13:55:00+05:30",
@@ -7354,6 +7560,32 @@
    "id": "iiserk-jrf-bio-john-2026"
   },
   {
+   "added": "2026-12-16T10:53:46+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-20",
+   "notes": "Apply by email with CV to the project investigator, Prof. Prasanta Sanyal. JRF: M.Sc with NET/GATE, Rs 37,000 plus HRA, age up to 32; Field Assistant: B.Sc, Rs 20,000 plus HRA, age up to 50; no fee. From news reports; confirm on the official notice.",
+   "notice": "https://www.iiserkol.ac.in/web/assets/advertisements/1797314902_adv_psanyal_jrf_pa_dec_2026.pdf",
+   "noticePdf": true,
+   "org": "IISER Kolkata, Centre for Climate and Environmental Studies",
+   "posts": 3,
+   "quals": [
+    "pg",
+    "res",
+    "grad"
+   ],
+   "ref": "ANRF/ARG/2025009036/EAS",
+   "state": "West Bengal",
+   "subjects": [
+    "Environmental Science",
+    "Agriculture"
+   ],
+   "title": "Junior Research Fellow (2) & Field Assistant (1), ANRF crop rotation and soil health project",
+   "type": "Central Govt",
+   "id": "iiserk-jrf-fa-soil-health-anrf-2026"
+  },
+  {
    "added": "2026-11-26T04:30:00Z",
    "apply": "",
    "field": "Teaching & Research",
@@ -7757,6 +7989,32 @@
    "title": "Project Technician, Civil Engineering project",
    "type": "Central Govt",
    "id": "iitg-ptech-civil-2026"
+  },
+  {
+   "added": "2026-12-16T10:53:46+05:30",
+   "apply": "https://iitg.ac.in/rndproj/recruitment/",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-18",
+   "lastIST": "17:00",
+   "lastTime": "5:00 PM IST",
+   "notes": "PhD in Engineering with experience in solar thermal systems; Rs 47,000 per month, 3 months. Offline interview on 22 Dec 2026, 10:00 AM. From news reports; confirm on the official notice.",
+   "notice": "https://www.iitg.ac.in/pdf/53b8cf7d8bb7120421e6f5065e440756.pdf",
+   "noticePdf": true,
+   "org": "IIT Guwahati, School of Energy Science and Engineering",
+   "posts": 1,
+   "quals": [
+    "phd",
+    "res"
+   ],
+   "ref": "",
+   "state": "Assam",
+   "subjects": [
+    "Mechanical Engineering"
+   ],
+   "title": "Research Associate, solar thermal systems (PI Dr Pankaj Kalita)",
+   "type": "Central Govt",
+   "id": "iitg-ra-solar-thermal-dec-2026"
   },
   {
    "added": "2026-11-22T22:30:00Z",
@@ -9888,6 +10146,30 @@
    "id": "mc-das-college-sonai-ap-alib-2026"
   },
   {
+   "added": "2026-12-16T10:53:46+05:30",
+   "apply": "",
+   "field": "Banking",
+   "lastDate": "2026-12-28",
+   "lastIST": "16:30",
+   "lastTime": "4:30 PM IST",
+   "notes": "Offline application by post or in person; graduate with computer and Kannada knowledge and 10 years' residence in Karnataka. Fee Rs 1,000 (SC/ST/Cat-I Rs 500); general age 18-35. From news reports; confirm on the official notice.",
+   "notice": "https://www.mcc.bank.in/career",
+   "noticePdf": false,
+   "org": "Mangalore Catholic Co-operative Bank Ltd (MCC Bank)",
+   "posts": 29,
+   "quals": [
+    "grad"
+   ],
+   "ref": "",
+   "state": "Karnataka",
+   "subjects": [
+    "Any"
+   ],
+   "title": "Senior Manager (1), Manager (5), Assistant Manager (6), Senior Assistant (7), Junior Assistant (10)",
+   "type": "Private",
+   "id": "mcc-bank-mangalore-29-2026"
+  },
+  {
    "added": "2026-11-28T06:52:00+05:30",
    "apply": "https://nhmssd.assam.gov.in/eHRMIS_latest/Recruitments/",
    "field": "Teaching & Research",
@@ -11327,6 +11609,30 @@
    "id": "nitc-jrf-cherthala-digital-twin-2026"
   },
   {
+   "added": "2026-12-16T10:53:46+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lastDate": "2026-12-22",
+   "notes": "Apply by email; online interview on 23 Dec 2026. B.Tech Mechanical with M.Tech Thermal/Energy (7.5 CGPA), age up to 30; JRF Rs 37,000 or PA-I Rs 30,000 plus 20% HRA. From news reports; confirm on the official notice.",
+   "notice": "https://nitc.ac.in/imgserver/uploads/attachments/Ed__c9b02489-0028-4b44-81e3-951456f4d29c_.pdf",
+   "noticePdf": true,
+   "org": "NIT Calicut",
+   "posts": 1,
+   "quals": [
+    "eng",
+    "pg",
+    "res"
+   ],
+   "ref": "NITC/MED/C-CECE/FILTRED/CONSPROJ/VKS/2024/01",
+   "state": "Kerala",
+   "subjects": [
+    "Mechanical Engineering"
+   ],
+   "title": "Junior Research Fellow / Project Associate-I, AI-driven AgriCarbon Exchange Platform (Mechanical Engineering)",
+   "type": "Central Govt",
+   "id": "nitc-jrf-pa1-agricarbon-2026"
+  },
+  {
    "added": "2026-12-04T11:05:00+05:30",
    "apply": "",
    "field": "Teaching & Research",
@@ -11824,6 +12130,37 @@
    "title": "Technical Assistant (Accounts) (10) & Technical Assistant (5)",
    "type": "Central Govt",
    "id": "npc-ta-accounts-15-2026"
+  },
+  {
+   "added": "2026-12-16T10:53:46+05:30",
+   "apply": "https://recruitment-recrutement.nrc-cnrc.gc.ca/job/Ottawa-Postdoctoral-Fellow%2C-InorganicOrganometallic-Polymer-Synthesis-for-Advanced-Ceramics-ON/607470417/",
+   "country": "Canada",
+   "field": "Teaching & Research",
+   "kind": [
+    "postdoc"
+   ],
+   "lab": true,
+   "lastDate": "2027-01-08",
+   "lastIST": "10:29",
+   "lastTime": "10:29 AM IST (7 Jan 2027, 11:59 PM Eastern Time)",
+   "notes": "Two-year term; PhD in chemistry or a related field awarded on or after 1 July 2024 or expected within 6 months. CAD 83,985 to 116,641 per year; preference for Canadian citizens and permanent residents. From news reports; confirm on the official notice.",
+   "notice": "https://recruitment-recrutement.nrc-cnrc.gc.ca/job/Ottawa-Postdoctoral-Fellow%2C-InorganicOrganometallic-Polymer-Synthesis-for-Advanced-Ceramics-ON/607470417/",
+   "noticePdf": false,
+   "org": "National Research Council Canada, Ottawa",
+   "posts": 1,
+   "quals": [
+    "pdf",
+    "phd"
+   ],
+   "ref": "Requisition 26286",
+   "state": "International",
+   "subjects": [
+    "Chemistry",
+    "Materials Science"
+   ],
+   "title": "Postdoctoral Fellow, Inorganic/Organometallic Polymer Synthesis for Advanced Ceramics",
+   "type": "International",
+   "id": "nrc-canada-pdf-inorganic-polymer-2027"
   },
   {
    "added": "2026-11-25T13:50:00+05:30",
@@ -12708,6 +13045,32 @@
    "title": "Director (Technical), Board-level post",
    "type": "PSU",
    "id": "pesb-secl-director-tech-116-2026"
+  },
+  {
+   "added": "2026-12-16T10:53:46+05:30",
+   "apply": "",
+   "field": "Health",
+   "lastDate": "2027-01-30",
+   "notes": "Online applications from 14 Dec 2026; age 18-30 as on 30 Jan 2027; fee Rs 1,500 (SC/ST Rs 800). Includes 19 Masalchi/Bearer, 9 Pharmacist and 7 Security Guard posts. From news reports; confirm on the official notice.",
+   "notice": "https://pgimer.edu.in/PGIMER_PORTAL/PGIMERPORTAL/home.jsp",
+   "noticePdf": false,
+   "org": "PGIMER Chandigarh",
+   "posts": 47,
+   "quals": [
+    "10",
+    "12",
+    "dip",
+    "grad"
+   ],
+   "ref": "PGI/RC/057/2026/3502",
+   "state": "Chandigarh",
+   "subjects": [
+    "Pharmacy",
+    "Any"
+   ],
+   "title": "Group B & C posts: Masalchi/Bearer, Pharmacist, Security Guard, Data Entry Operator, Junior Technician and others",
+   "type": "Central Govt",
+   "id": "pgimer-group-bc-47-2026"
   },
   {
    "added": "2026-11-26T12:55:00+05:30",
