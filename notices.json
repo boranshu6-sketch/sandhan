@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T16:56:10+05:30",
+ "updated": "2026-12-16T17:54:14+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -207,6 +207,31 @@
    "title": "Managing Director",
    "type": "State Govt",
    "id": "agcl-managing-director-2026"
+  },
+  {
+   "added": "2026-12-16T17:53:50+05:30",
+   "apply": "",
+   "field": "Admin & Clerical",
+   "lastDate": "2027-01-05",
+   "lastIST": "17:00",
+   "lastTime": "5:00 PM IST",
+   "notes": "CA, cost accountant or full-time MBA (Finance) with 10 years' experience including 2 at managerial level; age up to 62; about Rs 1,48,500 a month. Three-year contract in Delhi; application by post to reach Safdarjung Airport office by the closing time. From news reports; confirm on the official notice.",
+   "notice": "https://aiahl.in/",
+   "noticePdf": false,
+   "org": "AI Assets Holding Limited (AIAHL), New Delhi",
+   "posts": 1,
+   "quals": [
+    "pg"
+   ],
+   "ref": "",
+   "state": "All India",
+   "subjects": [
+    "Commerce & Accounts",
+    "Management"
+   ],
+   "title": "Deputy Chief Finance Officer (fixed term)",
+   "type": "PSU",
+   "id": "aiahl-dy-cfo-2027"
   },
   {
    "added": "2026-12-16T14:55:09+05:30",
@@ -637,6 +662,31 @@
    "title": "Research Assistant (4 posts), CST-UP project on N-heterocyclic carbene complexes, Department of Chemistry",
    "type": "Central Govt",
    "id": "allduniv-ra-cstup-chemistry-2026"
+  },
+  {
+   "added": "2026-12-16T17:53:50+05:30",
+   "apply": "",
+   "field": "Admin & Clerical",
+   "lastDate": "2027-01-04",
+   "lastIST": "17:00",
+   "lastTime": "5:00 PM IST",
+   "notes": "Graduate and ICSI Associate or Fellow member with 5 years' experience; age up to 50 (PSU employees up to 62); Rs 80,000 a month. Application by post; fee Rs 1,500 by demand draft for General/OBC, nil for SC/ST. From news reports; confirm on the official notice.",
+   "notice": "https://plone.allianceair.in/allianceair/en/assets/careers/company-secretary-advertisment-final.pdf",
+   "noticePdf": true,
+   "org": "Alliance Air Aviation Limited, New Delhi",
+   "posts": 1,
+   "quals": [
+    "grad"
+   ],
+   "ref": "",
+   "state": "All India",
+   "subjects": [
+    "Commerce & Accounts",
+    "Law"
+   ],
+   "title": "Company Secretary (5-year fixed term)",
+   "type": "PSU",
+   "id": "alliance-air-company-secretary-2027"
   },
   {
    "added": "2026-12-09T12:55:00+05:30",
@@ -3509,6 +3559,30 @@
    "id": "copenhagen-interact-msca-phd-2027"
   },
   {
+   "added": "2026-12-16T17:53:50+05:30",
+   "apply": "",
+   "field": "Admin & Clerical",
+   "lastDate": "2026-12-23",
+   "lastIST": "13:00",
+   "lastTime": "1:00 PM IST (walk-in from 11:00 AM)",
+   "notes": "Walk-in on 23 Dec 2026, 11 AM to 1 PM, at the branch office, Cinema Road, Adilabad. Up to 85 days at Rs 22,000 a month; 10th pass; age up to 35 as on 15 Dec 2026 (SC/ST +5, OBC +3). From news reports; confirm on the official notice.",
+   "notice": "https://cotcorp.org.in/storage/recruitments-documents/recruitment_6b1fe263d061f1797251683.pdf",
+   "noticePdf": true,
+   "org": "Cotton Corporation of India Ltd, Adilabad branch",
+   "posts": 2,
+   "quals": [
+    "10"
+   ],
+   "ref": "CCI/ADL/HRD/Temp-MTS/2026",
+   "state": "Telangana",
+   "subjects": [
+    "Any"
+   ],
+   "title": "Temporary Multi-Tasking Staff (walk-in, residents of Adilabad city only)",
+   "type": "PSU",
+   "id": "cotcorp-adilabad-mts-walkin-23-dec-2026"
+  },
+  {
    "added": "2026-11-25T06:30:00Z",
    "apply": "https://www.cpcl.co.in",
    "field": "Engineering & Technical",
@@ -6348,6 +6422,30 @@
    "title": "Journeyman (55) & Driver (Vehicle) (3)",
    "type": "PSU",
    "id": "grse-journeyman-2026"
+  },
+  {
+   "added": "2026-12-16T17:53:50+05:30",
+   "apply": "",
+   "field": "Engineering & Technical",
+   "lastDate": "2026-12-28",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "B.E./B.Tech in Electrical and Electronics with 20 years' shipbuilding experience; age up to 63 as on 30 Nov 2026; Rs 1,10,000 a month. One-year contract, extendable; hard copy must reach GSL by the last date. From news reports; confirm on the official notice.",
+   "notice": "https://goashipyard.in/storage/clients_logo/1797251171.pdf",
+   "noticePdf": true,
+   "org": "Goa Shipyard Limited (GSL), Vasco-da-Gama",
+   "posts": 1,
+   "quals": [
+    "eng"
+   ],
+   "ref": "11/2026",
+   "state": "Goa",
+   "subjects": [
+    "Electrical & Electronics"
+   ],
+   "title": "Consultant (R&D), electrical and weapon design",
+   "type": "PSU",
+   "id": "gsl-consultant-rd-11-2026"
   },
   {
    "added": "2026-11-25T06:30:00Z",
@@ -9668,6 +9766,35 @@
    "id": "iitkgp-jrf-mbn-105-2026"
   },
   {
+   "added": "2026-12-16T17:53:50+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-22",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Apply online; degree in electronics or electrical engineering, selected through NET/GATE or another national exam. Up to Rs 37,000 a month; age limit 28. From news reports; confirm on the official notice.",
+   "notice": "https://erp.iitkgp.ac.in/SricWeb/showAdvtFilePdf.htm?ref_no=IIT/SRIC/R/NRA/2026/103",
+   "noticePdf": true,
+   "org": "IIT Kharagpur, Electronics & Electrical Communication Engineering",
+   "posts": 1,
+   "quals": [
+    "eng",
+    "pg",
+    "res"
+   ],
+   "ref": "IIT/SRIC/R/NRA/2026/103",
+   "state": "West Bengal",
+   "subjects": [
+    "Electrical & Electronics",
+    "Computer Science",
+    "Mathematics"
+   ],
+   "title": "Junior Research Fellow, topology-aware distributed signal processing project (ANRF)",
+   "type": "Central Govt",
+   "id": "iitkgp-jrf-nra-103-2026"
+  },
+  {
    "added": "2026-12-13T17:05:00+05:30",
    "apply": "https://erp.iitkgp.ac.in/SricWeb/temporaryJobs.htm",
    "field": "Teaching & Research",
@@ -10803,6 +10930,30 @@
    "id": "kav-barpeta-mlt-faculty-2026"
   },
   {
+   "added": "2026-12-16T17:53:50+05:30",
+   "apply": "https://cetonline.karnataka.gov.in/kea/",
+   "field": "Other",
+   "lastDate": "2026-12-30",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "LL.B. with at least 3 years' continuous practice as an advocate; age 25 to 42 (general), up to 47 for SC/ST/Category-1; fee Rs 750 (SC/ST/Cat-1 Rs 500, PwD Rs 250). Last date reported extended to 30 Dec 2026 by a corrigendum of 15 Dec. From news reports; confirm on the official notice.",
+   "notice": "https://cetonline.karnataka.gov.in/keawebentry456/lawkk2026/lawkkkannada.pdf",
+   "noticePdf": true,
+   "org": "Karnataka Examinations Authority (KEA)",
+   "posts": 52,
+   "quals": [
+    "grad"
+   ],
+   "ref": "ED/KEA/52/2026 (KK)",
+   "state": "Karnataka",
+   "subjects": [
+    "Law"
+   ],
+   "title": "Assistant Public Prosecutor-cum-Assistant Government Pleader (Kalyana-Karnataka cadre)",
+   "type": "State Govt",
+   "id": "kea-app-agp-kk-52-2026"
+  },
+  {
    "added": "2026-12-02T23:05:00+05:30",
    "apply": "https://cetonline.karnataka.gov.in/kea/gpcfdasdarpc2026",
    "field": "Admin & Clerical",
@@ -11435,6 +11586,38 @@
    "id": "mahametro-pune-41-09-2026"
   },
   {
+   "added": "2026-12-16T17:53:50+05:30",
+   "apply": "",
+   "country": "Germany",
+   "field": "Teaching & Research",
+   "kind": [
+    "postdoc"
+   ],
+   "lab": true,
+   "lastDate": "2027-02-01",
+   "lastIST": "04:29",
+   "lastTime": "4:29 AM IST (31 Jan 11:59 PM Germany time)",
+   "notes": "Full-time from 1 March 2027, EUR 4,855 to 5,474 gross a month. PhD in chemistry, chemical or synthetic biology, biochemistry or biophysics; apply by email with a single PDF. From news reports; confirm on the official notice.",
+   "notice": "https://euraxess.ec.europa.eu/jobs/487188",
+   "noticePdf": false,
+   "org": "University of Mainz, Department of Chemistry",
+   "posts": 1,
+   "quals": [
+    "phd",
+    "pdf"
+   ],
+   "ref": "",
+   "state": "International",
+   "subjects": [
+    "Chemistry",
+    "Biochemistry",
+    "Life Sciences"
+   ],
+   "title": "Postdoc, molecular communication with synthetic cells (Walther Lab)",
+   "type": "International",
+   "id": "mainz-pd-molcom-synthetic-cells-2027"
+  },
+  {
    "added": "2026-12-16T09:57:32+05:30",
    "apply": "",
    "country": "Germany",
@@ -11514,6 +11697,37 @@
    "title": "Assistant Professor (History 1, Economics 1, Political Science 1)",
    "type": "State Govt",
    "id": "marangi-mahavidyalaya-ap-2026"
+  },
+  {
+   "added": "2026-12-16T17:53:50+05:30",
+   "apply": "https://stellenangebote.uni-marburg.de/jobposting/45f82ff3c99d9855618b903b26b3de913b2e694a0",
+   "country": "Germany",
+   "field": "Teaching & Research",
+   "kind": [
+    "postdoc"
+   ],
+   "lab": true,
+   "lastDate": "2027-01-17",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Full-time for two years, pay scale TV-H E 13. PhD in chemistry with a strong organic synthesis or chemical biology background; project on dye chemistry. From news reports; confirm on the official notice.",
+   "notice": "https://stellenangebote.uni-marburg.de/jobposting/45f82ff3c99d9855618b903b26b3de913b2e694a0",
+   "noticePdf": false,
+   "org": "University of Marburg",
+   "posts": 1,
+   "quals": [
+    "phd",
+    "pdf"
+   ],
+   "ref": "",
+   "state": "International",
+   "subjects": [
+    "Chemistry",
+    "Biochemistry"
+   ],
+   "title": "Postdoctoral Researcher in Bioorganic Chemistry (Vázquez group)",
+   "type": "International",
+   "id": "marburg-pd-bioorganic-chemistry-2027"
   },
   {
    "added": "2026-12-04T02:55:00+05:30",
@@ -12924,6 +13138,33 @@
    "title": "Junior Research Fellow (Project), DBT project on Helicobacter pylori EngA GTPase",
    "type": "Central Govt",
    "id": "nii-jrf-hpylori-enga-2026"
+  },
+  {
+   "added": "2026-12-16T17:53:50+05:30",
+   "apply": "",
+   "field": "Health",
+   "lab": true,
+   "lastDate": "2026-12-21",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Temporary for one year; Rs 20,000 a month plus HRA; age up to 35. 12th (science) with a medical lab technician diploma, DMLT or B.Sc., with experience as per notice. Form-B application by post or in person to the Department of Pathology, NIMS. From news reports; confirm on the official notice.",
+   "notice": "https://nims.edu.in/NIMSWP/upload/recruitment_uploads/2026-12-10/SRCLAB2022.pdf",
+   "noticePdf": true,
+   "org": "Nizam's Institute of Medical Sciences (NIMS), Hyderabad",
+   "posts": 1,
+   "quals": [
+    "12",
+    "dip",
+    "grad"
+   ],
+   "ref": "AC-3/R&P/598/2022",
+   "state": "Telangana",
+   "subjects": [
+    "Medical Lab Technology"
+   ],
+   "title": "Lab Technician-III, DIAMONDS project (Pathology)",
+   "type": "State Govt",
+   "id": "nims-hyd-lab-tech3-diamonds-2026"
   },
   {
    "added": "2026-12-16T16:55:35+05:30",
@@ -17201,6 +17442,38 @@
    "title": "Finance Officer, Assistant Engineer (Civil), Hindi Translation Officer, Security Inspector",
    "type": "Central Govt",
    "id": "tripura-univ-nonteaching-nt2-2026"
+  },
+  {
+   "added": "2026-12-16T17:53:50+05:30",
+   "apply": "https://www.career.tu-darmstadt.de/tu-darmstadt/job/59539",
+   "country": "Germany",
+   "field": "Teaching & Research",
+   "kind": [
+    "phd"
+   ],
+   "lab": true,
+   "lastDate": "2027-01-13",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Paid under the TU Darmstadt collective agreement (TV-TU). Very good Master's degree in biology, biochemistry, biotechnology or a related field; apply online through the university's career portal. From news reports; confirm on the official notice.",
+   "notice": "https://www.career.tu-darmstadt.de/tu-darmstadt/job/59539",
+   "noticePdf": false,
+   "org": "TU Darmstadt, Department of Biology",
+   "posts": 1,
+   "quals": [
+    "pg",
+    "phd"
+   ],
+   "ref": "",
+   "state": "International",
+   "subjects": [
+    "Life Sciences",
+    "Biochemistry",
+    "Biotechnology"
+   ],
+   "title": "PhD position in Synthetic Biology and Protein Engineering (Stein group)",
+   "type": "International",
+   "id": "tudarmstadt-phd-synbio-protein-eng-2027"
   },
   {
    "added": "2026-12-02T14:58:00+05:30",
