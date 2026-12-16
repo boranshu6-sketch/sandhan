@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T10:54:11+05:30",
+ "updated": "2026-12-16T11:55:07+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -1345,6 +1345,38 @@
    "id": "av-pub-mangaldai-guest-2026"
   },
   {
+   "added": "2026-12-16T11:54:29+05:30",
+   "apply": "",
+   "country": "Portugal",
+   "field": "Teaching & Research",
+   "kind": [
+    "postdoc"
+   ],
+   "lab": true,
+   "lastDate": "2027-01-08",
+   "lastIST": "05:29",
+   "lastTime": "5:29 AM IST, 8 Jan (11:59 PM Lisbon time, 7 Jan)",
+   "notes": "PhD in chemical engineering, chemistry or a related area, obtained less than 3 years before applying, from a different host institution. Apply by email to the supervisors. From news reports; confirm on the official notice.",
+   "notice": "https://euraxess.ec.europa.eu/jobs/487052",
+   "noticePdf": false,
+   "org": "University of Aveiro, CICECO",
+   "posts": 1,
+   "quals": [
+    "phd",
+    "pdf"
+   ],
+   "ref": "COMPETE2030-FEDER-01195100",
+   "state": "International",
+   "subjects": [
+    "Chemistry",
+    "Chemical Engineering",
+    "Materials Science"
+   ],
+   "title": "Postdoctoral position in renewable materials (BiMAIS project)",
+   "type": "International",
+   "id": "aveiro-pdf-renewable-materials-2027"
+  },
+  {
    "added": "2026-12-12T02:10:00+05:30",
    "apply": "",
    "field": "Agriculture",
@@ -1667,6 +1699,31 @@
    "title": "Senior/Deputy Aviation Security Officer, Senior Aviation Security Assistant & Dispatch Rider (deputation)",
    "type": "Central Govt",
    "id": "bcas-deputation-35-2027"
+  },
+  {
+   "added": "2026-12-16T11:54:29+05:30",
+   "apply": "https://becilregistration.in/",
+   "field": "Engineering & Technical",
+   "lastDate": "2026-12-17",
+   "lastIST": "23:59",
+   "lastTime": "11:59 PM IST",
+   "notes": "B.E./B.Tech (CS/IT) or MCA with 60% and 1 year's experience; age 18-32; fee Rs 295 (nil for SC/ST/PwD). One-year contract at Rs 54,880 per month. From news reports; confirm on the official notice.",
+   "notice": "https://www.becil.com/sites/default/files/2026-12/advt-no-569-dmrc3dec26.pdf",
+   "noticePdf": true,
+   "org": "Broadcast Engineering Consultants India Limited (BECIL)",
+   "posts": 6,
+   "quals": [
+    "eng",
+    "pg"
+   ],
+   "ref": "569",
+   "state": "Delhi",
+   "subjects": [
+    "Computer Science"
+   ],
+   "title": "Executive (IT) (5) & Executive, Network Administration and Cyber Security (1), for Delhi Metro",
+   "type": "PSU",
+   "id": "becil-dmrc-executive-it-569-2026"
   },
   {
    "added": "2026-12-10T17:58:00+05:30",
@@ -3118,6 +3175,30 @@
    "id": "ckb-commerce-jorhat-ap-2026"
   },
   {
+   "added": "2026-12-16T11:54:29+05:30",
+   "apply": "",
+   "field": "Admin & Clerical",
+   "lastDate": "2027-01-11",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "HSLC pass, minimum age 30 as on 1 Jan 2027; Rs 14,000 per month, no fee. Offline in the prescribed form to the office. From news reports; confirm on the official notice.",
+   "notice": "https://tinsukia.assam.gov.in/",
+   "noticePdf": false,
+   "org": "Office of the Co-District Commissioner, Doomdooma (Tinsukia)",
+   "posts": 2,
+   "quals": [
+    "10"
+   ],
+   "ref": "",
+   "state": "Assam",
+   "subjects": [
+    "Any"
+   ],
+   "title": "Gaon Pradhan (Village Head)",
+   "type": "State Govt",
+   "id": "co-dc-doomdooma-gaon-pradhan-2-2027"
+  },
+  {
    "added": "2026-12-16T08:01:30+05:30",
    "apply": "",
    "field": "Admin & Clerical",
@@ -3353,6 +3434,40 @@
    "title": "Junior Research Fellow, Mulberry Division (walk-in, 3 Dec 2026)",
    "type": "Central Govt",
    "id": "csgrc-jrf-hosur-2026"
+  },
+  {
+   "added": "2026-12-16T11:54:29+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-23",
+   "lastIST": "10:00",
+   "lastTime": "10:00 AM IST",
+   "notes": "Remaining walk-ins by post code: 17 Dec (014-028), 21 Dec (029-038), 22 Dec (039-053) and 23 Dec (054-058); report 8:00 to 10:00 AM at CBRI, Roorkee. Age up to 35 or 40 by post. From news reports; confirm on the official notice.",
+   "notice": "https://cbri.res.in/advt-no-csir-cbri-project-staff-07-2026/",
+   "noticePdf": false,
+   "org": "CSIR-Central Building Research Institute (CBRI), Roorkee",
+   "posts": 83,
+   "quals": [
+    "iti",
+    "dip",
+    "grad",
+    "eng",
+    "pg",
+    "phd"
+   ],
+   "ref": "CSIR-CBRI Project Staff-07/2026",
+   "state": "Uttarakhand",
+   "subjects": [
+    "Civil Engineering",
+    "Electrical & Electronics",
+    "Mechanical Engineering",
+    "Computer Science",
+    "Chemistry"
+   ],
+   "title": "Project Associate, Project Assistant, Project Scientist & other project staff (83 posts, walk-in 16 to 23 Dec)",
+   "type": "Central Govt",
+   "id": "csir-cbri-project-staff-07-2026"
   },
   {
    "added": "2026-12-14T12:55:00+05:30",
@@ -5209,6 +5324,30 @@
    "id": "esic-tinsukia-sr-gdmo-2026"
   },
   {
+   "added": "2026-12-16T11:54:29+05:30",
+   "apply": "",
+   "field": "Defence & Police",
+   "lastDate": "2026-12-17",
+   "lastIST": "16:00",
+   "lastTime": "4:00 PM IST",
+   "notes": "HSLC pass with updated Employment Exchange registration; age 18-38 (OBC 41, SC/ST 43). Offline in a sealed envelope at S.R. Thaosen Media Center, Dibarai, Haflong; no fee. From news reports; confirm on the official notice.",
+   "notice": "https://dimahasao.assam.gov.in/",
+   "noticePdf": false,
+   "org": "Office of the Superintendent of Excise, Dima Hasao, Haflong",
+   "posts": 2,
+   "quals": [
+    "10"
+   ],
+   "ref": "NCH/Ex.42/Pt-1/2026-2027/",
+   "state": "Assam",
+   "subjects": [
+    "Any"
+   ],
+   "title": "Excise Constable (Grade III)",
+   "type": "State Govt",
+   "id": "excise-dima-hasao-constable-2-2026"
+  },
+  {
    "added": "2026-11-22T04:01:02Z",
    "apply": "https://ibpsreg.ibps.in/iebmtmnov26/",
    "field": "Banking",
@@ -6293,6 +6432,64 @@
    "id": "hurl-e-06-26-80-posts-2026"
   },
   {
+   "added": "2026-12-16T11:54:29+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lastDate": "2026-12-29",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "SRF: M.Sc. in Agricultural Physics, Soil Science, Environmental Science or Agronomy; Field Assistant: 12th pass; age up to 35. Apply by email with Annexure I; online interview tentatively 5 Jan 2027. From news reports; confirm on the official notice.",
+   "notice": "https://iari.res.in/files/jobs/NASF_manpower_ADVT_Agril_Physics_08122026.pdf",
+   "noticePdf": true,
+   "org": "ICAR-Indian Agricultural Research Institute, New Delhi",
+   "posts": 3,
+   "quals": [
+    "12",
+    "pg",
+    "res"
+   ],
+   "ref": "",
+   "state": "Delhi",
+   "subjects": [
+    "Agriculture",
+    "Environmental Science",
+    "Physics"
+   ],
+   "title": "Senior Research Fellow (1) & Field Assistant (2), Division of Agricultural Physics",
+   "type": "Central Govt",
+   "id": "iari-agphysics-srf-fa-nasf-3-2026"
+  },
+  {
+   "added": "2026-12-16T11:54:29+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lastDate": "2026-12-25",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Remote sensing, drone and soil-health projects; Project Assistant: graduate in any subject; age up to 35 as on 25 Dec 2026. Apply through the Google Form given in the notice; online interview for shortlisted candidates. From news reports; confirm on the official notice.",
+   "notice": "https://iari.res.in/files/jobs/SRF_and__YP_and_PA_15122026.pdf",
+   "noticePdf": true,
+   "org": "ICAR-Indian Agricultural Research Institute, New Delhi",
+   "posts": 6,
+   "quals": [
+    "grad",
+    "eng",
+    "pg",
+    "res"
+   ],
+   "ref": "",
+   "state": "Delhi",
+   "subjects": [
+    "Agriculture",
+    "Civil Engineering",
+    "Electrical & Electronics",
+    "Computer Science"
+   ],
+   "title": "Senior Research Fellow (2), Young Professional-II (2) & Project Assistant (2), Division of Agricultural Physics",
+   "type": "Central Govt",
+   "id": "iari-agphysics-srf-yp2-pa-neppa-6-2026"
+  },
+  {
    "added": "2026-12-16T09:57:32+05:30",
    "apply": "",
    "field": "Agriculture",
@@ -6316,6 +6513,35 @@
    "title": "Young Professional-II, DUS Centre for Lemon and Pummelo (walk-in 4 Jan 2027)",
    "type": "Central Govt",
    "id": "iari-fruits-yp2-walkin-jan-2027"
+  },
+  {
+   "added": "2026-12-16T11:54:29+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-31",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "SRF: Master's in Genetics, Plant Breeding or Seed Science with 2 years' research; Assistant: graduate in any discipline; age up to 35. Apply by email as one PDF; SRF Rs 37,000 + HRA, Assistant Rs 18,000 + HRA. From news reports; confirm on the official notice.",
+   "notice": "https://iari.res.in/files/jobs/Advertisement_SRF_and_PA_2026__10122026.pdf",
+   "noticePdf": true,
+   "org": "ICAR-Indian Agricultural Research Institute, New Delhi",
+   "posts": 7,
+   "quals": [
+    "grad",
+    "pg",
+    "res"
+   ],
+   "ref": "",
+   "state": "Delhi",
+   "subjects": [
+    "Agriculture",
+    "Botany",
+    "Biotechnology"
+   ],
+   "title": "Senior Research Fellow (2) & Project/Field Assistant (5), Division of Genetics",
+   "type": "Central Govt",
+   "id": "iari-genetics-srf-pa-7-2026"
   },
   {
    "added": "2026-12-16T09:03:02+05:30",
@@ -6451,6 +6677,35 @@
    "title": "Associate Professor-II (Life Sciences, Bioinformatics, Pharmacy/Pharmacology)",
    "type": "Central Govt",
    "id": "iasst-assoc-prof2-2026"
+  },
+  {
+   "added": "2026-12-16T11:54:29+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lastDate": "2026-12-28",
+   "lastIST": "10:00",
+   "lastTime": "10:00 AM IST",
+   "notes": "Walk-in 28 Dec 2026, 10:00 AM, Agri-Business Incubation Centre, CAZRI, Jodhpur. Field Assistant 12th pass, YP-I B.Sc. Agriculture, SRF M.Sc., RA PhD or Master's with 3 years' research; pay Rs 20,000 to 67,000. From news reports; confirm on the official notice.",
+   "notice": "https://cazri.res.in/English/jobs/1walk2-2026.pdf",
+   "noticePdf": true,
+   "org": "ICAR-Central Arid Zone Research Institute (CAZRI), Jodhpur",
+   "posts": 24,
+   "quals": [
+    "12",
+    "grad",
+    "pg",
+    "phd",
+    "res"
+   ],
+   "ref": "F.No. A-30/120/2026-Admn-I (NDMA)",
+   "state": "Rajasthan",
+   "subjects": [
+    "Agriculture",
+    "Environmental Science"
+   ],
+   "title": "Field Assistant (12), Senior Research Fellow (4), Research Associate (4) & Young Professional-I (4), NDMA project (walk-in 28 Dec)",
+   "type": "Central Govt",
+   "id": "icar-cazri-ndma-24-walkin-28-dec-2026"
   },
   {
    "added": "2026-12-10T11:05:00+05:30",
@@ -9473,6 +9728,33 @@
    "id": "jsps-unu-postdoc-2027"
   },
   {
+   "added": "2026-12-16T11:54:29+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lastDate": "2026-12-31",
+   "lastIST": "17:00",
+   "lastTime": "5:00 PM IST",
+   "notes": "HS with 50% plus D.El.Ed/B.El.Ed and a Lower Primary TET (Special Sixth Schedule TET, ATET or CTET); age 18-40 as on 1 Jan 2027 (relaxation for reserved categories). Offline form from the CSB office, Diphu, from 15 Dec; fee Rs 100 (Rs 50 for SC/ST). From news reports; confirm on the official notice.",
+   "notice": "https://karbianglong.co.in/cdms/Public/Latest_updates/preview.php?id=148&uid=6b1fac94a55da1539369167",
+   "noticePdf": false,
+   "org": "Karbi Anglong Autonomous Council (KAAC), Central Selection Board, Diphu",
+   "posts": 131,
+   "quals": [
+    "12",
+    "dip",
+    "bed"
+   ],
+   "ref": "KAAC/CSB/Primary Education/TET/01/2026/01",
+   "state": "Assam",
+   "subjects": [
+    "Education",
+    "Any"
+   ],
+   "title": "Assistant Teacher, Lower Primary (single-teacher LP schools)",
+   "type": "State Govt",
+   "id": "kaac-lp-teacher-131-2026"
+  },
+  {
    "added": "2026-12-09T12:25:00Z",
    "apply": "",
    "field": "Teaching & Research",
@@ -9652,6 +9934,35 @@
    "title": "Various posts: Category No. 193/2026 to 220/2026 (Electrician Gr II, Beat Forest Officer, Public Prosecutor, Assistant Professor & others)",
    "type": "State Govt",
    "id": "kpsc-193-220-2026"
+  },
+  {
+   "added": "2026-12-16T11:54:29+05:30",
+   "apply": "https://thulasi.psc.kerala.gov.in/thulasi/",
+   "field": "Other",
+   "lastDate": "2027-01-20",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "24 posts notified on 16 Dec 2026, including 18 NCA (community-reserved) notifications; qualification and age vary by post. Apply online through the Thulasi one-time registration profile. From news reports; confirm on the official notice.",
+   "notice": "https://www.keralapsc.gov.in/notifications",
+   "noticePdf": false,
+   "org": "Kerala Public Service Commission",
+   "posts": null,
+   "quals": [
+    "10",
+    "12",
+    "dip",
+    "grad",
+    "pg",
+    "med"
+   ],
+   "ref": "",
+   "state": "Kerala",
+   "subjects": [
+    "Any"
+   ],
+   "title": "Various posts, Extraordinary Gazette 16 Dec 2026 (Junior Chemist, Junior Overseer, Police Constable Trainee, Assistant Professor NCA and others)",
+   "type": "State Govt",
+   "id": "kpsc-gazette-16-dec-2026"
   },
   {
    "added": "2026-11-28T08:20:00Z",
@@ -12107,6 +12418,33 @@
    "id": "nlu-assam-ar-ue-warden-2026"
   },
   {
+   "added": "2026-12-16T11:54:29+05:30",
+   "apply": "https://nats.education.gov.in/",
+   "field": "Apprenticeship",
+   "lastDate": "2026-12-22",
+   "lastIST": "13:00",
+   "lastTime": "1:00 PM IST",
+   "notes": "Walk-in at the Training Institute, Kirandul: trades to 18 Dec, graduates 19, 21 and 22 Dec, diploma 21 and 22 Dec; report before 1:00 PM. Register first on NAPS (trades) or NATS (graduates and diploma). From news reports; confirm on the official notice.",
+   "notice": "https://www.nmdc.co.in/cms-admin/Upload/Career_Documents/130d5f7347c2446d866105c3eeaa57b9_20261125154825855.pdf",
+   "noticePdf": true,
+   "org": "NMDC Limited, Bailadila Iron Ore Mine, Kirandul Complex",
+   "posts": 247,
+   "quals": [
+    "iti",
+    "dip",
+    "grad",
+    "eng"
+   ],
+   "ref": "",
+   "state": "Chhattisgarh",
+   "subjects": [
+    "Any"
+   ],
+   "title": "Trade (172), Graduate (55) & Technician (20) Apprentices, Kirandul (walk-in to 22 Dec)",
+   "type": "PSU",
+   "id": "nmdc-kirandul-apprentice-247-2026"
+  },
+  {
    "added": "2026-12-02T20:10:00+05:30",
    "apply": "https://npcrecruitments.in/",
    "field": "Admin & Clerical",
@@ -13045,6 +13383,32 @@
    "title": "Director (Technical), Board-level post",
    "type": "PSU",
    "id": "pesb-secl-director-tech-116-2026"
+  },
+  {
+   "added": "2026-12-16T11:54:29+05:30",
+   "apply": "https://www.petronetlng.in/openings",
+   "field": "Engineering & Technical",
+   "lastDate": "2026-12-17",
+   "lastIST": "18:00",
+   "lastTime": "6:00 PM IST",
+   "notes": "Qualification and experience vary by post; some support posts need 12th pass with 60%. Online only, under Openings on the company website. From news reports; confirm on the official notice.",
+   "notice": "https://www.petronetlng.in/openings",
+   "noticePdf": false,
+   "org": "Petronet LNG Limited",
+   "posts": null,
+   "quals": [
+    "12",
+    "grad",
+    "eng"
+   ],
+   "ref": "",
+   "state": "All India",
+   "subjects": [
+    "Any"
+   ],
+   "title": "CGM & VP, Senior Manager, Manager, Deputy Manager and Multi Technical Support posts (Dahej, Kochi)",
+   "type": "PSU",
+   "id": "petronet-lng-exec-mts-dec-2026"
   },
   {
    "added": "2026-12-16T10:53:46+05:30",
@@ -14515,6 +14879,35 @@
    "id": "sidbi-ab-2026"
   },
   {
+   "added": "2026-12-16T11:54:29+05:30",
+   "apply": "https://sjvn.nic.in/en/current-job",
+   "field": "Apprenticeship",
+   "lastDate": "2026-12-17",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Only for Himachal Pradesh domicile; age 18-30; fee Rs 100 (nil for SC/ST/EWS/PwBD). Merit-based; stipend Rs 12,500 to 15,000. From news reports; confirm on the official notice.",
+   "notice": "https://sjvn.nic.in/sites/default/files/2026-11/Detailed%20english%20advertisement-Apprenticeship.pdf",
+   "noticePdf": true,
+   "org": "SJVN Limited",
+   "posts": 100,
+   "quals": [
+    "iti",
+    "dip",
+    "eng"
+   ],
+   "ref": "",
+   "state": "Himachal Pradesh",
+   "subjects": [
+    "Civil Engineering",
+    "Electrical & Electronics",
+    "Mechanical Engineering",
+    "Computer Science"
+   ],
+   "title": "Graduate (40), Diploma (25) & ITI (35) Apprentices",
+   "type": "PSU",
+   "id": "sjvn-apprentice-100-2026"
+  },
+  {
    "added": "2026-12-02T10:55:00+05:30",
    "apply": "",
    "field": "Teaching & Research",
@@ -15013,11 +15406,11 @@
    "lastDate": "2026-12-18",
    "lastIST": "23:59",
    "lastTime": "11:59 PM IST",
-   "notes": "Online applications 4 to 18 Dec 2026; 10th pass with Tamil studied up to Class 8, age 18-35 for General (relaxation for others); fee Rs 100 (Rs 50 for SC/ST/PwD). District-wise vacancies to be announced; interviews planned 19-21 Jan 2027. From news reports; confirm on the official notice.",
+   "notes": "Online applications 4 to 18 Dec 2026 (extended to 26 Dec for Chengalpattu, Kancheepuram and Tiruvallur only; see the separate notice). 10th pass with Tamil studied up to Class 8, age 18-35 for General; fee Rs 100 (Rs 50 for SC/ST). From news reports; confirm on the official notice.",
    "notice": "https://tnrd.tn.gov.in/",
    "noticePdf": false,
    "org": "Rural Development and Panchayat Raj Department, Government of Tamil Nadu",
-   "posts": null,
+   "posts": 2060,
    "quals": [
     "10"
    ],
@@ -15029,6 +15422,30 @@
    "title": "Village Panchayat Secretary",
    "type": "State Govt",
    "id": "tnrd-panchayat-secretary-2026"
+  },
+  {
+   "added": "2026-12-16T11:54:29+05:30",
+   "apply": "https://tnrd.tn.gov.in/",
+   "field": "Admin & Clerical",
+   "lastDate": "2026-12-26",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "For these three districts only, applications run 12 to 26 Dec 2026. 10th pass with Tamil studied up to Class 8; age 18-35 for General; fee Rs 100 (Rs 50 for SC/ST). From news reports; confirm on the official notice.",
+   "notice": "https://tnrd.tn.gov.in/",
+   "noticePdf": false,
+   "org": "Rural Development and Panchayat Raj Department, Government of Tamil Nadu",
+   "posts": null,
+   "quals": [
+    "10"
+   ],
+   "ref": "",
+   "state": "Tamil Nadu",
+   "subjects": [
+    "Any"
+   ],
+   "title": "Village Panchayat Secretary: Chengalpattu, Kancheepuram and Tiruvallur districts (last date extended)",
+   "type": "State Govt",
+   "id": "tnrd-panchayat-secretary-3-districts-2026"
   },
   {
    "added": "2026-12-09T20:55:00+05:30",
@@ -15248,6 +15665,37 @@
    "title": "Doctoral Researcher, Technical Chemistry (CRC/TRR 247, project C05)",
    "type": "International",
    "id": "ude-phd-techchem-571-26"
+  },
+  {
+   "added": "2026-12-16T11:54:29+05:30",
+   "apply": "https://uef.varbi.com/en/what:job/jobID:999529/type:job/where:4",
+   "country": "Finland",
+   "field": "Teaching & Research",
+   "kind": [
+    "postdoc"
+   ],
+   "lab": true,
+   "lastDate": "2027-01-12",
+   "lastIST": "03:29",
+   "lastTime": "3:29 AM IST, 12 Jan (11:59 PM Finnish time, 11 Jan)",
+   "notes": "PhD completed not more than 5 years ago, with hands-on soft-materials work and electrochemical testing including glovebox cell assembly. From news reports; confirm on the official notice.",
+   "notice": "https://uef.varbi.com/en/what:job/jobID:999529/type:job/where:4",
+   "noticePdf": false,
+   "org": "University of Eastern Finland, Department of Chemistry and Sustainable Technology",
+   "posts": 1,
+   "quals": [
+    "phd",
+    "pdf"
+   ],
+   "ref": "",
+   "state": "International",
+   "subjects": [
+    "Chemistry",
+    "Materials Science"
+   ],
+   "title": "Postdoctoral Researcher in liquid-crystal electrolytes (ERC DECOUPLE project)",
+   "type": "International",
+   "id": "uef-pdf-liquid-crystal-electrolytes-2027"
   },
   {
    "added": "2026-12-11T08:55:00+05:30",
@@ -16128,6 +16576,101 @@
    "id": "uu-pd-neutron-2026"
   },
   {
+   "added": "2026-12-16T11:54:29+05:30",
+   "apply": "https://uu.varbi.com/en/what:job/jobID:1001811/",
+   "country": "Sweden",
+   "field": "Teaching & Research",
+   "kind": [
+    "postdoc"
+   ],
+   "lab": true,
+   "lastDate": "2027-01-09",
+   "lastIST": "04:29",
+   "lastTime": "4:29 AM IST, 9 Jan (11:59 PM Swedish time, 8 Jan)",
+   "notes": "PhD in chemistry, materials science or chemical engineering and experience assembling and testing battery cells; two-year post. From news reports; confirm on the official notice.",
+   "notice": "https://uu.varbi.com/en/what:job/jobID:1001811/",
+   "noticePdf": false,
+   "org": "Uppsala University, Department of Chemistry (Ångström)",
+   "posts": 1,
+   "quals": [
+    "phd",
+    "pdf"
+   ],
+   "ref": "UFV-PA 2027/4055",
+   "state": "International",
+   "subjects": [
+    "Chemistry",
+    "Materials Science",
+    "Chemical Engineering"
+   ],
+   "title": "Postdoctoral position in quasi-solid electrolytes for lithium-ion batteries",
+   "type": "International",
+   "id": "uu-pd-polymer-electrolytes-4055-2027"
+  },
+  {
+   "added": "2026-12-16T11:54:29+05:30",
+   "apply": "https://uu.varbi.com/en/what:job/jobID:999469/",
+   "country": "Sweden",
+   "field": "Teaching & Research",
+   "kind": [
+    "postdoc"
+   ],
+   "lab": true,
+   "lastDate": "2027-01-15",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Title and deadline are from Uppsala University's own vacancy list; read the advert for eligibility and documents.",
+   "notice": "https://uu.varbi.com/en/what:job/jobID:999469/",
+   "noticePdf": false,
+   "org": "Uppsala University",
+   "posts": 1,
+   "quals": [
+    "phd",
+    "pdf"
+   ],
+   "ref": "",
+   "state": "International",
+   "subjects": [
+    "Life Sciences",
+    "Biotechnology"
+   ],
+   "title": "Postdoctoral position in population genomics",
+   "type": "International",
+   "id": "uu-pd-population-genomics-2027"
+  },
+  {
+   "added": "2026-12-16T11:54:29+05:30",
+   "apply": "https://uu.varbi.com/en/what:login/type:job/jobID:996779",
+   "country": "Sweden",
+   "field": "Teaching & Research",
+   "kind": [
+    "postdoc"
+   ],
+   "lab": true,
+   "lastDate": "2026-12-23",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "PhD in polymer chemistry, polymer technology or a related field; two-year full-time post starting 1 Jan 2027 at the earliest.",
+   "notice": "https://www.uu.se/en/about-uu/join-us/jobs-and-vacancies/job-details?query=996779",
+   "noticePdf": false,
+   "org": "Uppsala University, Department of Chemistry (Ångström)",
+   "posts": 1,
+   "quals": [
+    "phd",
+    "pdf"
+   ],
+   "ref": "UFV-PA 2026/3829",
+   "state": "International",
+   "subjects": [
+    "Chemistry",
+    "Materials Science"
+   ],
+   "title": "Postdoctoral Researcher in Synthetic Polymer Chemistry for Solid Polymer Electrolytes",
+   "type": "International",
+   "verified": true,
+   "id": "uu-pd-synthetic-polymer-spe-3829-2026"
+  },
+  {
    "added": "2026-11-22T06:30:01Z",
    "apply": "",
    "country": "Sweden",
@@ -16152,6 +16695,36 @@
    "title": "PhD student in Chemistry: Molecular Biomimetics",
    "type": "International",
    "id": "uu-phd-biomimetics-2026"
+  },
+  {
+   "added": "2026-12-16T11:54:29+05:30",
+   "apply": "https://uu.varbi.com/en/what:job/jobID:998425/",
+   "country": "Sweden",
+   "field": "Teaching & Research",
+   "kind": [
+    "phd"
+   ],
+   "lab": true,
+   "lastDate": "2027-01-11",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Title and deadline are from Uppsala University's own vacancy list; read the advert for eligibility and documents.",
+   "notice": "https://uu.varbi.com/en/what:job/jobID:998425/",
+   "noticePdf": false,
+   "org": "Uppsala University",
+   "posts": 1,
+   "quals": [
+    "pg"
+   ],
+   "ref": "",
+   "state": "International",
+   "subjects": [
+    "Biochemistry",
+    "Life Sciences"
+   ],
+   "title": "PhD student in cryo-EM and protein dynamics",
+   "type": "International",
+   "id": "uu-phd-cryoem-protein-dynamics-2027"
   },
   {
    "added": "2026-11-22T06:30:02Z",
@@ -16181,6 +16754,155 @@
    "id": "uu-phd-cyano-2026"
   },
   {
+   "added": "2026-12-16T11:54:29+05:30",
+   "apply": "https://uu.varbi.com/en/what:job/jobID:998423/",
+   "country": "Sweden",
+   "field": "Teaching & Research",
+   "kind": [
+    "phd"
+   ],
+   "lab": true,
+   "lastDate": "2027-01-11",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Title and deadline are from Uppsala University's own vacancy list; read the advert for eligibility and documents.",
+   "notice": "https://uu.varbi.com/en/what:job/jobID:998423/",
+   "noticePdf": false,
+   "org": "Uppsala University",
+   "posts": 1,
+   "quals": [
+    "pg"
+   ],
+   "ref": "",
+   "state": "International",
+   "subjects": [
+    "Chemistry",
+    "Biochemistry"
+   ],
+   "title": "PhD student in enzyme catalysis mechanisms",
+   "type": "International",
+   "id": "uu-phd-enzyme-catalysis-2027"
+  },
+  {
+   "added": "2026-12-16T11:54:29+05:30",
+   "apply": "https://uu.varbi.com/en/what:job/jobID:999114/",
+   "country": "Sweden",
+   "field": "Teaching & Research",
+   "kind": [
+    "phd"
+   ],
+   "lab": true,
+   "lastDate": "2027-01-15",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Title and deadline are from Uppsala University's own vacancy list; read the advert for eligibility and documents.",
+   "notice": "https://uu.varbi.com/en/what:job/jobID:999114/",
+   "noticePdf": false,
+   "org": "Uppsala University",
+   "posts": 1,
+   "quals": [
+    "pg"
+   ],
+   "ref": "",
+   "state": "International",
+   "subjects": [
+    "Physics",
+    "Life Sciences"
+   ],
+   "title": "PhD student in molecular biophysics",
+   "type": "International",
+   "id": "uu-phd-molecular-biophysics-2027"
+  },
+  {
+   "added": "2026-12-16T11:54:29+05:30",
+   "apply": "https://uu.varbi.com/en/what:job/jobID:989655/",
+   "country": "Sweden",
+   "field": "Teaching & Research",
+   "kind": [
+    "phd"
+   ],
+   "lab": true,
+   "lastDate": "2027-01-11",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Title and deadline are from Uppsala University's own vacancy list; read the advert for eligibility and documents.",
+   "notice": "https://uu.varbi.com/en/what:job/jobID:989655/",
+   "noticePdf": false,
+   "org": "Uppsala University",
+   "posts": 1,
+   "quals": [
+    "pg"
+   ],
+   "ref": "",
+   "state": "International",
+   "subjects": [
+    "Chemistry",
+    "Materials Science"
+   ],
+   "title": "PhD student (MSCA), battery materials degradation",
+   "type": "International",
+   "id": "uu-phd-msca-battery-degradation-2027"
+  },
+  {
+   "added": "2026-12-16T11:54:29+05:30",
+   "apply": "https://uu.varbi.com/en/what:job/jobID:990788/",
+   "country": "Sweden",
+   "field": "Teaching & Research",
+   "kind": [
+    "phd"
+   ],
+   "lab": true,
+   "lastDate": "2027-01-11",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Title and deadline are from Uppsala University's own vacancy list; read the advert for eligibility and documents.",
+   "notice": "https://uu.varbi.com/en/what:job/jobID:990788/",
+   "noticePdf": false,
+   "org": "Uppsala University",
+   "posts": 1,
+   "quals": [
+    "pg"
+   ],
+   "ref": "",
+   "state": "International",
+   "subjects": [
+    "Chemistry",
+    "Materials Science"
+   ],
+   "title": "PhD student (MSCA), chemomechanical degradation in battery materials",
+   "type": "International",
+   "id": "uu-phd-msca-chemomech-degradation-2027"
+  },
+  {
+   "added": "2026-12-16T11:54:29+05:30",
+   "apply": "https://uu.varbi.com/en/what:job/jobID:998417/",
+   "country": "Sweden",
+   "field": "Teaching & Research",
+   "kind": [
+    "phd"
+   ],
+   "lab": true,
+   "lastDate": "2027-01-15",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Title and deadline are from Uppsala University's own vacancy list; read the advert for eligibility and documents.",
+   "notice": "https://uu.varbi.com/en/what:job/jobID:998417/",
+   "noticePdf": false,
+   "org": "Uppsala University",
+   "posts": 1,
+   "quals": [
+    "pg"
+   ],
+   "ref": "",
+   "state": "International",
+   "subjects": [
+    "Chemistry"
+   ],
+   "title": "PhD student in Organic Chemistry",
+   "type": "International",
+   "id": "uu-phd-organic-chemistry-2027"
+  },
+  {
    "added": "2026-11-26T19:10:00+05:30",
    "apply": "https://uu.varbi.com/en/what:job/jobID:989226/",
    "country": "Sweden",
@@ -16208,6 +16930,34 @@
    "title": "PhD student in phosphorus-based photoswitches",
    "type": "International",
    "id": "uu-phd-photoswitches-2026"
+  },
+  {
+   "added": "2026-12-16T11:54:29+05:30",
+   "apply": "https://uu.varbi.com/en/what:job/jobID:1001004/",
+   "country": "Sweden",
+   "field": "Teaching & Research",
+   "kind": [
+    "phd"
+   ],
+   "lastDate": "2027-02-15",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Title and deadline are from Uppsala University's own vacancy list; read the advert for eligibility and documents.",
+   "notice": "https://uu.varbi.com/en/what:job/jobID:1001004/",
+   "noticePdf": false,
+   "org": "Uppsala University",
+   "posts": 3,
+   "quals": [
+    "pg"
+   ],
+   "ref": "",
+   "state": "International",
+   "subjects": [
+    "Physics"
+   ],
+   "title": "PhD positions in theoretical physics (3)",
+   "type": "International",
+   "id": "uu-phd-theoretical-physics-3-2027"
   },
   {
    "added": "2026-11-23T13:50:00+05:30",
