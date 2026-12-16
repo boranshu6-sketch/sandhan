@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T08:02:09+05:30",
+ "updated": "2026-12-16T09:03:33+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -1618,6 +1618,31 @@
    "id": "bbci-technician-c-biochem-adv62-2026"
   },
   {
+   "added": "2026-12-16T09:03:02+05:30",
+   "apply": "",
+   "field": "Defence & Police",
+   "lastDate": "2027-02-08",
+   "lastIST": null,
+   "lastTime": "",
+   "notes": "Only for serving government employees, on deputation; age up to 56 (52 for Dispatch Rider). Apply by post to the Deputy Director (Pers.), BCAS, Udaan Bhawan, New Delhi. From news reports; confirm on the official notice.",
+   "notice": "https://vacancy.dopt.gov.in/Uploads/cicvilqR1Sm.pdf",
+   "noticePdf": true,
+   "org": "Bureau of Civil Aviation Security (BCAS)",
+   "posts": 35,
+   "quals": [
+    "10",
+    "grad"
+   ],
+   "ref": "A-12026/3/2017-PERS-BCAS-Part(3) (E-224603)",
+   "state": "All India",
+   "subjects": [
+    "Any"
+   ],
+   "title": "Senior/Deputy Aviation Security Officer, Senior Aviation Security Assistant & Dispatch Rider (deputation)",
+   "type": "Central Govt",
+   "id": "bcas-deputation-35-2027"
+  },
+  {
    "added": "2026-12-10T17:58:00+05:30",
    "apply": "",
    "field": "Engineering & Technical",
@@ -1739,6 +1764,38 @@
    "title": "ITI Trainee (Fitter 17, Electrician 27), Group C",
    "type": "PSU",
    "id": "beml-iti-trainee-20-2026"
+  },
+  {
+   "added": "2026-12-16T09:03:02+05:30",
+   "apply": "",
+   "field": "Health",
+   "lab": true,
+   "lastDate": "2026-12-21",
+   "lastIST": "17:00",
+   "lastTime": "5:00 PM IST",
+   "notes": "Offline form must reach the Principal Office, GGSMC Faridkot. MLT diploma or degree with experience for lab posts; pay Rs 20,000 (lab posts) to Rs 67,000 (Scientist-C); temporary project posts. From news reports; confirm on the official notice.",
+   "notice": "https://bfuhs.ggsmch.org/wp-content/uploads/2026/12/AdvRecriutMRUProject1112.pdf",
+   "noticePdf": true,
+   "org": "Baba Farid University of Health Sciences / GGS Medical College, Faridkot",
+   "posts": 5,
+   "quals": [
+    "10",
+    "12",
+    "dip",
+    "grad",
+    "med",
+    "pg"
+   ],
+   "ref": "",
+   "state": "Punjab",
+   "subjects": [
+    "Medical Lab Technology",
+    "Nursing & Medicine",
+    "Life Sciences"
+   ],
+   "title": "Lab Technician (2), Lab Assistant (1) & Research Scientist-B/C (2), Multi-disciplinary Research Unit",
+   "type": "State Govt",
+   "id": "bfuhs-mru-faridkot-5-2026"
   },
   {
    "added": "2026-11-22T07:45:00Z",
@@ -2036,15 +2093,17 @@
    "added": "2026-11-22T15:30:00Z",
    "apply": "https://bankofbaroda.bank.in/career",
    "field": "Banking",
-   "lastDate": "2026-11-24",
-   "notes": "Online application on the bank's careers page. Fee Rs 850 (UR/EWS/OBC), Rs 175 (SC/ST/PwD/ESM/Women). From news reports; confirm on the official notice.",
+   "lastDate": "2026-12-07",
+   "lastIST": "23:59",
+   "lastTime": "11:59 PM IST",
+   "notes": "Last date was extended from 24 Nov to 7 Dec 2026; now closed. Fee Rs 850 (UR/EWS/OBC), Rs 175 (SC/ST/PwD/ESM/Women). From news reports; confirm on the official notice.",
    "notice": "https://bankofbaroda.bank.in/career",
    "org": "Bank of Baroda",
    "posts": 805,
    "quals": [
     "grad"
    ],
-   "ref": "",
+   "ref": "BOB/HRM/REC/ADVT/2026/20",
    "state": "All India",
    "subjects": [
     "Any"
@@ -3296,6 +3355,35 @@
    "title": "Project Associate-II (1), Senior Project Associate (1) & Principal Project Associate (1), walk-in",
    "type": "Central Govt",
    "id": "csir-crri-project-22pc-2026"
+  },
+  {
+   "added": "2026-12-16T09:03:02+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lastDate": "2027-01-31",
+   "lastIST": null,
+   "lastTime": "",
+   "notes": "PhD in natural sciences or a master's in engineering (also health or medical sciences for CCMB) with at least 16 years of R&D experience; age 45-56. Pay Level 15; apply by email or post to the Director Recruitment Cell, CSIR, New Delhi. From news reports; confirm on the official notice.",
+   "notice": "https://www.csir.res.in/sites/default/files/2026-12/advt_no_06-2026_eng_0.pdf",
+   "noticePdf": true,
+   "org": "Council of Scientific and Industrial Research (CSIR)",
+   "posts": 3,
+   "quals": [
+    "phd",
+    "eng",
+    "med"
+   ],
+   "ref": "06/2026",
+   "state": "All India",
+   "subjects": [
+    "Physics",
+    "Life Sciences",
+    "Civil Engineering",
+    "Mechanical Engineering"
+   ],
+   "title": "Director, CSIR-SERC Chennai, CSIR-CCMB Hyderabad and CSIR-NPL New Delhi",
+   "type": "Central Govt",
+   "id": "csir-directors-serc-ccmb-npl-06-2026"
   },
   {
    "added": "2026-11-27T07:35:00Z",
@@ -4876,10 +4964,10 @@
   },
   {
    "added": "2026-11-22T04:01:02Z",
-   "apply": "https://www.eximbankindia.in",
+   "apply": "https://ibpsreg.ibps.in/iebmtmnov26/",
    "field": "Banking",
-   "lastDate": "2026-12-11",
-   "notes": "Applications open 27 Nov 2026. Age 21–28 (MT), 24–30 (Manager). Written exam planned for Dec 2026. From news listings; confirm on the official notice.",
+   "lastDate": "2026-12-20",
+   "notes": "Last date reported extended from 11 Dec to 20 Dec 2026, including fee payment. Age 21-28 (MT), 24-30 (Manager) as on 1 Nov 2026; fee Rs 600 (SC/ST/PwBD/EWS/women Rs 100). From news reports; confirm on the official notice.",
    "notice": "https://www.eximbankindia.in",
    "org": "Export-Import Bank of India",
    "posts": 120,
@@ -5879,6 +5967,34 @@
    "id": "hurl-e-06-26-80-posts-2026"
   },
   {
+   "added": "2026-12-16T09:03:02+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2027-01-03",
+   "lastIST": null,
+   "lastTime": "",
+   "notes": "Postgraduate in Biotechnology, Genetic Engineering or Plant Physiology, or a relevant engineering/technology degree; age 21-45. Rs 42,000 per month, initially to 31 Mar 2027; apply by email with the signed proforma as one PDF. From news reports; confirm on the official notice.",
+   "notice": "https://iari.res.in/files/jobs/Young_Professional_II_07122026.pdf",
+   "noticePdf": true,
+   "org": "ICAR-Indian Agricultural Research Institute, New Delhi",
+   "posts": 1,
+   "quals": [
+    "pg",
+    "eng"
+   ],
+   "ref": "EN No. 37/58",
+   "state": "Delhi",
+   "subjects": [
+    "Biotechnology",
+    "Botany",
+    "Agriculture"
+   ],
+   "title": "Young Professional-II, genome-editing project (Division of Plant Physiology)",
+   "type": "Central Govt",
+   "id": "iari-physiology-yp2-genome-editing-2027"
+  },
+  {
    "added": "2026-12-10T06:00:00+05:30",
    "apply": "",
    "field": "Agriculture",
@@ -5931,6 +6047,33 @@
    "title": "Junior Research Fellow / Project Associate-I (DBT project)",
    "type": "Central Govt",
    "id": "iari-wellington-jrf-pa1-dbt-2026"
+  },
+  {
+   "added": "2026-12-16T09:03:02+05:30",
+   "apply": "",
+   "field": "Agriculture",
+   "lastDate": "2027-01-12",
+   "lastIST": "09:30",
+   "lastTime": "Walk-in 12 Jan 2027, reporting 9:30 AM IST",
+   "notes": "Walk-in at the Committee Room, WTC, ICAR-IARI, Pusa. Bachelor's in agriculture or engineering (YP-I, Rs 30,000), or M.Sc/M.Tech in water science, agronomy, soil or environmental science (YP-II, Rs 42,000); age 21-45. From news reports; confirm on the official notice.",
+   "notice": "https://iari.res.in/files/jobs/YP1__and_YP2__Water_Technolog__Centre_11122026.pdf",
+   "noticePdf": true,
+   "org": "ICAR-Indian Agricultural Research Institute, New Delhi",
+   "posts": 2,
+   "quals": [
+    "grad",
+    "eng",
+    "pg"
+   ],
+   "ref": "F.No. WTC/2026-27/1109",
+   "state": "Delhi",
+   "subjects": [
+    "Agriculture",
+    "Environmental Science"
+   ],
+   "title": "Young Professional-I (1) & Young Professional-II (1), Water Technology Centre (walk-in)",
+   "type": "Central Govt",
+   "id": "iari-wtc-yp1-yp2-walkin-jan-2027"
   },
   {
    "added": "2026-11-22T14:40:00Z",
@@ -7770,6 +7913,33 @@
    "id": "iitism-jrf-texmin-srdp1422g-2026"
   },
   {
+   "added": "2026-12-16T09:03:02+05:30",
+   "apply": "https://apply.iitjammu.ac.in/#/home",
+   "field": "Teaching & Research",
+   "lastDate": "2026-12-31",
+   "lastIST": null,
+   "lastTime": "",
+   "notes": "M.E./M.Tech with 60%, or B.E./B.Tech/M.Sc with 60% plus GATE/NET, for JRF/SRF; PhD for Research Associate. Pay Rs 37,000 to Rs 67,000 plus HRA; age limit 30 (JRF), 32 (SRF), 35 (RA); online interview. From news reports; confirm on the official notice.",
+   "notice": "https://iitjammu.ac.in/Advertisements/Contract/2026/IITJMURCRP00177A-69.pdf",
+   "noticePdf": true,
+   "org": "IIT Jammu",
+   "posts": 2,
+   "quals": [
+    "eng",
+    "pg",
+    "res",
+    "phd"
+   ],
+   "ref": "IITJMU/R&C/RP00177/A-69",
+   "state": "Jammu and Kashmir",
+   "subjects": [
+    "Electrical & Electronics"
+   ],
+   "title": "JRF/SRF (1) & Research Associate (1), iPACE-CHIP project (Electrical Engineering)",
+   "type": "Central Govt",
+   "id": "iitjammu-jrf-srf-ra-ipace-chip-2026"
+  },
+  {
    "added": "2026-11-22T15:30:00Z",
    "apply": "",
    "field": "Teaching & Research",
@@ -8340,6 +8510,33 @@
    "id": "ipa-alhw-je-2026"
   },
   {
+   "added": "2026-12-16T09:03:02+05:30",
+   "apply": "https://ibpsreg.ibps.in/ippbcsenov26/",
+   "field": "Banking",
+   "lastDate": "2026-12-25",
+   "lastIST": "23:59",
+   "lastTime": "11:59 PM IST",
+   "notes": "Degree in Electronics, Physics, CS or IT, or MCA, plus at least 6 years of cyber security experience; age 25-45 as on 1 Oct 2026. Three-year contract; fee Rs 1,000 plus GST (SC/ST Rs 250 plus GST). From news reports; confirm on the official notice.",
+   "notice": "https://ippbonline.bank.in",
+   "org": "India Post Payments Bank (IPPB)",
+   "posts": 7,
+   "quals": [
+    "grad",
+    "eng",
+    "pg"
+   ],
+   "ref": "IPPB/CO/HR/RECT/2026-27/02",
+   "state": "All India",
+   "subjects": [
+    "Computer Science",
+    "Electrical & Electronics",
+    "Physics"
+   ],
+   "title": "Cyber Security Expert (contract)",
+   "type": "PSU",
+   "id": "ippb-cyber-security-expert-02-2026"
+  },
+  {
    "added": "2026-12-13T17:05:00+05:30",
    "apply": "",
    "field": "Engineering & Technical",
@@ -8544,6 +8741,32 @@
    "title": "Junior Research Fellow / Project Associate-I, ANRF project on Yamuna basin heavy-metal contamination",
    "type": "Central Govt",
    "id": "jmi-jrf-pa1-yamuna-anrf-2026"
+  },
+  {
+   "added": "2026-12-16T09:03:02+05:30",
+   "apply": "https://jobs.jmi.ac.in/",
+   "field": "Admin & Clerical",
+   "lastDate": "2026-12-17",
+   "lastIST": "23:59",
+   "lastTime": "11:59 PM IST (online); hard copy by 21 Dec 2026",
+   "notes": "Online last date reported extended to 17 Dec 2026; hard copy must reach JMI by 21 Dec. Age up to 40 for most posts; fee Rs 1,000 (Group A) or Rs 700 (Group B/C), half for SC/ST, nil for PwBD. From news reports; confirm on the official notice.",
+   "notice": "https://jobs.jmi.ac.in/",
+   "org": "Jamia Millia Islamia (JMI), New Delhi",
+   "posts": 85,
+   "quals": [
+    "10",
+    "iti",
+    "grad",
+    "pg"
+   ],
+   "ref": "01/2026-27 (NT)",
+   "state": "All India",
+   "subjects": [
+    "Any"
+   ],
+   "title": "Non-teaching posts: Assistant Registrar, Section Officer, UDC, Electrician and others",
+   "type": "Central Govt",
+   "id": "jmi-nonteaching-85-01-2026"
   },
   {
    "added": "2026-11-22T06:10:04Z",
@@ -9695,6 +9918,31 @@
    "id": "national-library-plio-deputation-2027"
   },
   {
+   "added": "2026-12-16T09:03:02+05:30",
+   "apply": "https://www.joinindiannavy.gov.in/",
+   "field": "Defence & Police",
+   "lastDate": "2027-01-11",
+   "lastIST": null,
+   "lastTime": "",
+   "notes": "Online applications from 18 Dec 2026. Class 12 with 70% in PCM and 50% in English, and JEE Main 2026 appeared; unmarried men and women born 2 Jan 2008 to 1 Jul 2010; women up to 8 seats. From news reports; confirm on the official notice.",
+   "notice": "https://www.joinindiannavy.gov.in/",
+   "org": "Indian Navy",
+   "posts": 60,
+   "quals": [
+    "12"
+   ],
+   "ref": "",
+   "state": "All India",
+   "subjects": [
+    "Physics",
+    "Chemistry",
+    "Mathematics"
+   ],
+   "title": "10+2 (B.Tech) Cadet Entry, July 2027 course",
+   "type": "Central Govt",
+   "id": "navy-btech-cadet-entry-july-2027"
+  },
+  {
    "added": "2026-12-10T08:05:00+05:30",
    "apply": "",
    "field": "Teaching & Research",
@@ -10029,6 +10277,30 @@
    "title": "Senior Executive (Marketing-Retail)",
    "type": "PSU",
    "id": "neramac-sr-exec-retail-2026"
+  },
+  {
+   "added": "2026-12-16T09:03:02+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lastDate": "2027-01-08",
+   "lastIST": "08:30",
+   "lastTime": "Walk-in 6, 7 or 8 Jan 2027 by post; reporting 8:30 AM IST",
+   "notes": "Walk-in at NESAC, Umiam, on 6 Jan (RS01, RS02, JRF02), 7 Jan (JRF01, PAII-01, PAI-01, PAI-02) or 8 Jan 2027 (PSC01, PAI-03). First-class degree in the listed discipline, with NET/GATE for JRF; pay Rs 31,000 to Rs 67,000 per month. From news reports; confirm on the official notice.",
+   "notice": "https://nesac.gov.in/assets/resources/2026/12/Recruitment-Advertisement-Bilingual-151226_Final.pdf",
+   "noticePdf": true,
+   "org": "North Eastern Space Applications Centre (NESAC), Umiam",
+   "posts": 12,
+   "quals": [
+    "grad",
+    "eng",
+    "pg",
+    "res"
+   ],
+   "ref": "NESAC/RMT-TEMP/WI-03/2026",
+   "state": "Meghalaya",
+   "title": "Project Scientist-C, Research Scientist, JRF & Project Associate-I/II (walk-in, 6-8 Jan 2027)",
+   "type": "Central Govt",
+   "id": "nesac-walkin-wi03-jan-2027"
   },
   {
    "added": "2026-12-11T05:53:00+05:30",
@@ -11213,6 +11485,27 @@
    "title": "Registrar, Court Master, Assistant (Judicial), Private Secretary & other posts on deputation, National Sports Tribunal",
    "type": "Central Govt",
    "id": "nst-deputation-20-2026"
+  },
+  {
+   "added": "2026-12-16T09:03:02+05:30",
+   "apply": "https://observermanagement.nta.gov.in/",
+   "field": "Other",
+   "lastDate": "2026-12-29",
+   "lastIST": null,
+   "lastTime": "",
+   "notes": "For retired government officers above Pay Level 8, retired Armed Forces/CAPF personnel of Subedar Major rank and above, and serving or retired teachers; assignment basis for 2 years, not a regular job. Last date reported extended from 6 to 29 Dec 2026; no fee. From news reports; confirm on the official notice.",
+   "notice": "https://nta.ac.in/",
+   "org": "National Testing Agency (NTA)",
+   "posts": null,
+   "quals": [],
+   "ref": "",
+   "state": "All India",
+   "subjects": [
+    "Any"
+   ],
+   "title": "Empanelment of Observers for examinations (expression of interest)",
+   "type": "Central Govt",
+   "id": "nta-observer-empanelment-2026"
   },
   {
    "added": "2026-11-26T12:55:00+05:30",
@@ -12694,6 +12987,31 @@
    "title": "Station Master (CEN 08/2026)",
    "type": "Central Govt",
    "id": "rrb-station-master-cen08-2026"
+  },
+  {
+   "added": "2026-12-16T09:03:02+05:30",
+   "apply": "https://rrcer.org/notice_board.html",
+   "field": "Apprenticeship",
+   "lastDate": "2027-01-21",
+   "lastIST": "18:00",
+   "lastTime": "6:00 PM IST",
+   "notes": "Online applications from 22 Dec 2026, 10:00 AM, on the RRC-ER website. 10th pass with NCVT ITI in the relevant trade; stipend as per Apprentices Act norms. From news reports; confirm on the official notice.",
+   "notice": "https://rrcer.org/Notification%20of%20Act%20Apprentices%202026-27_Final.pdf",
+   "noticePdf": true,
+   "org": "Eastern Railway, RRC Kolkata",
+   "posts": 3304,
+   "quals": [
+    "10",
+    "iti"
+   ],
+   "ref": "RRC/ER/Act Apprentices/2026-27",
+   "state": "All India",
+   "subjects": [
+    "Any"
+   ],
+   "title": "Act Apprentices 2026-27 (Howrah, Liluah, Sealdah, Kanchrapara, Malda, Asansol, Jamalpur)",
+   "type": "Central Govt",
+   "id": "rrc-er-act-apprentice-3304-2027"
   },
   {
    "added": "2026-11-22T03:00:04Z",
@@ -14523,6 +14841,60 @@
    "id": "uoh-hyi-china-studies-pdf-2027"
   },
   {
+   "added": "2026-12-16T09:03:02+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-22",
+   "lastIST": null,
+   "lastTime": "",
+   "notes": "M.Sc in Life Sciences; cell culture, protein work and PCR experience desirable. Rs 37,000 per month plus HRA for one year; apply by email with resume. From news reports; confirm on the official notice.",
+   "notice": "https://uohyd.ac.in/careers-uoh/files/postings/12043.pdf",
+   "noticePdf": true,
+   "org": "University of Hyderabad",
+   "posts": 1,
+   "quals": [
+    "pg",
+    "res"
+   ],
+   "ref": "",
+   "state": "Telangana",
+   "subjects": [
+    "Life Sciences",
+    "Biochemistry"
+   ],
+   "title": "Junior Research Fellow, ANRF project (Department of Biochemistry)",
+   "type": "Central Govt",
+   "id": "uoh-jrf-anrf-biochem-podocyte-2026"
+  },
+  {
+   "added": "2026-12-16T09:03:02+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-21",
+   "lastIST": "17:00",
+   "lastTime": "5:00 PM IST",
+   "notes": "M.Sc Biochemistry/Biotechnology with 60% (PA-I), or M.Sc Chemistry with 60% and 2 years of R&D experience (PA-II). Rs 25,000 or Rs 28,000 plus HRA; age up to 35; apply by email with Form B as one PDF. From news reports; confirm on the official notice.",
+   "notice": "https://uohyd.ac.in/careers-uoh/files/postings/12038.pdf",
+   "noticePdf": true,
+   "org": "University of Hyderabad",
+   "posts": 2,
+   "quals": [
+    "pg"
+   ],
+   "ref": "UH/SoC/TS/DBT/PA/2026/A1",
+   "state": "Telangana",
+   "subjects": [
+    "Chemistry",
+    "Biochemistry",
+    "Biotechnology"
+   ],
+   "title": "Project Associate-I (1) & Project Associate-II (1), DBT-BIRAC BioE3 project (School of Chemistry)",
+   "type": "Central Govt",
+   "id": "uoh-pa1-pa2-dbt-bioe3-2026"
+  },
+  {
    "added": "2026-11-26T06:10:00+05:30",
    "apply": "",
    "field": "Teaching & Research",
@@ -15485,6 +15857,32 @@
    "title": "Junior Engineer (Electrical) Gr-II, Special Technical Assistant, Junior Surveyor, Office Executive & Linesman (202 posts)",
    "type": "PSU",
    "id": "wbsetcl-je-rec-04-2026"
+  },
+  {
+   "added": "2026-12-16T09:03:02+05:30",
+   "apply": "",
+   "field": "Admin & Clerical",
+   "lastDate": "2027-01-24",
+   "lastIST": null,
+   "lastTime": "",
+   "notes": "Only for serving central, state or UT government employees, on deputation; age up to 56. Apply by post to the Assistant Director (Admin), WCCB, Trikoot-I, Bhikaji Cama Place, New Delhi. From news reports; confirm on the official notice.",
+   "notice": "https://moef.gov.in/storage/tender/1797233457.pdf",
+   "noticePdf": true,
+   "org": "Wildlife Crime Control Bureau (WCCB)",
+   "posts": 14,
+   "quals": [
+    "10",
+    "12",
+    "grad"
+   ],
+   "ref": "2-8/WCCB/2022-23/GroupA&B",
+   "state": "All India",
+   "subjects": [
+    "Any"
+   ],
+   "title": "Assistant Director, Public Prosecutor, Inspector, Stenographer, Head Constable & Driver (deputation)",
+   "type": "Central Govt",
+   "id": "wccb-deputation-14-2027"
   },
   {
    "added": "2026-12-10T13:55:00+05:30",
