@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T12:54:37+05:30",
+ "updated": "2026-12-16T13:52:46+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -283,6 +283,32 @@
    "title": "Faculty: Professor 20, Additional Professor 7, Associate Professor 13, Assistant Professor 32 & Lecturer in Nursing 1",
    "type": "Central Govt",
    "id": "aiims-bilaspur-faculty-73-nov-2026"
+  },
+  {
+   "added": "2026-12-16T13:52:23+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-26",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Three-year degree with 3 years' experience, or a PG degree in the relevant subject; age up to 30. Pay Rs 28,000 plus 30% HRA; check the notice for how to apply, as reports differ. From news reports; confirm on the official notice.",
+   "notice": "https://www.aiims.edu/images/pdf/recruitment/advertisement/physiology-12-12-26.pdf",
+   "noticePdf": true,
+   "org": "AIIMS New Delhi",
+   "posts": 1,
+   "quals": [
+    "grad",
+    "pg"
+   ],
+   "ref": "",
+   "state": "Delhi",
+   "subjects": [
+    "Life Sciences"
+   ],
+   "title": "Project Technical Support-III, ICMR project on a digital neuro-cognitive module (Physiology)",
+   "type": "Central Govt",
+   "id": "aiims-delhi-pts3-physiology-2026"
   },
   {
    "added": "2026-11-27T09:10:00+05:30",
@@ -6053,6 +6079,37 @@
    "id": "gssc-goa-group-c-676-05-2026"
   },
   {
+   "added": "2026-12-16T13:52:23+05:30",
+   "apply": "https://ojas.gujarat.gov.in/",
+   "field": "Health",
+   "lastDate": "2026-12-28",
+   "lastIST": "23:59",
+   "lastTime": "11:59 PM IST",
+   "notes": "Last date extended from 10 to 28 Dec 2026; fee payable till 31 Dec. Age 18-37 as on 10 Nov 2026; fee Rs 500 (Rs 400 for reserved categories and women), refunded to candidates who sit the exam. From news reports; confirm on the official notice.",
+   "notice": "https://gsssb.gujarat.gov.in/",
+   "noticePdf": false,
+   "org": "Gujarat Subordinate Service Selection Board (GSSSB)",
+   "posts": 90,
+   "quals": [
+    "grad",
+    "med",
+    "pg"
+   ],
+   "ref": "465/202627, 466/202627",
+   "state": "Gujarat",
+   "subjects": [
+    "Chemistry",
+    "Biochemistry",
+    "Biotechnology",
+    "Microbiology",
+    "Agriculture",
+    "Nursing & Medicine"
+   ],
+   "title": "Food Safety Officer, Class-3 (84 direct recruitment, 6 special drive for persons with disabilities)",
+   "type": "State Govt",
+   "id": "gsssb-food-safety-officer-465-466-2026"
+  },
+  {
    "added": "2026-11-28T06:52:00+05:30",
    "apply": "https://ojas.gujarat.gov.in",
    "field": "Health",
@@ -6280,6 +6337,32 @@
    "id": "gu-web-developer-2026"
   },
   {
+   "added": "2026-12-16T13:52:23+05:30",
+   "apply": "https://ojas.gujarat.gov.in/",
+   "field": "Defence & Police",
+   "lastDate": "2026-12-16",
+   "lastIST": "23:59",
+   "lastTime": "11:59 PM IST",
+   "notes": "Fee Rs 100 for General (payable till 19 Dec 2026), none for reserved categories and ex-servicemen. Upper age 33 to 36 depending on post. From news reports; confirm on the official notice.",
+   "notice": "https://gprb.gujarat.gov.in/",
+   "noticePdf": false,
+   "org": "Gujarat Police Recruitment Board",
+   "posts": 13152,
+   "quals": [
+    "12",
+    "iti",
+    "grad"
+   ],
+   "ref": "",
+   "state": "Gujarat",
+   "subjects": [
+    "Any"
+   ],
+   "title": "Lokrakshak Constable & Jail Sipahi (12,752), PSI (225), Head Constable Driver Mechanic (133), MT Supervisor (26) & Jailer Group II (16)",
+   "type": "State Govt",
+   "id": "gujarat-police-13152-2026"
+  },
+  {
    "added": "2026-12-04T13:55:00+05:30",
    "apply": "",
    "field": "Defence & Police",
@@ -6337,6 +6420,30 @@
    "title": "Degree and Diploma Apprentices (Engineering and Non-Engineering), 2026-27",
    "type": "PSU",
    "id": "hal-lucknow-degree-diploma-apprentice-2026"
+  },
+  {
+   "added": "2026-12-16T13:52:23+05:30",
+   "apply": "",
+   "field": "Defence & Police",
+   "lastDate": "2026-12-25",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "For retired Army and CAPF personnel and certain former Haryana police constables, age 25-50; Rs 20,000 a month. No fee; submit documents in person at the District Inspector Office, Sector 21-C, Faridabad. From news reports; confirm on the official notice.",
+   "notice": "https://haryanapolice.gov.in/",
+   "noticePdf": false,
+   "org": "Haryana Police, Faridabad",
+   "posts": 50,
+   "quals": [
+    "12"
+   ],
+   "ref": "",
+   "state": "Haryana",
+   "subjects": [
+    "Any"
+   ],
+   "title": "Special Police Officer (1-year contract), Faridabad Commissionerate",
+   "type": "State Govt",
+   "id": "haryana-police-spo-faridabad-50-2026"
   },
   {
    "added": "2026-12-09T15:10:00+05:30",
@@ -9756,6 +9863,34 @@
    "title": "Probationary Officer (343) & Banking Associate (1,054)",
    "type": "Private",
    "id": "jkbank-po-ba-2026"
+  },
+  {
+   "added": "2026-12-16T13:52:23+05:30",
+   "apply": "https://jkssb.nic.in/",
+   "field": "Engineering & Technical",
+   "lastDate": "2027-01-14",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Postponed earlier; online applications opened 16 Dec 2026. Fee Rs 600 (Rs 500 for SC/ST/EWS/PwBD); open-merit age limit 40 as on 1 Jan 2026; qualification varies by post. From news reports; confirm on the official notice.",
+   "notice": "https://jkssb.nic.in/",
+   "noticePdf": false,
+   "org": "Jammu and Kashmir Services Selection Board (JKSSB)",
+   "posts": 130,
+   "quals": [
+    "10",
+    "12",
+    "iti",
+    "dip",
+    "grad"
+   ],
+   "ref": "04 of 2026",
+   "state": "Jammu and Kashmir",
+   "subjects": [
+    "Any"
+   ],
+   "title": "UT, Divisional and District cadre posts: Machineman, Binder, Head Weaver, Library Assistant, Electrician, Technician & others",
+   "type": "State Govt",
+   "id": "jkssb-130-posts-04-2026"
   },
   {
    "added": "2026-12-05T08:00:00+05:30",
@@ -13211,6 +13346,31 @@
    "id": "oil-walkin-pharmacist-pha-dec-2026"
   },
   {
+   "added": "2026-12-16T13:52:23+05:30",
+   "apply": "https://omcri.in/career/",
+   "field": "Health",
+   "lastDate": "2026-12-27",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "No fee; apply online or by email. Qualification and age as per NMC norms. From news reports; confirm on the official notice.",
+   "notice": "https://omcri.in/career/",
+   "noticePdf": false,
+   "org": "Om Medical Center & Research Institute (OMCRI), Hisar",
+   "posts": 205,
+   "quals": [
+    "med",
+    "pg"
+   ],
+   "ref": "",
+   "state": "Haryana",
+   "subjects": [
+    "Nursing & Medicine"
+   ],
+   "title": "Professor (19), Associate Professor (40), Assistant Professor (55), Senior Resident (58) & Tutor/Demonstrator (33)",
+   "type": "Private",
+   "id": "omcri-hisar-faculty-205-2026"
+  },
+  {
    "added": "2026-11-22T22:55:00+05:30",
    "apply": "https://www.opsc.gov.in",
    "field": "Admin & Clerical",
@@ -14454,6 +14614,28 @@
    "id": "rites-ggm-gm-civil-guwahati-2026"
   },
   {
+   "added": "2026-12-16T13:52:23+05:30",
+   "apply": "https://www.rmc.gov.in/",
+   "field": "Defence & Police",
+   "lastDate": "2026-12-24",
+   "lastIST": "23:59",
+   "lastTime": "11:59 PM IST",
+   "notes": "Only for retired Sepoy/Jawan (up to Havaldar rank) in medical category SHAPE-1, age up to 52. Fixed pay Rs 32,000 a month; apply online from 16 Dec 2026. From news reports; confirm on the official notice.",
+   "notice": "https://www.rmc.gov.in/",
+   "noticePdf": false,
+   "org": "Rajkot Municipal Corporation",
+   "posts": 58,
+   "quals": [],
+   "ref": "",
+   "state": "Gujarat",
+   "subjects": [
+    "Any"
+   ],
+   "title": "Ex-Serviceman (11-month contract)",
+   "type": "State Govt",
+   "id": "rmc-rajkot-ex-serviceman-58-2026"
+  },
+  {
    "added": "2026-11-22T04:00:09Z",
    "apply": "https://www.rrbguwahati.gov.in",
    "field": "Railway",
@@ -15478,6 +15660,35 @@
    "id": "svnirtar-cdeic-75-2026"
   },
   {
+   "added": "2026-12-16T13:52:23+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-20",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "MSc with thesis work in in-vitro fermentation, HPLC/GC-MS of phytochemicals or Drosophila husbandry. Rs 33,750 a month; email the CV in the prescribed format; interviews by 28 Dec 2026. From news reports; confirm on the official notice.",
+   "notice": "https://www.tdu.edu.in/careers/junior-research-fellow-4",
+   "noticePdf": false,
+   "org": "University of Trans-Disciplinary Health Sciences and Technology (TDU), Bengaluru",
+   "posts": null,
+   "quals": [
+    "pg",
+    "res"
+   ],
+   "ref": "04 - 27.11.2026",
+   "state": "Karnataka",
+   "subjects": [
+    "Life Sciences",
+    "Biotechnology",
+    "Microbiology",
+    "Chemistry"
+   ],
+   "title": "Junior Research Fellow, project on Ayurveda-guided bioactive formulas for micronutrient uptake",
+   "type": "Private",
+   "id": "tdu-bengaluru-jrf-ayurveda-04-2026"
+  },
+  {
    "added": "2026-12-02T23:05:00+05:30",
    "apply": "",
    "field": "Teaching & Research",
@@ -15634,6 +15845,35 @@
    "title": "Lab Technician, TB operational research project (Microbiology)",
    "type": "State Govt",
    "id": "theni-gmc-lab-technician-tb-2026"
+  },
+  {
+   "added": "2026-12-16T13:52:23+05:30",
+   "apply": "https://recruitment.tifrh.res.in/",
+   "field": "Engineering & Technical",
+   "lastDate": "2027-01-01",
+   "lastIST": "17:00",
+   "lastTime": "5:00 PM IST",
+   "notes": "Online only, no fee. Upper age (as on 1 Jan 2027) 28 for Clerk and Work Assistant, 45 for project posts and 50 for Engineer (F) and Project Scientific Officer (F). From news reports; confirm on the official notice.",
+   "notice": "https://www.tifrh.res.in/",
+   "noticePdf": false,
+   "org": "Tata Institute of Fundamental Research (TIFR), Hyderabad",
+   "posts": 25,
+   "quals": [
+    "10",
+    "dip",
+    "grad",
+    "eng",
+    "pg",
+    "phd"
+   ],
+   "ref": "2026/06",
+   "state": "Telangana",
+   "subjects": [
+    "Any"
+   ],
+   "title": "Project Clerk (11), Clerk (1), Work Assistant (4), Engineer, Project Scientific Officer/Assistant & other posts",
+   "type": "Central Govt",
+   "id": "tifr-hyderabad-25-posts-06-2026"
   },
   {
    "added": "2026-12-16T12:54:27+05:30",
