@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T14:56:01+05:30",
+ "updated": "2026-12-16T15:54:27+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -612,6 +612,31 @@
    "title": "Junior Research Assistant (1 post), CST-UP SERS sensor project, Department of Physics",
    "type": "State Govt",
    "id": "allduniv-jra-cstup-physics-2027"
+  },
+  {
+   "added": "2026-12-16T15:53:59+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-21",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "First division in B.Sc and M.Sc Chemistry; Uttar Pradesh domicile required; maximum age 28 as on 1 April 2026; Rs 25,000 per month. Apply by email to the project investigator. From news reports; confirm on the official notice.",
+   "notice": "https://allduniv.ac.in/upload/file_collection/Advertisement%20CST-UP%20project-2026@Dr.%20Manoj%20Kumar%20Gangwar.pdf",
+   "noticePdf": true,
+   "org": "University of Allahabad, Prayagraj",
+   "posts": 4,
+   "quals": [
+    "pg"
+   ],
+   "ref": "CHE/CSTUP/MKG/01",
+   "state": "Uttar Pradesh",
+   "subjects": [
+    "Chemistry"
+   ],
+   "title": "Research Assistant (4 posts), CST-UP project on N-heterocyclic carbene complexes, Department of Chemistry",
+   "type": "Central Govt",
+   "id": "allduniv-ra-cstup-chemistry-2026"
   },
   {
    "added": "2026-12-09T12:55:00+05:30",
@@ -2105,6 +2130,34 @@
    "id": "biada-manager-area-officer-92-2026"
   },
   {
+   "added": "2026-12-16T15:53:59+05:30",
+   "apply": "https://www.birac.nic.in/recruitlogin.php",
+   "field": "Teaching & Research",
+   "lastDate": "2027-01-11",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Master's degree in a listed subject with 3 to 10 years of experience; maximum age 45; Rs 60,000 to 90,000 per month; one-year contract. Apply online. From news reports; confirm on the official notice.",
+   "notice": "https://birac.nic.in/webcontent/1797246387_AC_Biomanufacturing.pdf",
+   "noticePdf": true,
+   "org": "Biotechnology Industry Research Assistance Council (BIRAC), New Delhi",
+   "posts": 5,
+   "quals": [
+    "pg",
+    "phd"
+   ],
+   "ref": "BIRAC/VAC/185/Dec-2026_CON",
+   "state": "Delhi",
+   "subjects": [
+    "Life Sciences",
+    "Biotechnology",
+    "Agriculture",
+    "Pharmacy"
+   ],
+   "title": "Associate Consultant, Biomanufacturing (contract)",
+   "type": "PSU",
+   "id": "birac-assoc-consultant-biomanufacturing-185-2027"
+  },
+  {
    "added": "2026-11-23T03:30:00Z",
    "apply": "",
    "field": "Teaching & Research",
@@ -3246,6 +3299,34 @@
    "title": "Assistant Professor (Mathematics 1, Economics 1)",
    "type": "State Govt",
    "id": "ckb-commerce-jorhat-ap-2026"
+  },
+  {
+   "added": "2026-12-16T15:53:59+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-18",
+   "lastIST": "10:00",
+   "lastTime": "10:00 AM IST (registration closes)",
+   "notes": "Walk-in on 18 December 2026 with registration from 9:00 to 10:00 AM at C-MET Pune; maximum age 50; Rs 30,000 to 37,000 per month plus HRA. The same notice also covers Research Associate-II and Project Scientist-I posts. From news reports; confirm on the official notice.",
+   "notice": "https://cmet.gov.in/sites/default/files/jobs/NCQMT__Recuritment%2007.12.2026.pdf",
+   "noticePdf": true,
+   "org": "Centre for Materials for Electronics Technology (C-MET), Pune",
+   "posts": 6,
+   "quals": [
+    "pg",
+    "eng"
+   ],
+   "ref": "Project PN/SP/090/2022",
+   "state": "Maharashtra",
+   "subjects": [
+    "Physics",
+    "Chemistry",
+    "Materials Science"
+   ],
+   "title": "Project Assistant-I (6 posts), National Centre on Quantum Materials Technology (walk-in, 18 Dec 2026)",
+   "type": "Central Govt",
+   "id": "cmet-pune-pa1-quantum-walkin-18-dec-2026"
   },
   {
    "added": "2026-12-16T11:54:29+05:30",
@@ -4556,6 +4637,34 @@
    "title": "Assistant Professor (Accountancy 2, Economics 1, Assamese 1, English 1)",
    "type": "State Govt",
    "id": "dhemaji-commerce-college-ap-2026"
+  },
+  {
+   "added": "2026-12-16T15:53:59+05:30",
+   "apply": "https://chikkaballapur.nic.in",
+   "field": "Health",
+   "lab": true,
+   "lastDate": "2026-12-19",
+   "lastIST": "16:00",
+   "lastTime": "4:00 PM IST",
+   "notes": "Relevant diploma or nursing qualification from a Karnataka-recognised institution, state council registration where applicable, and a computer certificate; maximum age 45. Apply online; document verification on 21 December 2026. From news reports; confirm on the official notice.",
+   "notice": "https://cdn.s3waas.gov.in/s35751ec3e9a4feab575962e78e006250d/uploads/2026/08/17972420564973.pdf",
+   "noticePdf": true,
+   "org": "District Health and Family Welfare Office, Chikkaballapur",
+   "posts": 28,
+   "quals": [
+    "dip",
+    "grad"
+   ],
+   "ref": "",
+   "state": "Karnataka",
+   "subjects": [
+    "Nursing & Medicine",
+    "Medical Lab Technology",
+    "Pharmacy"
+   ],
+   "title": "Nursing Officer (20), Junior Laboratory Technical Officer (6) & Pharmacy Officer (2), one-year contract",
+   "type": "State Govt",
+   "id": "dhfwo-chikkaballapur-28-2026"
   },
   {
    "added": "2026-12-04T15:55:00+05:30",
@@ -6135,6 +6244,38 @@
    "id": "gsl-nonexec-09-2026"
   },
   {
+   "added": "2026-12-16T15:53:59+05:30",
+   "apply": "https://gssc.goa.gov.in",
+   "field": "Other",
+   "lastDate": "2027-01-05",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Knowledge of Konkani required; maximum age 45, relaxable under Goa rules; fee Rs 400 (general), Rs 200 (OBC), Rs 100 (SC/ST). Apply online; selection by computer-based tests. From news reports; confirm on the official notice.",
+   "notice": "https://gssc.goa.gov.in/docs/recruitment/candidates/advertisements/advt-no-6-year-2026-dated-15-12-2026.pdf",
+   "noticePdf": true,
+   "org": "Goa Staff Selection Commission (GSSC)",
+   "posts": 32,
+   "quals": [
+    "12",
+    "dip",
+    "grad",
+    "pg",
+    "med"
+   ],
+   "ref": "Advt. No. 6 of Year 2026",
+   "state": "Goa",
+   "subjects": [
+    "Agriculture",
+    "Biotechnology",
+    "Biochemistry",
+    "Microbiology",
+    "Chemistry"
+   ],
+   "title": "Food Safety Officer (5) & Veterinary Assistant (27)",
+   "type": "State Govt",
+   "id": "gssc-fso-vet-asst-32-06-2026"
+  },
+  {
    "added": "2026-12-16T10:53:46+05:30",
    "apply": "https://gssc.goa.gov.in/",
    "field": "Admin & Clerical",
@@ -6696,6 +6837,32 @@
    "title": "Scientific Officer-C (General Duty Medical Officer) (6) & Nurse-A (9)",
    "type": "Central Govt",
    "id": "hwb-mo-nurse-15-2027"
+  },
+  {
+   "added": "2026-12-16T15:53:59+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2027-01-20",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "Graduate in Agriculture, Chemistry or allied subjects (M.Sc preferred); age 21 to 45; Rs 30,000 per month. Email the completed form with self-attested documents. From news reports; confirm on the official notice.",
+   "notice": "https://iari.res.in/files/jobs/Advertisement_YP_I_07122026.pdf",
+   "noticePdf": true,
+   "org": "ICAR-Indian Agricultural Research Institute (IARI), New Delhi",
+   "posts": 1,
+   "quals": [
+    "grad"
+   ],
+   "ref": "",
+   "state": "Delhi",
+   "subjects": [
+    "Agriculture",
+    "Chemistry"
+   ],
+   "title": "Young Professional-I, NASF project on mustard seed coating (Division of Agricultural Chemicals)",
+   "type": "Central Govt",
+   "id": "iari-agchem-yp1-nasf-seed-coating-2027"
   },
   {
    "added": "2026-12-16T11:54:29+05:30",
@@ -8232,6 +8399,63 @@
    "id": "iiserm-jrf-cefipra-tone-2026"
   },
   {
+   "added": "2026-12-16T15:53:59+05:30",
+   "apply": "https://www.iiserpune.ac.in/",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-20",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "M.Sc with at least 70% and two years of research experience (relaxable); maximum age 30; Rs 33,000 to 42,000 per month plus 30% HRA. Apply online on the IISER Pune website. From news reports; confirm on the official notice.",
+   "notice": "https://www.iiserpune.ac.in/storage/recruitment/job-posts/3323/documents/d70cd85a-8a87-4d17-a2af-ef76c9dbf82c.pdf",
+   "noticePdf": true,
+   "org": "IISER Pune",
+   "posts": 1,
+   "quals": [
+    "pg",
+    "res"
+   ],
+   "ref": "Advt. No. 94/2026",
+   "state": "Maharashtra",
+   "subjects": [
+    "Zoology",
+    "Biotechnology",
+    "Life Sciences"
+   ],
+   "title": "Project Associate-II, ANRF project on serine hydrolases in Drosophila",
+   "type": "Central Govt",
+   "id": "iiserpune-pa2-drosophila-94-2026"
+  },
+  {
+   "added": "2026-12-16T15:53:59+05:30",
+   "apply": "https://www.iiserpune.ac.in/",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-20",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "First-class postgraduate degree, or second-class with PhD, or first-class four-year engineering degree; maximum age 35; Rs 56,000 per month plus 30% HRA. Apply online on the IISER Pune website. From news reports; confirm on the official notice.",
+   "notice": "https://www.iiserpune.ac.in/storage/recruitment/job-posts/3324/documents/c46035eb-1102-4116-9776-44b83e297b01.pdf",
+   "noticePdf": true,
+   "org": "IISER Pune",
+   "posts": 1,
+   "quals": [
+    "pg",
+    "eng",
+    "phd"
+   ],
+   "ref": "Advt. No. 95/2026",
+   "state": "Maharashtra",
+   "subjects": [
+    "Chemistry",
+    "Life Sciences",
+    "Biotechnology"
+   ],
+   "title": "Project Research Scientist-I, ICMR project on oral cancer liquid biopsy",
+   "type": "Central Govt",
+   "id": "iiserpune-prs1-oral-cancer-95-2026"
+  },
+  {
    "added": "2026-12-16T08:01:30+05:30",
    "apply": "",
    "field": "Teaching & Research",
@@ -8312,6 +8536,34 @@
    "title": "Post Doctoral Fellow, Junior Research Fellow & Lab Manager, plant genome editing project",
    "type": "Central Govt",
    "id": "iisertvm-labmgr-pdf-jrf-genome-2026"
+  },
+  {
+   "added": "2026-12-16T15:53:59+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-31",
+   "lastIST": "",
+   "lastTime": "",
+   "notes": "M.Tech Chemical Engineering or M.Sc Physics with the required marks, GATE, and two years of research experience after the master's degree; Rs 42,000 per month plus 20% HRA. From news reports; confirm on the official notice.",
+   "notice": "https://iitbhu.ac.in/contents/institute/2026/project/project_srf_ece_twin.pdf",
+   "noticePdf": true,
+   "org": "IIT (BHU) Varanasi",
+   "posts": 1,
+   "quals": [
+    "pg",
+    "eng",
+    "res"
+   ],
+   "ref": "RISE/SA/ZEP/CHE/26-27/939",
+   "state": "Uttar Pradesh",
+   "subjects": [
+    "Chemical Engineering",
+    "Physics"
+   ],
+   "title": "Senior Research Fellow, battery modelling and digital twin project (Chemical Engineering and Technology)",
+   "type": "Central Govt",
+   "id": "iitbhu-srf-battery-digital-twin-2026"
   },
   {
    "added": "2026-11-22T04:00:16Z",
@@ -9763,6 +10015,32 @@
    "id": "ipa-alhw-je-2026"
   },
   {
+   "added": "2026-12-16T15:53:59+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-18",
+   "lastIST": "",
+   "lastTime": "Walk-in from 11:00 AM IST",
+   "notes": "Walk-in interview on 18 December 2026 from 11:00 AM at IPFT, Sector 20, Udyog Vihar. B.Sc or B.Sc (Ag.) with Chemistry; maximum age 45; Rs 30,000 per month. From news reports; confirm on the official notice.",
+   "notice": "https://ipft.gov.in/public/front/img/PageMaster/custom/recruitment/1796809593.pdf",
+   "noticePdf": true,
+   "org": "Institute of Pesticide Formulation Technology (IPFT), Gurugram",
+   "posts": 1,
+   "quals": [
+    "grad"
+   ],
+   "ref": "IPFT/PROJ-RECTT/DEC/2026",
+   "state": "Haryana",
+   "subjects": [
+    "Chemistry",
+    "Agriculture"
+   ],
+   "title": "Young Professional-I, pesticide residue monitoring project (walk-in, 18 Dec 2026)",
+   "type": "Central Govt",
+   "id": "ipft-yp1-residue-walkin-18-dec-2026"
+  },
+  {
    "added": "2026-12-16T09:03:02+05:30",
    "apply": "https://ibpsreg.ibps.in/ippbcsenov26/",
    "field": "Banking",
@@ -10416,6 +10694,30 @@
    "id": "krcl-chief-engineer-de14-2026"
   },
   {
+   "added": "2026-12-16T15:53:59+05:30",
+   "apply": "",
+   "field": "Railway",
+   "lastDate": "2026-12-31",
+   "lastIST": "17:30",
+   "lastTime": "5:30 PM IST",
+   "notes": "Only for retired SAG or HAG Civil Engineering officers of Indian Railways or its PSUs, up to age 62. Apply by email in the prescribed format; one year, extendable to three. From news reports; confirm on the official notice.",
+   "notice": "https://konkanrailway.com/sites/default/files/2026-12/NotificationforthepostpfCPMCivilonReemployementbasis.pdf",
+   "noticePdf": true,
+   "org": "Konkan Railway Corporation Limited (KRCL)",
+   "posts": 1,
+   "quals": [
+    "eng"
+   ],
+   "ref": "CO/P/E-RE/10/2026",
+   "state": "All India",
+   "subjects": [
+    "Civil Engineering"
+   ],
+   "title": "Chief Project Manager (Civil), re-employment of retired railway officers",
+   "type": "PSU",
+   "id": "krcl-cpm-civil-reemployment-10-2026"
+  },
+  {
    "added": "2026-11-22T06:30:08Z",
    "apply": "",
    "country": "Sweden",
@@ -10944,6 +11246,32 @@
    "title": "Assistant Professor (Political Science 1, Economics 1) & Assistant Librarian Grade-III (1)",
    "type": "State Govt",
    "id": "mc-das-college-sonai-ap-alib-2026"
+  },
+  {
+   "added": "2026-12-16T15:53:59+05:30",
+   "apply": "https://apptrbmembermca.gov.in/ncltv7/",
+   "field": "Other",
+   "lastDate": "2027-01-21",
+   "lastIST": "17:30",
+   "lastTime": "5:30 PM IST",
+   "notes": "For senior judges, advocates, officers and finance professionals with long experience; 5-year term at pay Level 15. Apply online by 5:30 PM on 21 January 2027; the signed hard copy must reach the Ministry by 31 January 2027. From news reports; confirm on the official notice.",
+   "notice": "https://apptrbmembermca.gov.in/ncltv7/readwrite/Vacancy%20Circular.pdf",
+   "noticePdf": true,
+   "org": "Ministry of Corporate Affairs (MCA)",
+   "posts": 18,
+   "quals": [
+    "grad",
+    "pg"
+   ],
+   "ref": "A-12023/3/2024-Ad.IV",
+   "state": "All India",
+   "subjects": [
+    "Law",
+    "Commerce & Accounts"
+   ],
+   "title": "Judicial Member (8) & Technical Member (10), National Company Law Tribunal",
+   "type": "Central Govt",
+   "id": "mca-nclt-members-18-2027"
   },
   {
    "added": "2026-12-16T10:53:46+05:30",
@@ -14517,6 +14845,33 @@
    "title": "Project-JRF (plant molecular biology project), walk-in",
    "type": "Central Govt",
    "id": "rcb-pjrf-48-2026"
+  },
+  {
+   "added": "2026-12-16T15:53:59+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-23",
+   "lastIST": "11:00",
+   "lastTime": "Report at 10:00 AM IST; no entry after 11:00 AM",
+   "notes": "Walk-in on 23 December 2026 at 10:00 AM; no entry after 11:00 AM. M.Sc with 70%, national JRF qualification and two years of experience; maximum age 28; Rs 53,340 per month. From news reports; confirm on the official notice.",
+   "notice": "https://rcb.res.in/files/advertisement-files/advt._no.49_project_2026_hr.pdf",
+   "noticePdf": true,
+   "org": "Regional Centre for Biotechnology (BRIC-RCB), Faridabad",
+   "posts": 1,
+   "quals": [
+    "pg",
+    "res"
+   ],
+   "ref": "49/Project/2026/HR",
+   "state": "Haryana",
+   "subjects": [
+    "Biotechnology",
+    "Life Sciences"
+   ],
+   "title": "Project Senior Research Fellow, Orai3 and pancreatic cancer project (walk-in, 23 Dec 2026)",
+   "type": "Central Govt",
+   "id": "rcb-psrf-orai3-49-2026"
   },
   {
    "added": "2026-12-16T08:01:30+05:30",
