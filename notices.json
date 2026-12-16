@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T17:54:14+05:30",
+ "updated": "2026-12-16T18:54:26+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -9356,6 +9356,32 @@
    "id": "iitgn-jrf-mse-photon-2026"
   },
   {
+   "added": "2026-12-16T18:53:54+05:30",
+   "apply": "https://recruitment.iitgn.ac.in/projectstaff/",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-27",
+   "notes": "Master's in natural or agricultural sciences or MVSc, or a bachelor's in engineering, technology or medicine, plus two years' R&D experience; Rs 35,000 plus HRA with NET/GATE, otherwise Rs 28,000 plus HRA. From news reports; confirm on the official notice.",
+   "notice": "https://recruitment.iitgn.ac.in/projectstaff/",
+   "org": "IIT Gandhinagar",
+   "posts": 1,
+   "quals": [
+    "res",
+    "pg",
+    "eng"
+   ],
+   "ref": "SPON/10575/Advt0394",
+   "state": "Gujarat",
+   "subjects": [
+    "Life Sciences",
+    "Biotechnology",
+    "Agriculture"
+   ],
+   "title": "Project Associate-II, Biological Sciences and Engineering",
+   "type": "Central Govt",
+   "id": "iitgn-pa2-bse-0394-2026"
+  },
+  {
    "added": "2026-12-16T08:01:30+05:30",
    "apply": "https://iith.ac.in/careers/",
    "field": "Teaching & Research",
@@ -10681,6 +10707,59 @@
    "title": "Assistant Professor (4), Junior Assistant (2) & Library Assistant (1)",
    "type": "State Govt",
    "id": "jdsg-college-bokakhat-ap-ja-la-2026"
+  },
+  {
+   "added": "2026-12-16T18:53:54+05:30",
+   "apply": "",
+   "field": "Health",
+   "lab": false,
+   "lastDate": "2026-12-23",
+   "notes": "Walk-in on 23 Dec 2026 at the 3rd floor, JISPH Building, JIPMER; one technical support and one nurse post are at Karaikal. Age up to 40; pay Rs 33,600 to Rs 1,11,600 a month. From news reports; confirm on the official notice.",
+   "notice": "https://jipmer.edu.in/sites/default/files/Advertisement%20Document%20-%20Humane%20Study_0.pdf",
+   "noticePdf": true,
+   "org": "JIPMER, Puducherry",
+   "posts": 8,
+   "quals": [
+    "med",
+    "grad",
+    "pg"
+   ],
+   "ref": "JIP/PSM/ICMR/HUM/001",
+   "state": "Puducherry",
+   "subjects": [
+    "Nursing & Medicine",
+    "Medical Lab Technology"
+   ],
+   "title": "Project Research Scientist-III and II (Medical), Project Technical Support-III (3) & Project Nurse-II (3), HUMANE study (walk-in 23 Dec)",
+   "type": "Central Govt",
+   "id": "jipmer-humane-8-walkin-23-dec-2026"
+  },
+  {
+   "added": "2026-12-16T18:53:54+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-29",
+   "lastIST": "09:00",
+   "lastTime": "9:00 AM IST (reporting time)",
+   "notes": "PG in public health, pharmacology, pharmacy, laboratory technology or related field with three years' research experience, or PG Pharm.D; age below 35 as on 30 Nov 2026. Written and skill tests, then interview at 2 PM the same day; about Rs 80,400 a month. From news reports; confirm on the official notice.",
+   "notice": "https://jipmer.edu.in/sites/default/files/Vacancy%20notification%20for%20TB%20Project%20(Project%20Research%20Scientist).pdf",
+   "noticePdf": true,
+   "org": "JIPMER, Puducherry",
+   "posts": 1,
+   "quals": [
+    "pg"
+   ],
+   "ref": "JIP/NEPHRO/PRO/2026/008",
+   "state": "Puducherry",
+   "subjects": [
+    "Pharmacy",
+    "Medical Lab Technology",
+    "Life Sciences"
+   ],
+   "title": "Project Research Scientist-II (Non-Medical), tuberculosis project, Nephrology (walk-in 29 Dec)",
+   "type": "Central Govt",
+   "id": "jipmer-prs2-nephro-tb-walkin-29-dec-2026"
   },
   {
    "added": "2026-11-22T07:45:00Z",
@@ -12354,6 +12433,25 @@
    "id": "nam-assam-2026"
   },
   {
+   "added": "2026-12-16T18:53:54+05:30",
+   "apply": "https://nashik.kotwal.org",
+   "field": "Admin & Clerical",
+   "lastDate": "2026-12-31",
+   "lastIST": "17:45",
+   "lastTime": "5:45 PM IST",
+   "notes": "Online applications from 16 Dec 2026, 10 AM; age limit reported as 41 as on 16 Dec 2026. Check the notice for the educational qualification and exam fee. From news reports; confirm on the official notice.",
+   "notice": "https://cdn.s3waas.gov.in/s3b3967a0e938dc2a6340e258630febd5a/uploads/2026/12/17972517274421.pdf",
+   "noticePdf": true,
+   "org": "Office of the Collector, Nashik",
+   "posts": 155,
+   "quals": [],
+   "ref": "02/2026",
+   "state": "Maharashtra",
+   "title": "Revenue Servant (Kotwal)",
+   "type": "State Govt",
+   "id": "nashik-collector-kotwal-155-2026"
+  },
+  {
    "added": "2026-12-02T21:35:00Z",
    "apply": "",
    "field": "Other",
@@ -12498,9 +12596,9 @@
    "lastDate": "2026-12-24",
    "lastIST": "",
    "lastTime": "",
-   "notes": "Temporary extramural project posts (JRF Rs 37,000, SPA Rs 42,000, PA-I Rs 25,000-31,000, Lab Assistant Rs 20,000, PTS-I and Field Worker Rs 18,000, plus HRA); apply through the separate Google Form for each post linked in the advertisement. From news reports; confirm on the official notice.",
-   "notice": "https://www.nccs.res.in",
-   "noticePdf": false,
+   "notes": "Temporary extramural project posts (JRF Rs 37,000, SPA Rs 42,000, PA-I Rs 25,000-31,000, Lab Assistant Rs 20,000, PTS-I and Field Worker Rs 18,000, plus HRA); apply through the separate Google Form for each post linked in the advertisement. Upper age 28 to 50 by post; shortlisted candidates are interviewed online.",
+   "notice": "https://www.nccs.res.in/uploads/careers/179621058266EnglishP082026.pdf",
+   "noticePdf": true,
    "org": "BRIC-National Centre for Cell Science (NCCS), Pune",
    "posts": 7,
    "quals": [
@@ -12510,7 +12608,7 @@
     "res",
     "phd"
    ],
-   "ref": "",
+   "ref": "NCCS/Project Management Cell/P08/Online/2026",
    "state": "Maharashtra",
    "subjects": [
     "Life Sciences",
@@ -12521,6 +12619,7 @@
    ],
    "title": "Senior Project Associate, Lab Assistant, Project Technical Support-I, JRF (2), Project Associate-I, Field Worker (7 project posts)",
    "type": "Central Govt",
+   "verified": true,
    "id": "nccs-pune-7-project-posts-dec-2026"
   },
   {
@@ -13028,6 +13127,35 @@
    "title": "Senior Manager (2) & Assistant Manager (2), Design-Structure",
    "type": "PSU",
    "id": "nhsrcl-design-structure-52-53-2026"
+  },
+  {
+   "added": "2026-12-16T18:53:54+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-31",
+   "lastIST": "17:00",
+   "lastTime": "5:00 PM IST",
+   "notes": "Degree in biological sciences, BVSc, B.Pharm, engineering or medicine; Rs 37,000 plus 30% HRA with NET/GATE or a similar national test. Apply by email to recruitment@nibmg.ac.in with one merged PDF of the form, CV and cover letter. From news reports; confirm on the official notice.",
+   "notice": "https://www.nibmg.ac.in/uploads/9189ac3eb96dc7836955528b2a6c8e59.pdf",
+   "noticePdf": true,
+   "org": "BRIC-National Institute of Biomedical Genomics (NIBMG), Kalyani",
+   "posts": 1,
+   "quals": [
+    "res",
+    "pg",
+    "eng"
+   ],
+   "ref": "NIBMG/ACAD/PROJECT RECT./2026-27/322",
+   "state": "West Bengal",
+   "subjects": [
+    "Life Sciences",
+    "Biotechnology",
+    "Pharmacy"
+   ],
+   "title": "Project Associate-I",
+   "type": "Central Govt",
+   "id": "nibmg-pa1-322-2026"
   },
   {
    "added": "2026-12-16T16:55:35+05:30",
@@ -14899,6 +15027,32 @@
    "id": "oxford-pdra-189905"
   },
   {
+   "added": "2026-12-16T18:53:54+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lastDate": "2027-01-04",
+   "notes": "M.Tech or M.Sc in soil and water engineering, remote sensing and GIS, hydrology, computer science, geology or similar, with NET/GATE; Rs 37,000 plus 16% HRA. Offline form with Rs 200 draft must reach the department by 4 Jan 2027; interview 7 Jan at 11 AM. From news reports; confirm on the official notice.",
+   "notice": "https://pau.edu/index.php?_act=manageVacancy&DO=viewVacancyDetail&intID=7705",
+   "org": "Punjab Agricultural University, Ludhiana",
+   "posts": 2,
+   "quals": [
+    "res",
+    "eng",
+    "pg"
+   ],
+   "ref": "",
+   "state": "Punjab",
+   "subjects": [
+    "Agriculture",
+    "Civil Engineering",
+    "Computer Science",
+    "Geology"
+   ],
+   "title": "Junior Research Fellow (2), Department of Soil and Water Engineering",
+   "type": "State Govt",
+   "id": "pau-jrf-swe-2-2027"
+  },
+  {
    "added": "2026-11-28T04:30:00Z",
    "apply": "",
    "field": "Engineering & Technical",
@@ -14948,6 +15102,35 @@
    "title": "Psychologist, Therapists, Special Educator, Nurse, Caregiver, Data Entry Operator & other posts (100) at Cross Disability Early Intervention Centres",
    "type": "Central Govt",
    "id": "pdunippd-cdeic-100-01-2026"
+  },
+  {
+   "added": "2026-12-16T18:53:54+05:30",
+   "apply": "https://euraxess.ec.europa.eu/jobs/487097",
+   "country": "Italy",
+   "field": "Teaching & Research",
+   "kind": [
+    "postdoc"
+   ],
+   "lab": true,
+   "lastDate": "2027-01-12",
+   "lastIST": "05:29",
+   "lastTime": "5:29 AM IST (11 Jan, 11:59 PM UTC)",
+   "notes": "Temporary research post in the chemistry of elements and their compounds; PhD or equivalent and good English needed. Contact ufficio.concorsi@unipg.it. From news reports; confirm on the official notice.",
+   "notice": "https://euraxess.ec.europa.eu/jobs/487097",
+   "org": "University of Perugia",
+   "posts": null,
+   "quals": [
+    "phd",
+    "pdf"
+   ],
+   "ref": "EURAXESS 487097",
+   "state": "International",
+   "subjects": [
+    "Chemistry"
+   ],
+   "title": "Postdoctoral research position in inorganic chemistry",
+   "type": "International",
+   "id": "perugia-pd-inorganic-2027"
   },
   {
    "added": "2026-11-27T04:40:00Z",
@@ -15959,6 +16142,33 @@
    "title": "Group General Manager / General Manager (Civil), on deputation, Guwahati",
    "type": "PSU",
    "id": "rites-ggm-gm-civil-guwahati-2026"
+  },
+  {
+   "added": "2026-12-16T18:53:54+05:30",
+   "apply": "https://www.rites.com",
+   "field": "Engineering & Technical",
+   "lastDate": "2027-01-06",
+   "lastIST": "23:00",
+   "lastTime": "11:00 PM IST",
+   "notes": "Contract posts, one each, Rs 80,000 to Rs 1.7 lakh a month; 6 to 15 years' infrastructure experience needed depending on the post. Age up to 63 as on 6 Jan 2027; no fee; apply online from 16 Dec 2026 via the RITES Career section. From news reports; confirm on the official notice.",
+   "notice": "https://www.rites.com/Upload/Career/Final_Advertiesment_(3)_pdf-2026-Dec-16-15-35-59.pdf",
+   "noticePdf": true,
+   "org": "RITES Ltd",
+   "posts": 6,
+   "quals": [
+    "eng"
+   ],
+   "ref": "VC YP/73-R1/26, YP/76-R1/26, YP/77-R1/26, YP/81-R1/26, YP/85-R1/26, YP/90-R1/26",
+   "state": "Bihar",
+   "subjects": [
+    "Electrical & Electronics",
+    "Mechanical Engineering",
+    "Environmental Science",
+    "Civil Engineering"
+   ],
+   "title": "Individual Consultants and Site Engineers: Environment, Rolling Stock, BIM, Lift & Escalator, Tunnel Ventilation (6 posts), Patna",
+   "type": "PSU",
+   "id": "rites-patna-consultants-6-2027"
   },
   {
    "added": "2026-12-16T13:52:23+05:30",
@@ -17838,6 +18048,28 @@
    "id": "unesco-delhi-programme-assistant-sc6-2027"
   },
   {
+   "added": "2026-12-16T18:53:54+05:30",
+   "apply": "https://www.unfpa.org/jobs/national-post-programme-specialist-%E2%80%93-planning-monitoring-evaluationknowledge-management-new",
+   "field": "Other",
+   "lastDate": "2027-01-04",
+   "notes": "National post, fixed term for one year, renewable; advanced degree in health statistics, demography, development management or related field and five years' evaluation experience. From news reports; confirm on the official notice.",
+   "notice": "https://www.unfpa.org/jobs/national-post-programme-specialist-%E2%80%93-planning-monitoring-evaluationknowledge-management-new",
+   "org": "UNFPA India",
+   "posts": 1,
+   "quals": [
+    "pg"
+   ],
+   "ref": "Position 34494",
+   "state": "Delhi",
+   "subjects": [
+    "Statistics",
+    "Social Sciences"
+   ],
+   "title": "Programme Specialist, Planning, Monitoring & Evaluation/Knowledge Management (NO-C)",
+   "type": "International",
+   "id": "unfpa-delhi-programme-specialist-noc-2027"
+  },
+  {
    "added": "2026-12-14T12:05:00+05:30",
    "apply": "https://careers.un.org/jobSearchDescription/289688?language=en",
    "field": "Admin & Clerical",
@@ -17911,6 +18143,28 @@
    "type": "International",
    "verified": true,
    "id": "unicef-delhi-partnerships-2026"
+  },
+  {
+   "added": "2026-12-16T18:53:54+05:30",
+   "apply": "https://careers.pageuppeople.com/671/ci/en-us/job/597529",
+   "field": "Other",
+   "lastDate": "2026-12-27",
+   "notes": "Indian nationals only; bachelor's in social or political sciences, economics or development studies and four years' programme experience in youth livelihoods. From news reports; confirm on the official notice.",
+   "notice": "https://careers.pageuppeople.com/671/ci/en-us/job/597529",
+   "org": "UNICEF India",
+   "posts": 1,
+   "quals": [
+    "grad"
+   ],
+   "ref": "597529",
+   "state": "All India",
+   "subjects": [
+    "Social Sciences",
+    "Economics"
+   ],
+   "title": "Consultant, Youth Entrepreneurship (YuWaah), 11 months, remote with field visits",
+   "type": "International",
+   "id": "unicef-delhi-youth-entrepreneurship-consultant-2026"
   },
   {
    "added": "2026-12-13T07:10:00+05:30",
@@ -18009,6 +18263,33 @@
    "title": "Chief Risk Officer (contract)",
    "type": "PSU",
    "id": "union-bank-cro-2026"
+  },
+  {
+   "added": "2026-12-16T18:53:54+05:30",
+   "apply": "https://external-careers.jobs.unsw.edu.au/jobs/research-associate-chemistry-sydney-nsw-nsw-australia-d27ec717-4050-434d-bc5f-6ece70959e48",
+   "country": "Australia",
+   "field": "Teaching & Research",
+   "kind": [
+    "postdoc"
+   ],
+   "lab": true,
+   "lastDate": "2027-01-12",
+   "notes": "ARENA-funded, full time for 12 months with possible extension; A$118,000 to 126,000 a year plus 17% superannuation. PhD in chemistry, completed or close to completion. From news reports; confirm on the official notice.",
+   "notice": "https://external-careers.jobs.unsw.edu.au/jobs/research-associate-chemistry-sydney-nsw-nsw-australia-d27ec717-4050-434d-bc5f-6ece70959e48",
+   "org": "UNSW Sydney, School of Chemistry",
+   "posts": null,
+   "quals": [
+    "phd",
+    "pdf"
+   ],
+   "ref": "",
+   "state": "International",
+   "subjects": [
+    "Chemistry"
+   ],
+   "title": "Research Associate (postdoc), synthetic inorganic chemistry of lanthanide complexes",
+   "type": "International",
+   "id": "unsw-pd-lanthanide-2027"
   },
   {
    "added": "2026-12-10T12:55:00+05:30",
@@ -19682,6 +19963,27 @@
    "id": "who-one-health-consultant-2605364"
   },
   {
+   "added": "2026-12-16T18:53:54+05:30",
+   "apply": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2605278",
+   "field": "Health",
+   "lastDate": "2027-01-05",
+   "notes": "On-site consultancy in New Delhi for 11 months, about Rs 2.68 lakh a month; medical degree and three years' hospital clinical experience needed. From news reports; confirm on the official notice.",
+   "notice": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2605278",
+   "org": "World Health Organization, South-East Asia Regional Office",
+   "posts": null,
+   "quals": [
+    "med"
+   ],
+   "ref": "2605278",
+   "state": "Delhi",
+   "subjects": [
+    "Nursing & Medicine"
+   ],
+   "title": "Roster for National Consultant, Physician",
+   "type": "International",
+   "id": "who-searo-physician-roster-2605278"
+  },
+  {
    "added": "2026-12-16T12:54:27+05:30",
    "apply": "https://www.wiirp.com/application.php",
    "field": "Teaching & Research",
@@ -19732,6 +20034,30 @@
    "title": "Assistant Professor (History 1, Sanskrit 1)",
    "type": "State Govt",
    "id": "womens-college-silchar-ap-dec-2026"
+  },
+  {
+   "added": "2026-12-16T18:53:54+05:30",
+   "apply": "https://worldbankgroup.csod.com/ux/ats/careersite/1/home/requisition/39805?c=worldbankgroup",
+   "field": "Engineering & Technical",
+   "lastDate": "2026-12-30",
+   "lastIST": "05:29",
+   "lastTime": "5:29 AM IST (29 Dec, 11:59 PM UTC)",
+   "notes": "Local recruitment in the ITS Data Office; master's with 5 years or bachelor's with 7 years of relevant experience. Apply online. From news reports; confirm on the official notice.",
+   "notice": "https://worldbankgroup.csod.com/ux/ats/careersite/1/home/requisition/39805?c=worldbankgroup",
+   "org": "World Bank Group, Chennai",
+   "posts": 1,
+   "quals": [
+    "grad",
+    "pg"
+   ],
+   "ref": "req39805",
+   "state": "Tamil Nadu",
+   "subjects": [
+    "Computer Science"
+   ],
+   "title": "E T Consultant (AI Solutions Engineer), EC2",
+   "type": "International",
+   "id": "worldbank-chennai-ai-solutions-etc-2026"
   },
   {
    "added": "2026-11-22T06:30:03Z",
