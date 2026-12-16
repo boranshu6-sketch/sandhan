@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T11:55:07+05:30",
+ "updated": "2026-12-16T12:54:37+05:30",
  "notices": [
   {
    "added": "2026-11-27T19:55:00+05:30",
@@ -1968,6 +1968,30 @@
    "id": "bhel-et-st-2026"
   },
   {
+   "added": "2026-12-16T12:54:27+05:30",
+   "apply": "https://bpl.bhel.com/bplweb_new/careers/recruitment/recruitment.html",
+   "field": "Health",
+   "lastDate": "2026-12-31",
+   "lastTime": "31 Dec 2026 (online)",
+   "notes": "Specialist posts (19) and general duty posts (14) at BHEL hospitals including Trichy, Bhopal, Haridwar and Hyderabad. Online application; fee Rs 472 (nil for SC/ST, PwD and ex-servicemen). Check the notice for the age limit and experience of each post. From news reports; confirm on the official notice.",
+   "notice": "https://bpl.bhel.com/bplweb_new/careers/recruitment/Advertisement_Revised.pdf",
+   "noticePdf": true,
+   "org": "Bharat Heavy Electricals Limited (BHEL)",
+   "posts": 33,
+   "quals": [
+    "med",
+    "pg"
+   ],
+   "ref": "04/2026",
+   "state": "All India",
+   "subjects": [
+    "Nursing & Medicine"
+   ],
+   "title": "Senior Medical Officer (Specialist) & General Duty Medical Officer",
+   "type": "PSU",
+   "id": "bhel-medical-officers-33-04-2026"
+  },
+  {
    "added": "2026-11-22T03:00:05Z",
    "apply": "https://bhu.samarth.edu.in",
    "field": "Health",
@@ -3434,6 +3458,37 @@
    "title": "Junior Research Fellow, Mulberry Division (walk-in, 3 Dec 2026)",
    "type": "Central Govt",
    "id": "csgrc-jrf-hosur-2026"
+  },
+  {
+   "added": "2026-12-16T12:54:27+05:30",
+   "apply": "https://www.ampri.res.in",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2027-01-03",
+   "lastTime": "3 Jan 2027 (online)",
+   "notes": "Online application from 16 Dec 2026, then walk-in interviews at Bhopal on 4-5 Jan 2027 (tentative). Pay Rs 58,000 (RA-I) or Rs 25,000-31,000 (PA-I) plus HRA; age limit 40 (RA-I) and 35 (PA-I). From news reports; confirm on the official notice.",
+   "notice": "https://ampri.res.in/en/wp-content/uploads/2026/12/Advt-PROJ-082026.pdf",
+   "noticePdf": true,
+   "org": "CSIR-Advanced Materials and Processes Research Institute (AMPRI), Bhopal",
+   "posts": 3,
+   "quals": [
+    "eng",
+    "pg",
+    "res",
+    "phd"
+   ],
+   "ref": "PROJ-08/2026",
+   "state": "Madhya Pradesh",
+   "subjects": [
+    "Chemistry",
+    "Physics",
+    "Materials Science",
+    "Biotechnology",
+    "Microbiology"
+   ],
+   "title": "Research Associate-I (1) & Project Associate-I (2): electrochemical biosensor, graphene composites, sisal and bamboo projects",
+   "type": "Central Govt",
+   "id": "csir-ampri-ra-pa-proj08-2026"
   },
   {
    "added": "2026-12-16T11:54:29+05:30",
@@ -6679,6 +6734,35 @@
    "id": "iasst-assoc-prof2-2026"
   },
   {
+   "added": "2026-12-16T12:54:27+05:30",
+   "apply": "https://ibsd.gov.in/notice-tender-vacancy/job-portal",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-30",
+   "lastIST": "17:00",
+   "lastTime": "5:00 PM IST",
+   "notes": "Regular posts at Pay Level 11, 12 and 13. Reports differ on the exact qualification and experience needed, so read the official advertisement before applying. From news reports; confirm on the official notice.",
+   "notice": "https://ibsd.gov.in/notice-tender-vacancy/job-portal",
+   "noticePdf": false,
+   "org": "BRIC-Institute of Bioresources and Sustainable Development (IBSD), Imphal",
+   "posts": 5,
+   "quals": [
+    "phd"
+   ],
+   "ref": "Advt. 04/2026",
+   "state": "Manipur",
+   "subjects": [
+    "Life Sciences",
+    "Biotechnology",
+    "Biochemistry",
+    "Chemistry",
+    "Microbiology"
+   ],
+   "title": "Scientist-C (2), Scientist-D (2) & Scientist-E (1)",
+   "type": "Central Govt",
+   "id": "ibsd-imphal-scientist-cde-04-2026"
+  },
+  {
    "added": "2026-12-16T11:54:29+05:30",
    "apply": "",
    "field": "Teaching & Research",
@@ -7525,6 +7609,29 @@
    "id": "icts-postdoc-2027"
   },
   {
+   "added": "2026-12-16T12:54:27+05:30",
+   "apply": "https://careers.iffco-recruitments.in/jobs/management-trainee-fa-2026",
+   "field": "Admin & Clerical",
+   "lastDate": "2026-12-25",
+   "lastTime": "25 Dec 2026 (online)",
+   "notes": "CA Final pass with at least 60% in graduation; age limit 30 on 1 Nov 2026 (relaxation for SC/ST and OBC). No fee; stipend about Rs 65,000 a month in training; three-year service bond. From news reports; confirm on the official notice.",
+   "notice": "https://www.iffco.in/",
+   "noticePdf": false,
+   "org": "Indian Farmers Fertiliser Cooperative Ltd (IFFCO)",
+   "posts": null,
+   "quals": [
+    "grad"
+   ],
+   "ref": "",
+   "state": "All India",
+   "subjects": [
+    "Commerce & Accounts"
+   ],
+   "title": "Management Trainee (Finance & Accounts)",
+   "type": "Private",
+   "id": "iffco-mt-fa-dec-2026"
+  },
+  {
    "added": "2026-12-04T20:58:00+05:30",
    "apply": "",
    "field": "Teaching & Research",
@@ -7958,6 +8065,42 @@
    "title": "Registrar",
    "type": "Central Govt",
    "id": "iisertirupati-registrar-94-2026"
+  },
+  {
+   "added": "2026-12-16T12:54:27+05:30",
+   "apply": "https://forms.gle/YuR4M5XymtXE6NbY9",
+   "field": "Teaching & Research",
+   "kind": [
+    "postdoc"
+   ],
+   "lab": true,
+   "lastDate": "2026-12-30",
+   "lastIST": "17:00",
+   "lastTime": "5:00 PM IST",
+   "notes": "One post each, funded by the Gates Foundation. Pay Rs 75,000 (PDF), Rs 37,000 plus HRA (JRF; NET/GATE or equivalent needed) and Rs 30,000 (Lab Manager); age limit 36, or 28 for JRF. Apply by online form. From news reports; confirm on the official notice.",
+   "notice": "https://www.iisertvm.ac.in/files/read/opening-proj-lm-pdf-jrf-dr-vijay-20261216",
+   "noticePdf": false,
+   "org": "IISER Thiruvananthapuram",
+   "posts": 3,
+   "quals": [
+    "grad",
+    "pg",
+    "res",
+    "pdf"
+   ],
+   "ref": "IISER/RDC/A-002",
+   "state": "Kerala",
+   "subjects": [
+    "Biochemistry",
+    "Life Sciences",
+    "Biotechnology",
+    "Chemistry",
+    "Computer Science",
+    "Management"
+   ],
+   "title": "Post Doctoral Fellow, Junior Research Fellow & Lab Manager, plant genome editing project",
+   "type": "Central Govt",
+   "id": "iisertvm-labmgr-pdf-jrf-genome-2026"
   },
   {
    "added": "2026-11-22T04:00:16Z",
@@ -9965,6 +10108,29 @@
    "id": "kpsc-gazette-16-dec-2026"
   },
   {
+   "added": "2026-12-16T12:54:27+05:30",
+   "apply": "https://kptcl.karnataka.gov.in/",
+   "field": "Engineering & Technical",
+   "lastDate": "2027-01-31",
+   "lastTime": "31 Jan 2027 (online)",
+   "notes": "Applications open 1 Jan 2027. SSLC pass with Kannada reading and writing; age 18-40 (43 for Category 2A/2B/3A/3B, 45 for SC/ST/Category 1). Fee Rs 590, or Rs 354 for SC/ST; selection by SSLC marks and endurance test. From news reports; confirm on the official notice.",
+   "notice": "https://kptcl.karnataka.gov.in/uploads/media_to_upload1797335586.pdf",
+   "noticePdf": true,
+   "org": "Karnataka Power Transmission Corporation Ltd (KPTCL) and ESCOMs",
+   "posts": 1375,
+   "quals": [
+    "10"
+   ],
+   "ref": "",
+   "state": "Karnataka",
+   "subjects": [
+    "Any"
+   ],
+   "title": "Junior Station Attendant (249) & Junior Powerman (1,126)",
+   "type": "State Govt",
+   "id": "kptcl-jsa-powerman-1375-2027"
+  },
+  {
    "added": "2026-11-28T08:20:00Z",
    "apply": "",
    "field": "Teaching & Research",
@@ -10279,6 +10445,32 @@
    "title": "Assistant Professor",
    "type": "State Govt",
    "id": "ltk-college-2026"
+  },
+  {
+   "added": "2026-12-16T12:54:27+05:30",
+   "apply": "",
+   "field": "Engineering & Technical",
+   "lastDate": "2027-01-15",
+   "lastIST": "18:00",
+   "lastTime": "6:00 PM IST (application must reach the office)",
+   "notes": "BE/B.Tech with the stated experience; age limit 32 (Section Engineer), 35 (Assistant Manager), 45 and 55 (senior posts). Offline application by Speed Post to the Pune office; fee Rs 400, or Rs 100 for SC/ST and women. From news reports; confirm on the official notice.",
+   "notice": "https://www.mahametro.org/pdf/Advt%2009_2026_OnM%20Proj.pdf",
+   "noticePdf": true,
+   "org": "Maharashtra Metro Rail Corporation Ltd (MAHA-Metro), Pune",
+   "posts": 41,
+   "quals": [
+    "eng"
+   ],
+   "ref": "",
+   "state": "Maharashtra",
+   "subjects": [
+    "Electrical & Electronics",
+    "Mechanical Engineering",
+    "Computer Science"
+   ],
+   "title": "Section Engineer (26), Assistant Manager (10), Deputy CPM (4) & Chief Project Manager (1)",
+   "type": "PSU",
+   "id": "mahametro-pune-41-09-2026"
   },
   {
    "added": "2026-12-16T09:57:32+05:30",
@@ -11363,6 +11555,30 @@
    "id": "nfsu-ghy-site-civil-2026"
   },
   {
+   "added": "2026-12-16T12:54:27+05:30",
+   "apply": "https://vacancyportal.nhai.org/AssistMgrCse/UserManager/User/index.aspx",
+   "field": "Admin & Clerical",
+   "lastDate": "2027-01-11",
+   "lastIST": "18:00",
+   "lastTime": "6:00 PM IST",
+   "notes": "Only for non-recommended candidates of UPSC Civil Services Examination 2024 on the Pratibha Setu portal, with a Master's or PG diploma in HRM or Public Administration. Age limit 30 on 11 Jan 2027; no fee; Pay Level 8. From news reports; confirm on the official notice.",
+   "notice": "https://nhai.gov.in/nhai/sites/default/files/vacancy_files/Detailed-Advertisement-Assistant-Manager-Administration-English.pdf",
+   "noticePdf": true,
+   "org": "National Highways Authority of India (NHAI)",
+   "posts": 3,
+   "quals": [
+    "pg"
+   ],
+   "ref": "HR-I/DR/AM-A-03/2026",
+   "state": "All India",
+   "subjects": [
+    "Management"
+   ],
+   "title": "Assistant Manager (Administration), through UPSC CSE 2024 scores",
+   "type": "Central Govt",
+   "id": "nhai-am-administration-03-2026"
+  },
+  {
    "added": "2026-12-02T07:55:00+05:30",
    "apply": "https://nhm.assam.gov.in",
    "field": "Health",
@@ -11970,6 +12186,33 @@
    "id": "nitc-jrf-pa1-anrf-tlr-2026"
   },
   {
+   "added": "2026-12-16T12:54:27+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-25",
+   "lastTime": "25 Dec 2026 (by email)",
+   "notes": "M.Tech, M.E, M.S or M.Sc; age limit 30. Pay Rs 37,000 (JRF, with GATE/NET) or Rs 30,000 (PA-I) plus 20% HRA. Apply by email; hybrid interview on 29 Dec 2026. From news reports; confirm on the official notice.",
+   "notice": "https://nitc.ac.in/imgserver/uploads/attachments/Ed__0787de6e-6c37-4165-8333-89c8033365b3_.pdf",
+   "noticePdf": true,
+   "org": "NIT Calicut",
+   "posts": 1,
+   "quals": [
+    "eng",
+    "pg",
+    "res"
+   ],
+   "ref": "JRF/ANRF/ARG/2025/001879/ENS",
+   "state": "Kerala",
+   "subjects": [
+    "Mechanical Engineering",
+    "Chemical Engineering"
+   ],
+   "title": "Junior Research Fellow / Project Associate-I, heat transfer, fuels and biofuels research (ANRF)",
+   "type": "Central Govt",
+   "id": "nitc-jrf-pa1-arg-001879-2026"
+  },
+  {
    "added": "2026-12-16T08:01:30+05:30",
    "apply": "",
    "field": "Teaching & Research",
@@ -11995,6 +12238,31 @@
    "title": "JRF / Project Associate-I, HarnessGov AI agents for urban governance (Computer Science)",
    "type": "Central Govt",
    "id": "nitc-jrf-pa1-harnessgov-jp525-2026"
+  },
+  {
+   "added": "2026-12-16T12:54:27+05:30",
+   "apply": "",
+   "field": "Teaching & Research",
+   "lab": true,
+   "lastDate": "2026-12-24",
+   "lastTime": "24 Dec 2026 (by email)",
+   "notes": "M.Sc Chemistry (first class) with NET/GATE for JRF, or 2 years of research experience for PA-II; age limit 30. Pay Rs 37,000 or Rs 33,000 plus 20% HRA. Apply by email; hybrid interview on 29 Dec 2026. From news reports; confirm on the official notice.",
+   "notice": "https://nitc.ac.in/imgserver/uploads/attachments/Ed__23b2c35e-08ee-4a2e-b63b-7a73187be8ca_.pdf",
+   "noticePdf": true,
+   "org": "NIT Calicut, Department of Materials Science and Engineering",
+   "posts": 1,
+   "quals": [
+    "pg",
+    "res"
+   ],
+   "ref": "",
+   "state": "Kerala",
+   "subjects": [
+    "Chemistry"
+   ],
+   "title": "Junior Research Fellow / Project Associate-II, sepsis electrochemical sensor project (ANRF)",
+   "type": "Central Govt",
+   "id": "nitc-jrf-pa2-sepsis-sensor-2026"
   },
   {
    "added": "2026-11-28T11:55:00+05:30",
@@ -13409,6 +13677,30 @@
    "title": "CGM & VP, Senior Manager, Manager, Deputy Manager and Multi Technical Support posts (Dahej, Kochi)",
    "type": "PSU",
    "id": "petronet-lng-exec-mts-dec-2026"
+  },
+  {
+   "added": "2026-12-16T12:54:27+05:30",
+   "apply": "",
+   "field": "Health",
+   "lastDate": "2027-01-15",
+   "lastTime": "15 Jan 2027 by email; hard copy by 5:00 PM, 20 Jan 2027",
+   "notes": "Medical postgraduate qualification and experience as per NMC norms. Email the application by 15 Jan 2027 and send the signed copy by Speed Post; selection by interview. From news reports; confirm on the official notice.",
+   "notice": "https://www.pgich.edu.in",
+   "noticePdf": false,
+   "org": "Post Graduate Institute of Child Health (PGICH), Noida",
+   "posts": 74,
+   "quals": [
+    "med",
+    "pg"
+   ],
+   "ref": "",
+   "state": "Uttar Pradesh",
+   "subjects": [
+    "Nursing & Medicine"
+   ],
+   "title": "Professor (11), Associate Professor (24) & Assistant Professor (39)",
+   "type": "State Govt",
+   "id": "pgich-noida-faculty-74-2026"
   },
   {
    "added": "2026-12-16T10:53:46+05:30",
@@ -15342,6 +15634,39 @@
    "title": "Lab Technician, TB operational research project (Microbiology)",
    "type": "State Govt",
    "id": "theni-gmc-lab-technician-tb-2026"
+  },
+  {
+   "added": "2026-12-16T12:54:27+05:30",
+   "apply": "https://tmc.gov.in",
+   "field": "Health",
+   "lab": true,
+   "lastDate": "2027-01-08",
+   "lastIST": "17:30",
+   "lastTime": "5:30 PM IST",
+   "notes": "Online application from 14 Dec 2026. Fee Rs 300 (nil for SC/ST, women, PwD and eligible ex-servicemen); age limit 27 to 55 depending on the post, counted on 8 Jan 2027. From news reports; confirm on the official notice.",
+   "notice": "https://tmc.gov.in/postmaster/DownloadFile.aspx?FileId=2791",
+   "noticePdf": false,
+   "org": "Tata Memorial Centre (Varanasi cancer hospitals HBCH/MPMMCC)",
+   "posts": 48,
+   "quals": [
+    "12",
+    "dip",
+    "grad",
+    "med",
+    "pg"
+   ],
+   "ref": "TMC/AD/191/2026",
+   "state": "Uttar Pradesh",
+   "subjects": [
+    "Nursing & Medicine",
+    "Medical Lab Technology",
+    "Physics",
+    "Pharmacy",
+    "Electrical & Electronics"
+   ],
+   "title": "Medical Officer, Medical Physicist, Scientific Assistant, Junior Engineer, Pharmacist & Technician",
+   "type": "Central Govt",
+   "id": "tmc-varanasi-191-48-posts-2027"
   },
   {
    "added": "2026-12-12T08:05:00+05:30",
@@ -17645,6 +17970,35 @@
    "title": "International Consultant – One Health (11 months, about 15 days per month)",
    "type": "International",
    "id": "who-one-health-consultant-2605364"
+  },
+  {
+   "added": "2026-12-16T12:54:27+05:30",
+   "apply": "https://www.wiirp.com/application.php",
+   "field": "Teaching & Research",
+   "lastDate": "2026-12-29",
+   "lastTime": "29 Dec 2026 (online)",
+   "notes": "Temporary posts across 7 projects; online application from 15 Dec 2026. Age limit 35, 40 or 50 depending on the post; fee Rs 300 (General/OBC/EWS) or Rs 200 (SC/ST). From news reports; confirm on the official notice.",
+   "notice": "https://wii.gov.in/uploads/media/pdf/recruitment/advertisement.2_RP-Cell_December_2026.pdf",
+   "noticePdf": true,
+   "org": "Wildlife Institute of India (WII), Dehradun",
+   "posts": 15,
+   "quals": [
+    "grad",
+    "pg",
+    "res"
+   ],
+   "ref": "Advt. 2/RP-CELL/December, 2026",
+   "state": "Uttarakhand",
+   "subjects": [
+    "Life Sciences",
+    "Zoology",
+    "Botany",
+    "Environmental Science",
+    "Social Sciences"
+   ],
+   "title": "Project Associate-I/II, Senior and Principal Project Associate, Project Assistant & Administrative Assistant",
+   "type": "Central Govt",
+   "id": "wii-project-staff-advt2-dec-2026"
   },
   {
    "added": "2026-12-09T13:55:00+05:30",
